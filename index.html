@@ -273,6 +273,12 @@ html.sbmin .bar-top>.row .sbl{display:inline}
 .plt{display:flex;width:100%;justify-content:space-between;align-items:center;gap:8px;background:transparent;border:0;border-bottom:1px solid var(--bd);border-radius:0;color:var(--tx);font:inherit;font-size:14px;font-weight:700;padding:4px 2px 6px;margin-bottom:4px;cursor:pointer;text-align:start}.plt .muted{font-weight:500}.plt b{transition:transform .15s}.pl.shut .plb{display:none}.pl.shut .plt{border-bottom:0;margin-bottom:0}.pl.shut .plt b{transform:rotate(-90deg)}[dir=rtl] .pl.shut .plt b{transform:rotate(90deg)}
 #pl .plc.has h3 small,#pl .plc.has>.hint{display:none!important}
 #pltl .tlh::-webkit-scrollbar{display:none}.plt b{display:inline-block;width:16px;line-height:16px;text-align:center}
+.chip .cnm{background:transparent;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}.chip .cnm span{font-size:11px;opacity:.55}.chip .cnm:hover span{opacity:1}.chip.ced{padding-inline:4px}.chip.ced input{height:26px;width:150px;padding:2px 8px;font-size:13px}
+#logc td.tact{white-space:nowrap}#logc td.tact .x+.x{margin-inline-start:2px}
+#logc tr.ted td,#pjhc tr.ted td,#pjcc tr.ted td{background:var(--inp);padding:12px}#pjhc td.tact{white-space:nowrap}#pjcc .tedb select{width:auto;max-width:100%}#pjcc .dng{background:var(--rd);border-color:var(--rd);color:#fff}.tedw>b{display:block;margin-bottom:8px}.tedg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px}.tef{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:600;color:var(--mu);margin:0}.tef input,.tef select{width:100%;min-width:0;color:var(--tx)}.tedb{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+#logc .tedel,#pjhc .tedel{margin-inline-start:auto;color:var(--rd)}
+@media(max-width:820px){#logc td.tact [data-tx],#pjhc td.tact [data-pjtx]{display:none}#pjhc th:nth-child(4),#pjhc tr:not(.ted)>td:nth-child(4),#pjhc th:nth-child(6),#pjhc tr:not(.ted)>td:nth-child(6){display:none}#pjhc tr.ted td{padding:10px 8px}#logc th,#logc td{padding:6px 4px;font-size:13px}#logc tr.ted td{padding:10px 8px}.tedw{position:sticky;inset-inline-start:0}}
+@media(max-width:600px){.tedg{grid-template-columns:1fr 1fr}}
 </style></head>
 <body data-tab="home">
 
@@ -299,6 +305,7 @@ html.sbmin .bar-top>.row .sbl{display:inline}
         <div class="chips" id="chips"></div>
         <div class="row"><input id="cm-n" maxlength="30" data-ph="newCat" placeholder="New category name"><button id="cm-add" style="flex:none" data-t="addBtn">Add</button></div>
         <div id="cm-err" role="alert"></div>
+        <p class="muted" style="margin:0 0 6px" data-t="catRenNote"></p>
         <p class="muted" style="margin:0" data-t="catNote">“Income” is built in and can’t be removed. Deleting a category moves its transactions to “Misc” (or “Uncategorized” if you delete Misc).</p>
       </details></div>
 <div class="card" id="nwc">
@@ -659,6 +666,18 @@ goalSum0:["No goal amount yet", "Aún no hay monto meta", "Pas encore de montant
 pjLeftL:["Left to spend", "Disponible", "Reste à dépenser", "Disponível", "可用余额", "Còn lại", "المتبقي للإنفاق"],
 pjOverL:["Over budget", "Excedido", "Dépassement", "Acima do orçamento", "超出预算", "Vượt ngân sách", "تجاوز الميزانية"],
 nwLgH:["Accounts", "Cuentas", "Comptes", "Contas", "账户", "Tài khoản", "الحسابات"],
+catRenNote:["Tap a category's name to rename it. Every transaction and budget using it updates too. Rename it to an existing category to merge the two.", "Toca el nombre de una categoría para cambiarlo. Todas sus transacciones y presupuestos se actualizan. Si usas el nombre de otra categoría, se combinan.", "Touchez le nom d'une catégorie pour la renommer. Toutes ses transactions et ses budgets suivent. Donnez-lui le nom d'une catégorie existante pour les fusionner.", "Toque no nome de uma categoria para renomeá-la. Todas as transações e orçamentos dela são atualizados. Use o nome de outra categoria para juntar as duas.", "点按类别名称即可重命名,使用该类别的所有交易和预算都会同步更新。改成已有类别的名称即可合并两者。", "Chạm vào tên danh mục để đổi tên. Mọi giao dịch và ngân sách dùng danh mục đó đều được cập nhật. Đặt trùng tên một danh mục có sẵn để gộp hai danh mục.", "اضغط على اسم الفئة لإعادة تسميتها. تتحدث كل المعاملات والميزانيات التي تستخدمها. أعطها اسم فئة موجودة لدمج الفئتين."],
+catMerge:["Merge “{c}” into “{to}”? {n} transaction(s) will move to “{to}”.", "¿Combinar «{c}» con «{to}»? {n} transacción(es) pasarán a «{to}».", "Fusionner « {c} » avec « {to} » ? {n} transaction(s) passeront dans « {to} ».", "Juntar “{c}” com “{to}”? {n} transação(ões) irão para “{to}”.", "将“{c}”合并到“{to}”?{n} 笔交易会移到“{to}”。", "Gộp “{c}” vào “{to}”? {n} giao dịch sẽ chuyển sang “{to}”.", "دمج «{c}» في «{to}»؟ ستنتقل {n} معاملة إلى «{to}»."],
+renameL:["Rename", "Cambiar nombre", "Renommer", "Renomear", "重命名", "Đổi tên", "إعادة تسمية"],
+editL:["Edit", "Editar", "Modifier", "Editar", "编辑", "Sửa", "تعديل"],
+saveL:["Save", "Guardar", "Enregistrer", "Salvar", "保存", "Lưu", "حفظ"],
+cancelL:["Cancel", "Cancelar", "Annuler", "Cancelar", "取消", "Hủy", "إلغاء"],
+txEdH:["Edit transaction", "Editar transacción", "Modifier la transaction", "Editar transação", "编辑交易", "Sửa giao dịch", "تعديل المعاملة"],
+txEdErr:["Enter an amount and a date.", "Escribe un monto y una fecha.", "Saisissez un montant et une date.", "Informe um valor e uma data.", "请输入金额和日期。", "Nhập số tiền và ngày.", "أدخل المبلغ والتاريخ."],
+pjDelMove:["{n} transaction(s) use “{c}”. What should happen to them?", "{n} transacción(es) usan «{c}». ¿Qué hacemos con ellas?", "{n} transaction(s) utilisent « {c} ». Que faut-il en faire ?", "{n} transação(ões) usam “{c}”. O que fazer com elas?", "有 {n} 笔交易使用“{c}”。要如何处理?", "{n} giao dịch đang dùng “{c}”. Bạn muốn làm gì với chúng?", "{n} معاملة تستخدم «{c}». ماذا نفعل بها؟"],
+pjMoveTo:["Move to “{c}”", "Mover a «{c}»", "Déplacer vers « {c} »", "Mover para “{c}”", "移到“{c}”", "Chuyển sang “{c}”", "نقل إلى «{c}»"],
+pjDelToo:["Delete them too", "Eliminarlas también", "Les supprimer aussi", "Excluir também", "一并删除", "Xóa luôn", "حذفها أيضًا"],
+pjDelCat:["Delete category", "Eliminar categoría", "Supprimer la catégorie", "Excluir categoria", "删除类别", "Xóa danh mục", "حذف الفئة"],
 setAria:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 setH:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 picH:["Your picture","Tu imagen","Ton image","Sua imagem","你的图片","Hình ảnh của bạn","صورتك"],
@@ -1053,8 +1072,25 @@ function renderCats(){
   let cc=$("f-cat").value||S.ui.lastCat||"";if(!S.cats.includes(cc))cc="";
   $("f-cat").innerHTML=`<option value="" disabled ${cc?"":"selected"}>${esc(tr("pjPickItem"))}</option>`+S.cats.map(c=>`<option value="${esc(c)}" ${c==cc?"selected":""}>${esc(cn(c))}</option>`).join("");
   fillFilters();
-  $("chips").innerHTML=S.cats.map((c,i)=>c=="Income"?`<span class="chip lock" title="${esc(tr("builtIn"))}">${esc(cn(c))} 🔒</span>`:`<span class="chip">${esc(cn(c))}<button class="x" data-cdel="${i}" aria-label="${esc(tr("del")+" "+cn(c))}">✕</button></span>`).join("");
+  $("chips").innerHTML=S.cats.map((c,i)=>c=="Income"?`<span class="chip lock" title="${esc(tr("builtIn"))}">${esc(cn(c))} 🔒</span>`:(CREN===i?`<span class="chip ced"><input data-crin="${i}" maxlength="30" value="${esc(cn(c))}" aria-label="${esc(tr("renameL")+" "+cn(c))}"><button class="x" data-crok="${i}" aria-label="${esc(tr("saveL"))}">✓</button></span>`:`<span class="chip"><button type="button" class="cnm" data-cren="${i}" title="${esc(tr("renameL"))}" aria-label="${esc(tr("renameL")+" "+cn(c))}">${esc(cn(c))} <span aria-hidden="true">✏️</span></button><button class="x" data-cdel="${i}" aria-label="${esc(tr("del")+" "+cn(c))}">✕</button></span>`)).join("");
 }
+let CREN=-1;
+function renameCat(i,v){
+  const c=S.cats[i];CREN=-1;v=(v||"").trim().replace(/\s+/g," ");$("cm-err").textContent="";
+  if(!c||c=="Income"||!v||v==c||v==cn(c)){renderCats();return}
+  const all=Object.values(S.tx).flat(),n=all.filter(t=>t.cat==c).length;
+  const j=S.cats.findIndex((x,k)=>k!==i&&(x.toLowerCase()==v.toLowerCase()||cn(x).toLowerCase()==v.toLowerCase()));
+  if(j>-1){const to=S.cats[j];if(to=="Income"){$("cm-err").textContent=tr("catDup");renderCats();return}
+    if(!confirm(tr("catMerge",{c:cn(c),to:cn(to),n})))return renderCats();
+    all.forEach(t=>{if(t.cat==c)t.cat=to});if(S.caps&&S.caps[c]!=null){if(!(+S.caps[to]>0))S.caps[to]=S.caps[c];delete S.caps[c]}
+    if(S.ui.lastCat==c)S.ui.lastCat=to;S.cats.splice(i,1)}
+  else{all.forEach(t=>{if(t.cat==c)t.cat=v});if(S.caps&&S.caps[c]!=null){S.caps[v]=S.caps[c];delete S.caps[c]}if(S.ui.lastCat==c)S.ui.lastCat=v;S.cats[i]=v}
+  save();renderCats();renderMonth();
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-cren]");if(b){CREN=+b.dataset.cren;renderCats();const n=document.querySelector("[data-crin]");if(n){n.focus();n.select()}return}
+  const ok=e.target.closest("[data-crok]");if(ok){const n=document.querySelector("[data-crin]");renameCat(+ok.dataset.crok,n?n.value:"")}});
+document.addEventListener("keydown",e=>{const n=e.target.closest&&e.target.closest("[data-crin]");if(!n)return;if(e.key=="Enter"){e.preventDefault();renameCat(+n.dataset.crin,n.value)}else if(e.key=="Escape"){CREN=-1;renderCats()}});
+document.addEventListener("focusout",e=>{const n=e.target.closest&&e.target.closest("[data-crin]");if(!n)return;setTimeout(()=>{if(CREN===+n.dataset.crin&&document.activeElement&&!document.activeElement.closest(".ced"))renameCat(+n.dataset.crin,n.value)},120)});
 function addCat(){
   const v=$("cm-n").value.trim().replace(/\s+/g," "),er=$("cm-err");er.textContent="";
   if(!v)return;
@@ -1074,6 +1110,26 @@ $("cm-add").onclick=addCat;
 $("cm-n").onkeydown=e=>{if(e.key=="Enter"){e.preventDefault();addCat()}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-cdel]");if(b)delCat(+b.dataset.cdel)});
 const allTx=()=>Object.entries(S.tx).flatMap(([m,a])=>a.map((t,i)=>({...t,m,i})));
+let EDT=null;
+function txEdRow(t){const an=acctNames(),ac=an.includes(t.acct)?an:[t.acct,...an],cs=S.cats.includes(t.cat)?S.cats:[t.cat,...S.cats];
+  const f=(k,h)=>`<label class="tef"><span>${esc(tr(k))}</span>${h}</label>`;
+  return `<tr class="ted"><td colspan="7"><div class="tedw"><b>${esc(tr("txEdH"))}</b><div class="tedg">`+
+  f("phAmount",`<input id="te-a" class="money" type="text" inputmode="decimal" autocomplete="off" value="${fmtIn(+t.a||0)}">`)+
+  f("phVendor",`<input id="te-v" maxlength="60" value="${esc(t.v||"")}">`)+
+  f("thCat",`<select id="te-c">${cs.map(c=>`<option value="${esc(c)}" ${c==t.cat?"selected":""}>${esc(cn(c))}</option>`).join("")}</select>`)+
+  f("phAccount",`<select id="te-ac">${ac.map(n=>`<option ${n==t.acct?"selected":""}>${esc(n)}</option>`).join("")}</select>`)+
+  f("thDate",`<input id="te-d" type="date" value="${esc(t.d||"")}">`)+
+  f("notes",`<input id="te-n" maxlength="120" value="${esc(t.n||"")}">`)+
+  `</div><div class="tedb"><button type="button" id="te-save">${esc(tr("saveL"))}</button><button type="button" class="ghost" id="te-cancel">${esc(tr("cancelL"))}</button><button type="button" class="ghost tedel" data-tx="${t.i}" data-m="${t.m}">${esc(tr("del"))}</button><span class="neg" id="te-err" role="alert"></span></div></div></td></tr>`}
+function txEdSave(){if(!EDT)return;const L=S.tx[EDT.m],o=L&&L[EDT.i];if(!o){EDT=null;renderMonth();return}
+  const ar=$("te-a").value,d=$("te-d").value;if(!/\d/.test(ar)||!d){$("te-err").textContent=tr("txEdErr");return}
+  const nt={...o,a:Math.abs(parseMoney(ar)),v:$("te-v").value.trim(),cat:$("te-c").value,acct:$("te-ac").value,d,n:$("te-n").value},m=d.slice(0,7);
+  if(m==EDT.m)L[EDT.i]=nt;else{L.splice(EDT.i,1);(S.tx[m]=S.tx[m]||[]).push(nt)}
+  EDT=null;save();renderMonth()}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.txe!==undefined){EDT={m:b.dataset.m,i:+b.dataset.txe};renderMonth();const a=$("te-a");if(a){a.focus();a.select()}return}
+  if(b.id=="te-save")txEdSave();else if(b.id=="te-cancel"){EDT=null;renderMonth()}});
+document.addEventListener("keydown",e=>{if(!EDT||!e.target.closest||!e.target.closest(".ted"))return;if(e.key=="Enter"&&e.target.tagName=="INPUT"){e.preventDefault();txEdSave()}else if(e.key=="Escape"){EDT=null;renderMonth()}});
 function bcSum(){const n=BCATS.length-F.bc.ex.length;$("bc-sum").textContent=!BCATS.length||n==BCATS.length?tr("allCat"):n==0?tr("noCats"):tr("nOfM",{n:n,m:BCATS.length})}
 function bcList(){
   F.bc.ex=F.bc.ex.filter(c=>BCATS.includes(c));
@@ -1115,7 +1171,7 @@ function renderMonth(){
   const list=base.filter(t=>lgInc("acct",t.acct)&&lgInc("cat",t.cat)&&lgInc("mon",t.m)&&(!q||((t.v||"")+" "+(t.n||"")).toLowerCase().includes(q)));
   const net=list.reduce((n,t)=>n+(t.cat=="Income"?+t.a:-t.a),0);
   $("lg-count").textContent=base.length?tr("showing",{a:list.length,b:base.length,n:fmt(net)}):"";
-  $("log").innerHTML=list.length?list.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>`<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td class="${t.cat=="Income"?"pos":"neg"}">${fmt(t.cat=="Income"?+t.a:-t.a)}</td><td>${esc(t.acct)}</td><td>${esc(cn(t.cat))}</td><td>${esc(t.n)}</td><td><button class="x" data-tx="${t.i}" data-m="${t.m}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`).join(""):`<tr><td colspan="7" class="muted">${base.length?tr("noMatch"):tr("nothingYet")}</td></tr>`;
+  $("log").innerHTML=list.length?list.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>`<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td class="${t.cat=="Income"?"pos":"neg"}">${fmt(t.cat=="Income"?+t.a:-t.a)}</td><td>${esc(t.acct)}</td><td>${esc(cn(t.cat))}</td><td>${esc(t.n)}</td><td class="tact"><button class="x" data-txe="${t.i}" data-m="${t.m}" title="${esc(tr("editL"))}" aria-label="${esc(tr("editL"))}">✏️</button><button class="x" data-tx="${t.i}" data-m="${t.m}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(EDT&&EDT.m==t.m&&EDT.i==t.i?txEdRow(t):"")).join(""):`<tr><td colspan="7" class="muted">${base.length?tr("noMatch"):tr("nothingYet")}</td></tr>`;
   renderHome();
 }
 $("bc-acct").onchange=e=>{F.bc.acct=e.target.value;renderMonth()};
@@ -1188,7 +1244,7 @@ document.addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.dataset.add){S.acc[t.dataset.add].push({n:"",a:0,m:0,x:""});save();renderAcc()}
   else if(t.dataset.del){S.acc[t.dataset.del].splice(+t.dataset.i,1);save();renderAcc();renderMonth()}
-  else if(t.dataset.tx!==undefined){S.tx[t.dataset.m].splice(+t.dataset.tx,1);save();renderMonth()}
+  else if(t.dataset.tx!==undefined){EDT=null;S.tx[t.dataset.m].splice(+t.dataset.tx,1);save();renderMonth()}
 });
 $("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(S.goal.b);
 $("goal-t").oninput=e=>{S.goal.t=e.target.value;save();renderGoal()};
@@ -1463,14 +1519,31 @@ function pjSel(){
   $("pj-it").value=P.items.some(i=>i.id===cur)?cur:"";
 }
 function pjAcct(){const cur=$("pj-ac").value;$("pj-ac").innerHTML=acctNames().map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join("");if(cur)$("pj-ac").value=cur}
+let PEDT=null,PDEL=-1;
+function pjEdRow(t){const P=S.proj,an=acctNames(),ac=an.includes(t.acct)?an:[t.acct,...an];
+  const f=(k,h)=>`<label class="tef"><span>${esc(tr(k))}</span>${h}</label>`;
+  return `<tr class="ted"><td colspan="7"><div class="tedw"><b>${esc(tr("txEdH"))}</b><div class="tedg">`+
+  f("phAmount",`<input id="pe-a" class="money" type="text" inputmode="decimal" autocomplete="off" value="${fmtIn(+t.a||0)}">`)+
+  f("phVendor",`<input id="pe-v" maxlength="60" value="${esc(t.v||"")}">`)+
+  f("pjItem",`<select id="pe-c">${P.items.map(it=>`<option value="${esc(it.id)}" ${it.id===t.item?"selected":""}>${esc(pjName(it))}</option>`).join("")}</select>`)+
+  f("phAccount",`<select id="pe-ac">${ac.map(n=>`<option ${n==t.acct?"selected":""}>${esc(n)}</option>`).join("")}</select>`)+
+  f("thDate",`<input id="pe-d" type="date" value="${esc(t.d||"")}">`)+
+  f("notes",`<input id="pe-n" maxlength="120" value="${esc(t.n||"")}">`)+
+  `</div><div class="tedb"><button type="button" id="pe-save">${esc(tr("saveL"))}</button><button type="button" class="ghost" id="pe-cancel">${esc(tr("cancelL"))}</button><button type="button" class="ghost tedel" data-pjtx="${esc(t.id)}">${esc(tr("del"))}</button><span class="neg" id="pe-err" role="alert"></span></div></div></td></tr>`}
+function pjEdSave(){const P=S.proj,o=P.tx.find(x=>x.id===PEDT);if(!o){PEDT=null;renderPJ();return}
+  const ar=$("pe-a").value,d=$("pe-d").value;if(!/\d/.test(ar)||!d){$("pe-err").textContent=tr("txEdErr");return}
+  Object.assign(o,{a:Math.abs(parseMoney(ar)),v:$("pe-v").value.trim(),item:$("pe-c").value||o.item,acct:$("pe-ac").value,d,n:$("pe-n").value.trim()});
+  PEDT=null;save();renderPJ()}
+function pjDelRow(i){const P=S.proj,it=P.items[i],n=P.tx.filter(t=>t.item===it.id).length,others=P.items.filter(x=>x!==it);
+  return `<tr class="ted"><td colspan="4"><div class="tedw"><b>${esc(tr("pjDelMove",{n,c:pjName(it)}))}</b><div class="tedb"><select id="pd-to">${others.map(x=>`<option value="${esc(x.id)}">${esc(tr("pjMoveTo",{c:pjName(x)}))}</option>`).join("")}<option value="">${esc(tr("pjDelToo"))}</option></select><button type="button" id="pd-ok" class="dng">${esc(tr("pjDelCat"))}</button><button type="button" class="ghost" id="pd-x">${esc(tr("cancelL"))}</button></div></div></td></tr>`}
 function pjHist(){
   const P=S.proj;
-  $("pj-h").innerHTML=P.tx.length?P.tx.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>{const it=P.items.find(i=>i.id===t.item);return `<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td>${fmt(t.a)}</td><td>${esc(t.acct)}</td><td>${esc(it?pjName(it):"")}</td><td>${esc(t.n)}</td><td><button class="x" data-pjtx="${esc(t.id)}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`}).join(""):`<tr><td colspan="7" class="muted">${tr("pjNoTx")}</td></tr>`;
+  $("pj-h").innerHTML=P.tx.length?P.tx.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>{const it=P.items.find(i=>i.id===t.item);return `<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td>${fmt(t.a)}</td><td>${esc(t.acct)}</td><td>${esc(it?pjName(it):"")}</td><td>${esc(t.n)}</td><td class="tact"><button class="x" data-pjte="${esc(t.id)}" title="${esc(tr("editL"))}" aria-label="${esc(tr("editL"))}">✏️</button><button class="x" data-pjtx="${esc(t.id)}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(PEDT===t.id?pjEdRow(t):"")}).join(""):`<tr><td colspan="7" class="muted">${tr("pjNoTx")}</td></tr>`;
 }
 function renderPJ(){
   if(!$("pl").contains(document.activeElement))renderPlan();
   const P=S.proj;
-  $("pj-rows").innerHTML=P.items.map((it,i)=>{const a=pjAct(it.id),ov=+it.p>0&&a>it.p;return `<tr><td><input data-pji="${i}" data-f="n" value="${esc(it.n)}" placeholder="${esc(tr("pjItemPh"))}"></td><td><input class="money" type="text" inputmode="decimal" autocomplete="off" data-pji="${i}" data-f="p" value="${fmtIn(+it.p||0)}" placeholder="$0.00"></td><td class="${ov?"neg":""}" data-pja="${it.id}">${fmt(a)}</td><td><button class="x" data-pjdel="${i}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`}).join("");
+  $("pj-rows").innerHTML=P.items.map((it,i)=>{const a=pjAct(it.id),ov=+it.p>0&&a>it.p;return `<tr><td><input data-pji="${i}" data-f="n" value="${esc(it.n)}" placeholder="${esc(tr("pjItemPh"))}"></td><td><input class="money" type="text" inputmode="decimal" autocomplete="off" data-pji="${i}" data-f="p" value="${fmtIn(+it.p||0)}" placeholder="$0.00"></td><td class="${ov?"neg":""}" data-pja="${it.id}">${fmt(a)}</td><td><button class="x" data-pjdel="${i}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(PDEL===i?pjDelRow(i):"")}).join("");
   pjSel();pjAcct();pjHist();
   if(document.activeElement!==$("pj-b"))$("pj-b").value=fmtIn(+P.b||0);
   pjTotals();
@@ -1496,11 +1569,17 @@ $("pview").addEventListener("input",e=>{
   if(t.id=="pj-b"){P.b=parseMoney(t.value);save();pjTotals()}
   else if(t.dataset.pji!==undefined){const it=P.items[+t.dataset.pji];if(t.dataset.f=="n"){it.n=t.value;pjSel();pjHist()}else it.p=parseMoney(t.value);save();pjTotals()}
 });
+$("pview").addEventListener("keydown",e=>{if(!PEDT||!e.target.closest(".ted"))return;if(e.key=="Enter"&&e.target.tagName=="INPUT"){e.preventDefault();pjEdSave()}else if(e.key=="Escape"){PEDT=null;renderPJ()}});
 $("pview").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;const P=S.proj;
   if(b.id=="pj-additem"){P.items.push({id:pjId(),n:"",p:0});save();renderPJ();const r=$("pj-rows").querySelectorAll('input[data-f="n"]');r[r.length-1].focus()}
-  else if(b.dataset.pjdel!==undefined){const it=P.items[+b.dataset.pjdel],n=P.tx.filter(t=>t.item===it.id).length;if(n&&!confirm(tr("pjDelConf",{n:n})))return;P.tx=P.tx.filter(t=>t.item!==it.id);P.items.splice(+b.dataset.pjdel,1);save();renderPJ()}
-  else if(b.dataset.pjtx!==undefined){P.tx=P.tx.filter(t=>t.id!==b.dataset.pjtx);save();renderPJ()}
+  else if(b.dataset.pjdel!==undefined){const i=+b.dataset.pjdel,it=P.items[i],n=P.tx.filter(t=>t.item===it.id).length;if(n){PDEL=PDEL===i?-1:i;renderPJ();return}P.items.splice(i,1);PDEL=-1;save();renderPJ()}
+  else if(b.id=="pd-ok"&&PDEL>-1){const it=P.items[PDEL],to=$("pd-to").value;if(it){if(to)P.tx.forEach(t=>{if(t.item===it.id)t.item=to});else P.tx=P.tx.filter(t=>t.item!==it.id);P.items.splice(PDEL,1)}PDEL=-1;save();renderPJ()}
+  else if(b.id=="pd-x"){PDEL=-1;renderPJ()}
+  else if(b.dataset.pjte!==undefined){PEDT=b.dataset.pjte;renderPJ();const a=$("pe-a");if(a){a.focus();a.select()}}
+  else if(b.id=="pe-save")pjEdSave();
+  else if(b.id=="pe-cancel"){PEDT=null;renderPJ()}
+  else if(b.dataset.pjtx!==undefined){if(PEDT===b.dataset.pjtx)PEDT=null;P.tx=P.tx.filter(t=>t.id!==b.dataset.pjtx);save();renderPJ()}
   else if(b.id=="pj-add")pjAddTx();
 });
 /* ---------- the one stick figure: plans, walks, climbs, celebrates ---------- */
