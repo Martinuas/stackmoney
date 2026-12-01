@@ -279,6 +279,9 @@ html.sbmin .bar-top>.row .sbl{display:inline}
 #logc .tedel,#pjhc .tedel{margin-inline-start:auto;color:var(--rd)}
 @media(max-width:820px){#logc td.tact [data-tx],#pjhc td.tact [data-pjtx]{display:none}#pjhc th:nth-child(4),#pjhc tr:not(.ted)>td:nth-child(4),#pjhc th:nth-child(6),#pjhc tr:not(.ted)>td:nth-child(6){display:none}#pjhc tr.ted td{padding:10px 8px}#logc th,#logc td{padding:6px 4px;font-size:13px}#logc tr.ted td{padding:10px 8px}.tedw{position:sticky;inset-inline-start:0}}
 @media(max-width:600px){.tedg{grid-template-columns:1fr 1fr}}
+.cinc{background:var(--inp);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:4px 0 14px}.cinc-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.cinc-h b{font-size:16px}.cinc-in{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;font-weight:600;color:var(--mu)}.cinc-in input{width:140px}.cinc-src{margin:6px 0 8px;font-size:13px}
+.cm-r{display:flex;justify-content:space-between;gap:10px;padding:3px 0;font-size:15px}.cm-r b{font-variant-numeric:tabular-nums}.cm-t{border-top:1px solid var(--bd);margin-top:4px;padding-top:7px;font-weight:700;font-size:17px}.cm-t.pos b{color:var(--gr)}.cm-t.neg b,.cm-t.neg span{color:var(--rd)}#cap-math .hb{margin:10px 0 6px}.cm-tip{margin:0;font-size:13px}
+#cap-math .hb.near i{background:#f59e0b}#cap-math .hb.over i{background:var(--rd)}
 </style></head>
 <body data-tab="home">
 
@@ -348,7 +351,7 @@ html.sbmin .bar-top>.row .sbl{display:inline}
     <div class="card debtbox"><h2 data-t="debtH">🔻 Accounts (−) Debt</h2><div id="debt"></div><button class="ghost" data-add="debt" data-t="add">+ Add</button><div class="tot"><span data-t="totalDebt">Total debt</span><span id="t-debt" class="neg"></span></div></div>
     <div class="card savbox"><h2 data-t="saveH">🔺 Accounts (+) Savings &amp; investing</h2><div id="save"></div><button class="ghost" data-add="save" data-t="add">+ Add</button><div class="tot"><span data-t="totalSav">Total savings</span><span id="t-save" class="pos"></span></div></div>
   </div>
-  <div class="card colc" id="capc" data-ck="capCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="capH">Monthly budgets</span><span class="chs" id="cap-sum"></span></h2><div class="clb"><div id="capl"></div></div></div>
+  <div class="card colc" id="capc" data-ck="capCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="capH">Monthly budgets</span><span class="chs" id="cap-sum"></span></h2><div class="clb"><div id="cap-inc" class="cinc"><div class="cinc-h"><b data-t="capIncH">Limits vs. income</b><label class="cinc-in"><span data-t="capIncL">Expected income</span><input id="cap-ei" class="money" type="text" inputmode="decimal" autocomplete="off"></label></div><p class="muted cinc-src" id="cap-src"></p><div id="cap-math"></div></div><div id="capl"></div></div></div>
 </div>
 
 <div class="main">
@@ -678,6 +681,19 @@ pjDelMove:["{n} transaction(s) use “{c}”. What should happen to them?", "{n}
 pjMoveTo:["Move to “{c}”", "Mover a «{c}»", "Déplacer vers « {c} »", "Mover para “{c}”", "移到“{c}”", "Chuyển sang “{c}”", "نقل إلى «{c}»"],
 pjDelToo:["Delete them too", "Eliminarlas también", "Les supprimer aussi", "Excluir também", "一并删除", "Xóa luôn", "حذفها أيضًا"],
 pjDelCat:["Delete category", "Eliminar categoría", "Supprimer la catégorie", "Excluir categoria", "删除类别", "Xóa danh mục", "حذف الفئة"],
+capIncH:["Limits vs. income", "Límites vs. ingresos", "Limites vs revenus", "Limites vs. renda", "上限与收入对比", "Hạn mức so với thu nhập", "الحدود مقابل الدخل"],
+capIncL:["Expected income", "Ingreso esperado", "Revenu prévu", "Renda esperada", "预计收入", "Thu nhập dự kiến", "الدخل المتوقع"],
+capSrcThis:["Using this month's Income transactions. Type a number to use your own.", "Usando las transacciones de Ingreso de este mes. Escribe un número para usar el tuyo.", "D'après les transactions Revenu de ce mois. Saisissez un montant pour utiliser le vôtre.", "Usando as transações de Renda deste mês. Digite um valor para usar o seu.", "使用本月的收入交易。输入数字即可改用你自己的金额。", "Dùng các giao dịch Thu nhập tháng này. Nhập số để dùng số của bạn.", "باستخدام معاملات الدخل لهذا الشهر. اكتب رقمًا لاستخدام رقمك."],
+capSrcLast:["No income logged this month yet, so this uses last month's. Type a number to use your own.", "Aún no hay ingresos este mes, así que se usa el del mes pasado. Escribe un número para usar el tuyo.", "Aucun revenu saisi ce mois-ci, on utilise donc celui du mois dernier. Saisissez un montant pour utiliser le vôtre.", "Ainda não há renda neste mês, então usamos a do mês passado. Digite um valor para usar o seu.", "本月还没有记录收入,所以使用上个月的。输入数字即可改用你自己的金额。", "Tháng này chưa có thu nhập nên dùng của tháng trước. Nhập số để dùng số của bạn.", "لم يُسجَّل دخل هذا الشهر بعد، لذا نستخدم دخل الشهر الماضي. اكتب رقمًا لاستخدام رقمك."],
+capSrcMine:["Using the amount you typed. Clear it to go back to your logged income.", "Usando el monto que escribiste. Bórralo para volver a tus ingresos registrados.", "D'après le montant saisi. Effacez-le pour revenir à vos revenus enregistrés.", "Usando o valor que você digitou. Apague para voltar à renda registrada.", "使用你输入的金额。清空即可恢复为已记录的收入。", "Dùng số bạn đã nhập. Xóa đi để quay lại thu nhập đã ghi.", "باستخدام المبلغ الذي كتبته. امسحه للعودة إلى دخلك المسجَّل."],
+capSrcNone:["Log your paycheck with the Income category, or type what you expect to earn, to see if your limits fit.", "Registra tu sueldo con la categoría Ingreso, o escribe lo que esperas ganar, para ver si tus límites caben.", "Saisissez votre salaire avec la catégorie Revenu, ou ce que vous pensez gagner, pour voir si vos limites tiennent.", "Registre seu salário com a categoria Renda, ou digite quanto espera ganhar, para ver se seus limites cabem.", "用“收入”类别记录你的工资,或输入预计收入,看看上限是否合适。", "Ghi lương với danh mục Thu nhập, hoặc nhập số bạn dự kiến kiếm được, để xem hạn mức có vừa không.", "سجّل راتبك بفئة الدخل، أو اكتب ما تتوقع كسبه، لترى إن كانت حدودك مناسبة."],
+capLimT:["All monthly limits", "Todos los límites", "Toutes les limites", "Todos os limites", "全部每月上限", "Tổng hạn mức", "كل الحدود الشهرية"],
+capFree:["Left to plan", "Por asignar", "Reste à répartir", "Falta planejar", "待分配", "Còn để phân bổ", "متبقٍّ للتخطيط"],
+capOverP:["Over your income", "Por encima de tus ingresos", "Au-dessus de vos revenus", "Acima da sua renda", "超出收入", "Vượt thu nhập", "يتجاوز دخلك"],
+capFreeTip:["{p}% of your income has a limit. The rest can go to savings or your goal.", "El {p}% de tus ingresos tiene límite. El resto puede ir al ahorro o a tu meta.", "{p} % de vos revenus ont une limite. Le reste peut aller à l'épargne ou à votre objectif.", "{p}% da sua renda tem limite. O resto pode ir para a poupança ou sua meta.", "你收入的 {p}% 已设上限,其余可以存起来或用于目标。", "{p}% thu nhập đã có hạn mức. Phần còn lại có thể để tiết kiệm hoặc cho mục tiêu.", "{p}% من دخلك له حدود. يمكن أن يذهب الباقي إلى الادخار أو هدفك."],
+capOverTip:["Your limits add up to {p}% of your income. Trim a few so the plan is one you can actually keep.", "Tus límites suman el {p}% de tus ingresos. Recorta algunos para que el plan sea realista.", "Vos limites font {p} % de vos revenus. Réduisez-en quelques-unes pour un plan tenable.", "Seus limites somam {p}% da sua renda. Reduza alguns para o plano ser realista.", "你的上限合计为收入的 {p}%。削减一些,让计划能真正执行。", "Tổng hạn mức bằng {p}% thu nhập. Hãy giảm bớt vài mục để kế hoạch khả thi.", "مجموع حدودك {p}% من دخلك. قلّل بعضها ليصبح الخطة قابلة للتنفيذ."],
+capSumF:["{f} left to plan", "{f} por asignar", "{f} à répartir", "{f} a planejar", "待分配 {f}", "còn {f} để phân bổ", "{f} متبقٍّ للتخطيط"],
+capSumO:["{f} over income", "{f} sobre ingresos", "{f} au-dessus des revenus", "{f} acima da renda", "超出收入 {f}", "vượt thu nhập {f}", "{f} فوق الدخل"],
 setAria:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 setH:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 picH:["Your picture","Tu imagen","Ton image","Sua imagem","你的图片","Hình ảnh của bạn","صورتك"],
@@ -1331,7 +1347,12 @@ function renderCaps(){
 function renderHome(){
   const by={};(S.tx[S.month]||[]).forEach(t=>{if(t.cat!=="Income")by[t.cat]=(by[t.cat]||0)+(+t.a||0)});
   document.querySelectorAll("[data-spent]").forEach(el=>{el.textContent=tr("capSpent",{x:fmt(by[el.dataset.spent]||0)})});
-  {const L=Object.entries(S.caps).filter(([c,v])=>+v>0&&S.cats.includes(c)),bud=L.reduce((n,[c,v])=>n+(+v),0),sp=L.reduce((n,[c])=>n+(by[c]||0),0);$("cap-sum").textContent=L.length?tr("capSum",{n:L.length,s:fmt(sp),b:fmt(bud)}):tr("capSum0")}
+  {const L=Object.entries(S.caps).filter(([c,v])=>+v>0&&S.cats.includes(c)),bud=L.reduce((n,[c,v])=>n+(+v),0),sp=L.reduce((n,[c])=>n+(by[c]||0),0);const [yy,mm]=S.month.split("-").map(Number),pm=mm==1?`${yy-1}-12`:`${yy}-${String(mm-1).padStart(2,"0")}`,inc=k=>(S.tx[k]||[]).reduce((n,t)=>n+(t.cat==="Income"?(+t.a||0):0),0),ti=inc(S.month),li=inc(pm),mine=+S.ui.expInc>0;
+   const I=mine?+S.ui.expInc:ti>0?ti:li,src=mine?"capSrcMine":ti>0?"capSrcThis":li>0?"capSrcLast":"capSrcNone",ei=$("cap-ei");
+   if(document.activeElement!==ei){ei.value=mine?fmtIn(+S.ui.expInc):"";}ei.placeholder=I>0&&!mine?fmt(I):"$0.00";$("cap-src").textContent=tr(src);
+   const free=I-bud,p=I>0?Math.round(bud/I*100):0;
+   $("cap-math").innerHTML=I>0?`<div class="cm-r"><span>${tr("cInc")}</span><b>${fmt(I)}</b></div><div class="cm-r"><span>${tr("capLimT")}</span><b>−${fmt(bud)}</b></div><div class="cm-r cm-t ${free<0?"neg":"pos"}"><span>${tr(free<0?"capOverP":"capFree")}</span><b>${fmt(Math.abs(free))}</b></div><div class="hb ${p>100?"over":p>=90?"near":""}"><i style="width:${Math.min(100,p)}%"></i></div><p class="muted cm-tip">${tr(free<0?"capOverTip":"capFreeTip",{p})}</p>`:"";
+   $("cap-sum").textContent=(L.length?tr("capSum",{n:L.length,s:fmt(sp),b:fmt(bud)}):tr("capSum0"))+(I>0&&L.length?" · "+tr(free<0?"capSumO":"capSumF",{f:fmt(Math.abs(free))}):"")}
   const rows=Object.entries(S.caps).filter(([c,v])=>+v>0&&S.cats.includes(c)).map(([c,v])=>{const sp=by[c]||0,u=sp/v;return {c,cap:+v,sp,left:v-sp,u,st:capState(u),ft:tier(u)}}).sort((a,b)=>b.u-a.u);
   $("hmcats").innerHTML=rows.length?rows.map(r=>`<div class="hc ${r.st}"><div class="hf">${mFace(r.ft)}</div><div class="hi"><div class="hn">${esc(cn(r.c))}</div><div class="hl ${r.st}">${r.st=="over"?tr("capOver",{x:fmt(-r.left)}):tr("capLeft",{x:fmt(r.left)})}</div><div class="hb"><i style="width:${Math.min(100,r.u*100)}%"></i></div><div class="muted">${tr("of",{a:fmt(r.sp),b:fmt(r.cap)})}</div></div></div>`).join(""):`<p class="muted">${tr("homeEmpty")}</p><button id="home-set">${tr("homeSet")}</button>`;
   /* the big animation reacts only to income minus spending this month */
@@ -1483,6 +1504,8 @@ $("fview").addEventListener("click",e=>{
   else if(b.dataset.radd){F2.sc.find(x=>x.id==b.dataset.radd).rows.push({id:fid(),n:"",a:0});save();renderFut(true);const r=document.querySelector(`[data-sc="${b.dataset.radd}"] tbody tr:last-child input`);if(r)r.focus()}
   else if(b.dataset.rdel){F2.sc.forEach(sc=>{sc.rows=sc.rows.filter(r=>r.id!=b.dataset.rdel)});save();renderFut(true)}
 });
+$("cap-ei").addEventListener("input",e=>{const v=parseMoney(e.target.value);if(v>0)S.ui.expInc=v;else delete S.ui.expInc;save();renderHome()});
+$("cap-ei").addEventListener("blur",()=>renderHome());
 $("capl").addEventListener("input",e=>{const c=e.target.dataset.cap;if(c===undefined)return;const v=parseMoney(e.target.value);if(v>0)S.caps[c]=v;else delete S.caps[c];save();renderHome()});
 $("homec").addEventListener("click",e=>{if(e.target.closest("#home-set")){if(matchMedia("(max-width:820px)").matches)document.body.dataset.tab="budget";setTimeout(()=>$("capc").scrollIntoView({block:"start",behavior:"smooth"}),60)}});
 /* ---------- welcome + your why ---------- */
