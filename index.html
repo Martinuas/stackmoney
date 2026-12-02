@@ -360,7 +360,7 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 
 <i id="hc-slot" hidden></i>
 <div class="two nwg nwtop">
-    <div class="card flow colc" data-ck="nwCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="flowH">🧭 Net Worth Breakdown</span><span class="chs" id="nw-sum"></span></h2><div class="clb"><div id="flow"></div></div></div>
+    <div class="card flow colc" data-ck="nwCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="flowH">🧭 Net Worth Breakdown</span></h2><div class="clb"><div id="flow"></div></div></div>
     <div class="card colc" id="goalc" data-ck="goalCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span id="goalh">🎯 Goal</span><span class="chs" id="goal-sum"></span><span class="gsb" id="goal-sbar" aria-hidden="true" hidden><i id="goal-sfill"></i></span></h2><div class="clb">
       <p class="muted" data-t="hintGoal" style="margin:0 0 10px"></p>
       <div class="gl">
@@ -1267,7 +1267,7 @@ function renderFlow(){
   const AA=[...S.acc.bank,...S.acc.save].map(r=>({n:r.n,a:+r.a,g:"a"})),A=AA.filter(r=>r.a>0),
    D=[...S.acc.debt.map(r=>({n:r.n,a:+r.a,g:"d"})).filter(r=>r.a>0),...AA.filter(r=>r.a<0).map(r=>({n:(r.n||tr("phAccount"))+" ("+tr("overdrawn")+")",a:-r.a,g:"d"}))],at=sum(A),dt=sum(D),net=at-dt,T=at+dt;
   const CA=["#2563eb","#0ea5e9","#14b8a6","#16a34a","#84cc16","#6366f1","#0891b2","#059669","#4f46e5","#65a30d","#7c3aed","#22c55e"],CD=["#dc2626","#f97316","#e11d48","#f59e0b","#b91c1c","#fb7185","#c2410c","#d97706","#be123c","#ea580c"];
-  $("nw-sum").textContent=tr("netWorth")+" "+fmt(net);A.forEach((r,i)=>r.c=CA[i%CA.length]);D.forEach((r,i)=>r.c=CD[i%CD.length]);
+  A.forEach((r,i)=>r.c=CA[i%CA.length]);D.forEach((r,i)=>r.c=CD[i%CD.length]);
   const nw=`<div class="pn"><small>${tr("netWorth")}</small><b class="${net<0?"neg":"pos"}">${fmt(net)}</b><div class="pnl"><span>${tr("assets")}</span><b class="pos">${fmt(at)}</b></div><div class="pnl"><span>${tr("debt")}</span><b class="neg">${fmt(-dt)}</b></div></div>`;
   if(T<=0){$("flow").innerHTML=`<div class="pw">${nw}<p class="muted">${tr("pieEmpty")}</p></div>`;return}
   const pc=r=>{const p=r.a/T*100;return p<1?"<1%":Math.round(p)+"%"};
