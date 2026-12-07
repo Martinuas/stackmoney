@@ -350,6 +350,41 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 .hgs{font-size:13px;color:var(--mu)}.hgr.done .hgs{color:var(--gr)}
 #whyc>.clb{margin-top:8px}#hgc[hidden]{display:none!important}
 .pcl .lnbd>.ltsg,.pcl .lnbd>#q-list{width:100%}.pcl .lnh{margin:0}.pcl.open .lnh{margin-bottom:8px}
+#bdc .clb{display:flex;flex-direction:column;gap:10px}#bdc .clb>*{margin:0}
+.bdre{border:1.5px solid var(--ac);border-radius:12px;padding:10px 12px;background:color-mix(in srgb,var(--ac) 10%,transparent)}.bdre p{margin:0 0 8px;font-weight:600}.bdre .row{gap:8px;margin:0}
+.bdtop{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px}.bdwk{display:flex;flex-direction:column;line-height:1.2}.bdwk span{font-size:12.5px}
+.bdbar{height:10px;border-radius:99px;background:var(--inp);border:1px solid var(--bd);overflow:hidden}.bdbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:99px;transition:width .3s}.bdpg{font-size:13px;white-space:nowrap}
+.bdsu p{margin:0;font-size:14px;line-height:1.6}.bdsu p+p{margin-top:2px}.bdsuc{display:inline-block;background:var(--inp);border:1px solid var(--bd);border-radius:99px;padding:1px 10px;margin:2px 2px 0 0;font-size:13.5px}
+.bdtabs{display:none}
+.bdf{display:flex;gap:8px;flex-wrap:wrap}.bdf>input{flex:1 1 220px;min-width:0}.bdfr{display:flex;gap:8px;flex:0 1 auto}.bdfr select{width:auto;max-width:170px}.bdfr input{width:96px}
+.bdcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.bdcol{background:var(--inp);border:1px solid var(--bd);border-radius:12px;padding:10px;min-width:0}.bdcol h3{margin:0 0 6px;font-size:15px;display:flex;justify-content:space-between}.bdcol h3 small{color:var(--mu);font-weight:700}
+.bdcol[data-col=backlog]{border-top:3px solid #3b82f6}.bdcol[data-col=todo]{border-top:3px solid #a78bfa}.bdcol[data-col=doing]{border-top:3px solid #f59e0b}.bdcol[data-col=done]{border-top:3px solid #22c55e}
+.bdhint{font-size:13px;margin:0}.bdl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.bdi{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--card);border:1px solid var(--bd);border-inline-start:4px solid var(--bd);border-radius:10px;padding:7px 8px}
+.bdi.p-u{border-inline-start-color:#ef4444}.bdi.p-i{border-inline-start-color:#3b82f6}.bdi.p-n{border-inline-start-color:#f59e0b}.bdi.p-x{border-inline-start-color:#9ca3af}.bdi.blk{border-color:var(--rd);border-inline-start-color:var(--rd)}
+.bdtg{flex:none;font-size:15px;width:20px;text-align:center}
+.bdt{flex:1 1 calc(100% - 32px);min-width:0;background:transparent;border:0;padding:2px 0;height:auto;text-align:start;color:var(--tx);font:inherit;font-size:15px;font-weight:600;cursor:pointer;display:flex;flex-direction:column;gap:3px}.bdt>span:first-child{overflow-wrap:anywhere}
+.bdi.dn .bdt>span:first-child{text-decoration:line-through;color:var(--mu)}
+.bdchs{display:flex;flex-wrap:wrap;gap:4px}.bdch{font-size:11.5px;font-weight:700;color:var(--mu);border:1px solid var(--bd);border-radius:99px;padding:1px 7px}.bdch.blk{color:#fff;background:var(--rd);border-color:var(--rd)}.bdch.ok{color:var(--gr);border-color:var(--gr)}.bdch.late{color:var(--rd);border-color:var(--rd)}
+.bdc{font-size:13px;font-weight:700;color:var(--mu);white-space:nowrap;margin-inline-start:26px}
+.bdmv{height:32px;padding:0 10px;font-size:13px;white-space:nowrap;margin-inline-start:auto}.bdmv.fin{background:#16a34a}.bdmv.log{background:#0f766e}
+.bdask{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 8px;border:1.5px dashed var(--bd);border-radius:8px;font-size:14px}.bdask button{height:32px;font-size:13px}
+.bded{flex-basis:100%;border-top:1px dashed var(--bd);padding-top:8px;margin-top:2px;display:flex;flex-direction:column;gap:8px}.bdeg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.bdeg .tef:first-child{grid-column:1/-1}
+.bdeb{display:flex;flex-wrap:wrap;gap:6px}.bdeb button{height:34px;font-size:13px}.bdeb button.on{background:var(--rd);color:#fff;border-color:var(--rd)}
+.bdft:empty{display:none}.bdft p{margin:0 0 6px;font-size:14px}
+.grc{width:90px!important;flex:none!important}.grp{font-size:13px;color:var(--mu);font-weight:600}.grft p{margin:8px 0 0;font-size:13.5px}.grft button{margin-top:8px}.grft:empty{display:none}
+@media(min-width:821px) and (max-width:1180px){.bdcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){
+ .bdtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--inp);border:1px solid var(--bd);border-radius:12px;padding:4px}
+ .bdtabs button{height:38px;padding:0 4px;background:transparent;color:var(--mu);border:0;border-radius:9px;font-size:13px;font-weight:700;white-space:nowrap}.bdtabs button small{opacity:.8}
+ .bdtabs button.on{background:var(--ac);color:#fff}
+ .bdcols{grid-template-columns:1fr}.bdcol{background:transparent;border:0;padding:0}.bdcol h3{display:none}
+ #bdc[data-col=backlog] .bdcol:not([data-col=backlog]),#bdc[data-col=todo] .bdcol:not([data-col=todo]),#bdc[data-col=doing] .bdcol:not([data-col=doing]),#bdc[data-col=done] .bdcol:not([data-col=done]){display:none}
+ .bdtop{grid-template-columns:auto 1fr}.bdpg{grid-column:1/-1;margin-top:-6px}
+ .bdf>input{flex-basis:100%}.bdfr{flex:1 1 100%}.bdfr select{flex:1;max-width:none}.bdfr input{width:88px}
+}
+.bkph{margin:14px 0 4px}.bkpr{flex-wrap:wrap;gap:8px}.bkpr button{height:auto;min-height:38px;padding:6px 12px}
 </style></head>
 <body data-tab="home">
 <div id="bgl" class="pfr" aria-hidden="true"><i class="bl1"></i><i class="bl2"></i><i class="bl3"></i></div>
@@ -490,13 +525,18 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 </div>
 <i id="tv-slot" hidden></i>
 <div id="tview"><div class="tvw">
-  <div class="card colc" id="tdc" data-ck="tdCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="todoH">To-do list</span><span class="chs" id="td-sum"></span></h2><div class="clb">
-    <div class="tdg">
-      <section class="tdl" data-td="misc"><h3><span data-t="todoMisc">Misc</span><span class="tdn" data-tdn></span></h3><p class="muted tdhint" data-t="todoMiscP"></p><form class="tdf" data-tdf><input data-tdin data-ph="todoPh" placeholder="Add an item…" maxlength="120" autocomplete="off"><button type="submit" data-t="todoAdd">Add</button></form><ul class="tdu" data-tdu></ul><button type="button" class="ghost tdclr" data-tdclr hidden></button></section>
-      <section class="tdl" data-td="groc"><h3><span data-t="todoGroc">Groceries</span><span class="tdn" data-tdn></span></h3><p class="muted tdhint" data-t="todoGrocP"></p><form class="tdf" data-tdf><input data-tdin data-ph="todoPhG" placeholder="Add a grocery item…" maxlength="120" autocomplete="off"><button type="submit" data-t="todoAdd">Add</button></form><ul class="tdu" data-tdu></ul><button type="button" class="ghost tdclr" data-tdclr hidden></button></section>
-    </div>
+  <div class="card colc" id="bdc" data-ck="bdCl" data-col="todo"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="bdH">This week's sprint</span><span class="chs" id="bd-sum"></span></h2><div class="clb">
+    <div id="bd-retro"></div>
+    <div class="bdtop"><div class="bdwk"><b id="bd-wk"></b><span class="muted" id="bd-day"></span></div><div class="bdbar"><i id="bd-bar"></i></div><span class="muted bdpg" id="bd-prog"></span></div>
+    <div class="bdsu" id="bd-su"></div>
+    <div class="bdtabs" id="bd-tabs" role="tablist"></div>
+    <form class="bdf" id="bd-f"><input id="bd-fi" maxlength="120" autocomplete="off" data-ph="bdPh" placeholder="Add a task…"><div class="bdfr"><select id="bd-fp" data-aria="bdPri" aria-label="Priority"></select><input id="bd-fc" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$" data-aria="plCost" aria-label="Cost"><button type="submit" data-t="todoAdd">Add</button></div></form>
+    <div class="bdcols" id="bd-cols"></div>
+    <div class="bdft" id="bd-ft"></div>
   </div></div>
-  <div class="card colc" id="pl" data-ck="plCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span><span class="dko">🗂️ </span><span data-t="plH">Priorities</span></span><span class="chs" id="pl-sum"></span></h2><div class="clb" id="plb"></div></div>
+  <div class="card colc" id="tdc" data-ck="tdCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="todoGroc">Groceries</span><span class="chs" id="td-sum"></span></h2><div class="clb">
+      <section class="tdl" data-td="groc"><p class="muted tdhint" data-t="todoGrocP"></p><form class="tdf" data-tdf><input data-tdin data-ph="todoPhG" placeholder="Add a grocery item…" maxlength="120" autocomplete="off"><input data-tdc class="money grc" type="text" inputmode="decimal" autocomplete="off" placeholder="$" data-aria="plCost" aria-label="Cost"><button type="submit" data-t="todoAdd">Add</button></form><ul class="tdu" data-tdu></ul><div class="grft" id="gr-ft"></div><button type="button" class="ghost tdclr" data-tdclr hidden></button></section>
+  </div></div>
 </div></div>
 </div>
 <nav id="tabs"><button data-tab="home"><b class="ti">🏠</b><span data-t="tabHome">Home</span></button><button data-tab="todo"><b class="ti">📋</b><span data-t="tabTodo">Execute</span></button><button data-tab="add"><b class="ti"><svg class="tabadd" viewBox="0 0 24 24" fill="none" stroke="#00e676" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></b><span data-t="tabAdd">Add</span></button><button data-tab="budget"><b class="ti"><i class="tabguy"><svg viewBox="12 10 116 116" aria-hidden="true"><circle cx="70" cy="68" r="52" fill="#fcd34d" stroke="#3b2f12" stroke-width="5"/><g fill="#e07b39"><circle cx="31" cy="94" r="3"/><circle cx="38" cy="99" r="2.6"/><circle cx="109" cy="94" r="3"/><circle cx="102" cy="99" r="2.6"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#3b2f12" stroke-width="5" d="M33 41 Q45 34 57 40 M83 40 Q95 34 107 41"/><rect x="25" y="50" width="40" height="34" rx="10" fill="#fff" fill-opacity=".35" stroke="#5b3714" stroke-width="7"/><rect x="75" y="50" width="40" height="34" rx="10" fill="#fff" fill-opacity=".35" stroke="#5b3714" stroke-width="7"/><path stroke="#5b3714" stroke-width="7" d="M65 62 Q70 57 75 62 M25 60 L19 57 M115 60 L121 57"/><path stroke="#3b2f12" stroke-width="5" d="M50 99 Q68 107 88 94"/><path stroke="#3b2f12" stroke-width="4" d="M88 94 L92 90"/></g><g fill="#2b2110"><circle cx="45" cy="67" r="9.5"/><circle cx="95" cy="67" r="9.5"/></g></svg></i></b><span data-t="tabBudget">Budget</span></button><button data-tab="project"><b class="ti"><i class="tabguy tabgp"><svg viewBox="0 0 48 42" aria-hidden="true"><path d="M14 36 L10 41 M34 36 L38 41" stroke="#b08850" stroke-width="3" stroke-linecap="round"/><rect x="1.5" y="1.5" width="45" height="35" rx="4" fill="#2f6f52" stroke="#c9a366" stroke-width="3"/><g fill="none" stroke="#f4f7f2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="27" r="3.6"/><circle cx="22" cy="27" r="3.6"/><path d="M8 9 L14 15 M14 9 L8 15 M22 8 L28 14 M28 8 L22 14"/><path d="M32 30 Q41 25 39 11"/><path d="M35.5 13.5 L39 9.5 L42.5 13.5"/></g></svg></i></b><span data-t="pjSwProject">Project</span></button></nav>
@@ -507,6 +547,8 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
   <p class="muted" data-t="backupHelp">Copy this text somewhere safe. To restore, paste it back and press Restore.</p>
   <textarea id="bk"></textarea>
   <div class="row"><button id="bk-copy" data-t="copyB">Copy backup</button><button id="bk-show" class="ghost" data-t="showB">Show backup</button><button id="bk-load" data-t="restoreB">Restore</button><button id="reset" class="ghost" data-t="resetB">Reset everything</button></div>
+  <h4 class="bkph" data-t="bkPartH">Copy just one part</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="bkPartP"></p>
+  <div class="row bkpr"><button type="button" class="ghost" data-bkp="tx">🧾 <span data-t="bkTx">Transaction history</span></button><button type="button" class="ghost" data-bkp="gp">📐 <span data-t="pjSwProject">Game Plan</span></button><button type="button" class="ghost" data-bkp="ex">📋 <span data-t="tabTodo">Execute</span></button><button type="button" class="ghost" data-bkcsv>📊 <span data-t="bkCsv">Transactions for a spreadsheet</span></button></div>
 </details><p class="muted" style="margin:0 0 12px;font-size:13px" data-t="privacy">🔒 Private by design: everything you enter is stored only in this browser on this device. It is never sent to any server. Clearing your browser data will erase it, so use “Copy backup” now and then and keep the text somewhere safe. Don’t use a shared or public computer. Never enter account numbers or passwords here; balances and amounts are all this tool needs.</p></section>
 <section class="sets"><h3 class="seth" data-t="setHelpH">❓ Help</h3><div class="row" style="flex-wrap:wrap;margin:0 0 8px"><button class="ghost" id="tg-reset" type="button">💡 <span data-t="tgReset">Show tab guides again</span></button><button class="ghost" type="button" data-about="1">ℹ️ <span data-t="abH">About Budgeting Tool</span></button><button class="ghost" id="set-notes" type="button"><span>📝</span> <span data-t="tabNotes">Notes</span></button></div><div class="setb"><h4 data-t="setSampH">Sample data</h4><p class="muted" data-t="setSampP"></p><button type="button" id="set-samp" data-t="sample">Load sample data</button><button type="button" class="ghost" id="set-sampx" data-t="sampClear" hidden>Clear sample data</button></div><h4 data-t="typH">Typing help</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="typTip"></p></section></div></dialog>
 <dialog id="aboutd" aria-labelledby="ab-h"><div class="hin"><div class="hh"><h2 id="ab-h" data-t="abH">About Budgeting Tool</h2><button class="ghost" id="ab-x" data-t="closeB">Close</button></div><h3 style="margin:4px 0 6px;font-size:15px" data-t="wlNoteH">Why I made this</h3><p class="abn" data-t="wlNote"></p><p class="muted" style="font-size:13px;margin:12px 0 0" data-t="tagline">Your numbers stay in this browser. Nothing is uploaded.</p></div></dialog>
@@ -641,7 +683,7 @@ tgBudgetD:["Start with income and your planned amount for each category.|Add eac
 tgAdd:["Type the vendor and the amount as a positive number.|Pick the account and category. “Income” adds money, everything else is spending.|Tap Add. It is saved on this device only.", "Escribe el comercio y el monto como número positivo.|Elige la cuenta y la categoría. «Ingresos» suma dinero, lo demás es gasto.|Toca Agregar. Se guarda solo en este dispositivo.", "Saisissez le commerçant et le montant (nombre positif).|Choisissez le compte et la catégorie. « Revenus » ajoute de l'argent, le reste est une dépense.|Touchez Ajouter. C'est enregistré uniquement sur cet appareil.", "Digite o estabelecimento e o valor como número positivo.|Escolha a conta e a categoria. “Renda” soma dinheiro, o resto é gasto.|Toque em Adicionar. Fica salvo só neste aparelho.", "输入商家和金额（正数）。|选择账户和类别。「收入」增加金额，其余都算支出。|点击添加。数据只保存在此设备上。", "Nhập nơi chi tiêu và số tiền (số dương).|Chọn tài khoản và danh mục. “Thu nhập” cộng tiền, còn lại là chi tiêu.|Chạm Thêm. Dữ liệu chỉ lưu trên thiết bị này.", "اكتب اسم المتجر والمبلغ كرقم موجب.|اختر الحساب والفئة. «الدخل» يضيف مالًا وما عداه إنفاق.|المس إضافة. تُحفظ البيانات على هذا الجهاز فقط."],
 tgAcc:["List your accounts, like checking, savings and cards.|Keep the balances up to date to see your net worth.|Everything stays on your device.", "Anota tus cuentas, como corriente, ahorros y tarjetas.|Mantén los saldos al día para ver tu patrimonio neto.|Todo se queda en tu dispositivo.", "Listez vos comptes : courant, épargne, cartes.|Gardez les soldes à jour pour voir votre patrimoine net.|Tout reste sur votre appareil.", "Liste suas contas, como corrente, poupança e cartões.|Mantenha os saldos em dia para ver seu patrimônio líquido.|Tudo fica no seu aparelho.", "列出你的账户，如活期、储蓄和信用卡。|及时更新余额，查看你的净资产。|所有数据都留在你的设备上。", "Liệt kê các tài khoản như thanh toán, tiết kiệm và thẻ.|Cập nhật số dư để xem tài sản ròng.|Mọi thứ đều ở trên thiết bị của bạn.", "اذكر حساباتك مثل الجاري والادخار والبطاقات.|حدّث الأرصدة لترى صافي ثروتك.|يبقى كل شيء على جهازك."],
 tgNotes:["Write reminders for the month, one note at a time.|Tap + Add note to make a new one.|Notes are included when you copy a backup.", "Escribe recordatorios del mes, una nota a la vez.|Toca + Agregar nota para crear una nueva.|Las notas se incluyen al copiar una copia de seguridad.", "Écrivez des rappels pour le mois, une note à la fois.|Touchez + Ajouter une note pour en créer une.|Les notes sont incluses quand vous copiez une sauvegarde.", "Escreva lembretes do mês, uma nota por vez.|Toque em + Adicionar nota para criar uma nova.|As notas entram quando você copia um backup.", "为本月写下提醒，每次一条笔记。|点击「+ 添加笔记」新建一条。|复制备份时会包含笔记。", "Ghi nhắc việc cho tháng, mỗi lần một ghi chú.|Chạm + Thêm ghi chú để tạo mới.|Ghi chú được đưa vào khi bạn sao chép bản sao lưu.", "اكتب تذكيرات الشهر، ملاحظة بعد أخرى.|المس + إضافة ملاحظة لإنشاء ملاحظة جديدة.|تُضمَّن الملاحظات عند نسخ نسخة احتياطية."],
-tgGame4:["Add your to-dos and sort them into the four boxes: Do now, Plan for it, Keep it small and Skip for now. Check them off as you go.|Set a budget for one specific project and log what you spend on it.|The progress bar shows how much of that budget you have used. Stay under it to stay on track.", "Agrega tus pendientes y clasifícalos en las cuatro casillas: Hazlo ya, Planéalo, Que sea poco y Déjalo para después. Márcalos al terminar.|Fija un presupuesto para un proyecto específico y registra lo que gastas en él.|La barra de progreso muestra cuánto de ese presupuesto has usado. Mantente por debajo para ir bien.", "Ajoutez vos tâches et classez-les dans les quatre cases : À faire maintenant, À planifier, À limiter et À laisser de côté. Cochez-les au fur et à mesure.|Fixez un budget pour un projet précis et notez ce que vous y dépensez.|La barre de progression montre la part de ce budget utilisée. Restez en dessous pour rester sur la bonne voie.", "Adicione suas tarefas e organize nas quatro caixas: Faça agora, Planeje, Gaste pouco e Deixe para depois. Marque ao concluir.|Defina um orçamento para um projeto específico e registre o que gastar nele.|A barra de progresso mostra quanto desse orçamento você já usou. Fique abaixo dela para seguir no caminho.", "添加待办事项，并分到四个格子里：马上做、提前规划、少花点、先放一放。完成后打勾。|为某个具体项目设定预算，并记录在上面的花费。|进度条显示你已用掉多少预算。保持在进度条以内就不会偏离计划。", "Thêm việc cần làm và xếp vào bốn ô: Làm ngay, Lên kế hoạch, Chi ít thôi và Tạm gác lại. Đánh dấu khi xong.|Đặt ngân sách cho một dự án cụ thể và ghi lại số tiền chi cho nó.|Thanh tiến độ cho biết bạn đã dùng bao nhiêu ngân sách đó. Giữ dưới thanh là đi đúng hướng.", "أضف مهامك ووزّعها على المربعات الأربعة: افعلها الآن، خطّط لها، اجعلها بسيطة، أجّلها الآن. ضع علامة عند الإنجاز.|حدّد ميزانية لمشروع معيّن وسجّل ما تنفقه عليه.|يوضح شريط التقدم كم استخدمت من تلك الميزانية. ابقَ تحته لتبقى على المسار."],
+tgGame4:["Set a budget for one specific project and log what you spend on it.|The progress bar shows how much of that budget you have used. Stay under it to stay on track.", "Fija un presupuesto para un proyecto específico y registra lo que gastas en él.|La barra de progreso muestra cuánto de ese presupuesto has usado. Mantente por debajo para ir bien.", "Fixez un budget pour un projet précis et notez ce que vous y dépensez.|La barre de progression montre la part de ce budget utilisée. Restez en dessous pour rester sur la bonne voie.", "Defina um orçamento para um projeto específico e registre o que gastar nele.|A barra de progresso mostra quanto desse orçamento você já usou. Fique abaixo dela para seguir no caminho.", "为某个具体项目设定预算，并记录在上面的花费。|进度条显示你已用掉多少预算。保持在进度条以内就不会偏离计划。", "Đặt ngân sách cho một dự án cụ thể và ghi lại số tiền chi cho nó.|Thanh tiến độ cho biết bạn đã dùng bao nhiêu ngân sách đó. Giữ dưới thanh là đi đúng hướng.", "حدّد ميزانية لمشروع معيّن وسجّل ما تنفقه عليه.|يوضح شريط التقدم كم استخدمت من تلك الميزانية. ابقَ تحته لتبقى على المسار."],
 typTip:["Can't type in the Home Screen app? Delete the icon, open the site in Safari, tap Share > Add to Home Screen and turn off “Open as Web App”. It then opens in Safari, where typing works. Use Copy backup and Restore to move your data over.", "¿No puedes escribir en la app de la pantalla de inicio? Borra el ícono, abre el sitio en Safari, toca Compartir > Añadir a pantalla de inicio y desactiva «Abrir como app web». Se abrirá en Safari, donde sí se puede escribir. Usa Copiar copia y Restaurar para pasar tus datos.", "Impossible d'écrire dans l'app de l'écran d'accueil ? Supprimez l'icône, ouvrez le site dans Safari, touchez Partager > Sur l'écran d'accueil et désactivez « Ouvrir comme app web ». Elle s'ouvrira dans Safari, où la saisie fonctionne. Utilisez Copier la sauvegarde et Restaurer pour transférer vos données.", "Não consegue digitar no app da tela de início? Apague o ícone, abra o site no Safari, toque em Compartilhar > Adicionar à Tela de Início e desative “Abrir como App Web”. Ele abrirá no Safari, onde dá para digitar. Use Copiar backup e Restaurar para passar seus dados.", "在主屏幕 App 中无法输入？删除图标，在 Safari 中打开网站，点击 分享 > 添加到主屏幕，并关闭「作为网页 App 打开」。之后它会在 Safari 中打开，可以正常输入。用复制备份和恢复来转移数据。", "Không gõ được trong ứng dụng ở Màn hình chính? Xóa biểu tượng, mở trang trong Safari, chạm Chia sẻ > Thêm vào Màn hình chính và tắt “Mở như ứng dụng web”. Khi đó nó mở trong Safari và gõ được. Dùng Sao chép bản sao lưu và Khôi phục để chuyển dữ liệu.", "لا تستطيع الكتابة في تطبيق الشاشة الرئيسية؟ احذف الأيقونة وافتح الموقع في Safari ثم المس مشاركة > إضافة إلى الشاشة الرئيسية وأوقف «فتح كتطبيق ويب». سيُفتح في Safari حيث تعمل الكتابة. استخدم نسخ النسخة الاحتياطية والاستعادة لنقل بياناتك."],
 scOpen:["Show scenario","Mostrar escenario","Afficher le scénario","Mostrar cenário","展开情景","Hiện kịch bản","إظهار السيناريو"],
 scClose:["Hide scenario","Ocultar escenario","Masquer le scénario","Ocultar cenário","收起情景","Ẩn kịch bản","إخفاء السيناريو"],
@@ -848,6 +890,56 @@ goalCtM:["+{x} this month", "+{x} este mes", "+{x} ce mois-ci", "+{x} este mês"
 sampGoal2:["Emergency fund", "Fondo de emergencia", "Fonds d'urgence", "Reserva de emergência", "应急基金", "Quỹ khẩn cấp", "صندوق الطوارئ"],
 sampGoal3:["Gifts", "Regalos", "Cadeaux", "Presentes", "礼物", "Quà tặng", "الهدايا"],
 typH:["Typing help", "Ayuda para escribir", "Aide à la saisie", "Ajuda para digitar", "输入帮助", "Trợ giúp nhập liệu", "مساعدة في الكتابة"],
+bdH:["This week's sprint", "Sprint de esta semana", "Sprint de la semaine", "Sprint da semana", "本周冲刺", "Sprint tuần này", "سباق هذا الأسبوع"],
+bdBack:["Backlog", "Reserva", "Réserve", "Reserva", "待办池", "Tồn đọng", "المؤجَّل"],
+bdTodo:["To do", "Por hacer", "À faire", "A fazer", "待做", "Cần làm", "للتنفيذ"],
+bdDoing:["Doing", "Haciendo", "En cours", "Fazendo", "进行中", "Đang làm", "قيد التنفيذ"],
+bdDone:["Done", "Hecho", "Fait", "Feito", "已完成", "Xong", "تم"],
+bdWk:["Week of {d}", "Semana del {d}", "Semaine du {d}", "Semana de {d}", "{d} 这一周", "Tuần từ {d}", "أسبوع {d}"],
+bdDay:["Day {n} of 7", "Día {n} de 7", "Jour {n} sur 7", "Dia {n} de 7", "第 {n}/7 天", "Ngày {n}/7", "اليوم {n} من 7"],
+bdProg:["{a} of {b} done", "{a} de {b} hechas", "{a} sur {b} faites", "{a} de {b} feitas", "已完成 {a}/{b}", "Xong {a}/{b}", "تم {a} من {b}"],
+bdEmpty:["Nothing planned yet", "Nada planeado aún", "Rien de prévu", "Nada planejado ainda", "还没有计划", "Chưa có kế hoạch", "لا شيء مخطط بعد"],
+bdBlkN:["{n} blocked", "{n} bloqueadas", "{n} bloquée(s)", "{n} travadas", "{n} 项受阻", "{n} việc bị kẹt", "{n} متوقفة"],
+bdOn:["📍 Today I'm on:", "📍 Hoy estoy con:", "📍 Aujourd'hui :", "📍 Hoje estou em:", "📍 今天在做：", "📍 Hôm nay làm:", "📍 أعمل اليوم على:"],
+bdOn0:["Nothing in Doing yet. Pick one thing from To do and tap Start.", "Nada en «Haciendo». Elige algo de «Por hacer» y toca Empezar.", "Rien en cours. Choisissez une tâche dans « À faire » et touchez Commencer.", "Nada em «Fazendo». Escolha algo de «A fazer» e toque em Começar.", "还没有进行中的事。从「待做」挑一件，点「开始」。", "Chưa có việc đang làm. Chọn một việc trong Cần làm và chạm Bắt đầu.", "لا شيء قيد التنفيذ. اختر مهمة من «للتنفيذ» واضغط ابدأ."],
+bdWait:["⛔ Waiting on:", "⛔ En espera:", "⛔ En attente :", "⛔ Aguardando:", "⛔ 等待中：", "⛔ Đang chờ:", "⛔ بانتظار:"],
+bdPh:["Add a task…", "Agrega una tarea…", "Ajouter une tâche…", "Adicionar tarefa…", "添加任务…", "Thêm việc…", "أضف مهمة…"],
+bdPri:["Priority", "Prioridad", "Priorité", "Prioridade", "优先级", "Ưu tiên", "الأولوية"],
+bdNoTag:["No tag", "Sin etiqueta", "Sans étiquette", "Sem etiqueta", "无标记", "Không gắn", "بلا وسم"],
+bdHBack:["Important but not urgent. Park it here, then pull it into a week when you're ready.", "Importante pero no urgente. Déjalo aquí y pásalo a una semana cuando estés listo.", "Important mais pas urgent. Rangez-le ici et ramenez-le dans une semaine quand vous êtes prêt.", "Importante, mas não urgente. Deixe aqui e traga para uma semana quando estiver pronto.", "重要但不紧急。先放在这里，准备好了再拉进某一周。", "Quan trọng nhưng chưa gấp. Để ở đây rồi kéo vào tuần khi bạn sẵn sàng.", "مهم لكنه ليس عاجلًا. ضعه هنا ثم انقله إلى أسبوع عندما تكون مستعدًا."],
+bdHTodo:["What you're committing to this week. 🔥 stays on top.", "Lo que te comprometes a hacer esta semana. 🔥 va arriba.", "Ce à quoi vous vous engagez cette semaine. 🔥 reste en haut.", "O que você se compromete a fazer nesta semana. 🔥 fica no topo.", "本周承诺要做的事。🔥 排在最上面。", "Những việc bạn cam kết tuần này. 🔥 luôn ở trên cùng.", "ما تلتزم به هذا الأسبوع. 🔥 يبقى في الأعلى."],
+bdHDoing:["What you're on right now. Keep it to 1–3 things.", "En lo que estás ahora. Máximo 1–3 cosas.", "Ce sur quoi vous êtes maintenant. Limitez-vous à 1–3.", "No que você está agora. Mantenha 1–3 coisas.", "正在做的事，最多 1–3 件。", "Việc đang làm. Giữ 1–3 việc thôi.", "ما تعمل عليه الآن. اكتفِ بـ 1–3."],
+bdHDone:["Finished this week. Anything unfinished rolls into next week.", "Terminado esta semana. Lo pendiente pasa a la próxima.", "Fini cette semaine. Le reste passe à la semaine suivante.", "Concluído nesta semana. O que faltar passa para a próxima.", "本周已完成。没做完的会顺延到下周。", "Đã xong tuần này. Việc chưa xong sẽ chuyển sang tuần sau.", "أُنجز هذا الأسبوع. ما لم يكتمل ينتقل للأسبوع القادم."],
+bdPull:["→ This week", "→ Esta semana", "→ Cette semaine", "→ Esta semana", "→ 放进本周", "→ Tuần này", "← هذا الأسبوع"],
+bdStart:["▶ Start", "▶ Empezar", "▶ Commencer", "▶ Começar", "▶ 开始", "▶ Bắt đầu", "▶ ابدأ"],
+bdFin:["✓ Done", "✓ Hecho", "✓ Fait", "✓ Feito", "✓ 完成", "✓ Xong", "✓ تم"],
+bdUndo:["↩ Undo", "↩ Deshacer", "↩ Annuler", "↩ Desfazer", "↩ 撤销", "↩ Hoàn tác", "↩ تراجع"],
+bdPrev:["← Move back", "← Regresar", "← Reculer", "← Voltar", "← 退回", "← Lùi lại", "→ رجوع"],
+bdBlk:["⛔ Blocked", "⛔ Bloqueada", "⛔ Bloquée", "⛔ Travada", "⛔ 受阻", "⛔ Bị kẹt", "⛔ متوقفة"],
+bdLink:["Pay from", "Pagar desde", "Payer avec", "Pagar de", "从哪里付", "Chi từ", "الدفع من"],
+bdLink0:["Not a purchase", "No es una compra", "Pas un achat", "Não é compra", "不是消费", "Không phải mua sắm", "ليست عملية شراء"],
+bdLog:["Log {x}", "Registrar {x}", "Enregistrer {x}", "Registrar {x}", "记账 {x}", "Ghi {x}", "سجّل {x}"],
+bdLogged:["Logged ✓", "Registrado ✓", "Enregistré ✓", "Registrado ✓", "已记账 ✓", "Đã ghi ✓", "تم التسجيل ✓"],
+bdRetro:["🏁 Last week you finished {a} of {b}.", "🏁 La semana pasada terminaste {a} de {b}.", "🏁 La semaine dernière, vous avez fini {a} sur {b}.", "🏁 Na semana passada você concluiu {a} de {b}.", "🏁 上周完成了 {a}/{b}。", "🏁 Tuần trước bạn xong {a}/{b} việc.", "🏁 الأسبوع الماضي أنجزت {a} من {b}."],
+bdRoll:["{n} rolled into this week.", "{n} pasaron a esta semana.", "{n} reportée(s) à cette semaine.", "{n} passaram para esta semana.", "{n} 项顺延到本周。", "{n} việc chuyển sang tuần này.", "انتقلت {n} إلى هذا الأسبوع."],
+bdPlanW:["Plan this week", "Planear la semana", "Planifier la semaine", "Planejar a semana", "规划本周", "Lên kế hoạch tuần", "خطّط لهذا الأسبوع"],
+bdOk:["Got it", "Entendido", "Compris", "Entendi", "知道了", "Đã hiểu", "حسنًا"],
+grEst:["About {x} still to buy", "Aprox. {x} por comprar", "Environ {x} encore à acheter", "Cerca de {x} ainda a comprar", "还要买约 {x}", "Còn khoảng {x} cần mua", "حوالي {x} متبقٍ للشراء"],
+grLeft:["{x} left in {c} this month", "Te quedan {x} en {c} este mes", "Reste {x} en {c} ce mois-ci", "Restam {x} em {c} este mês", "本月{c}还剩 {x}", "Còn {x} cho {c} tháng này", "متبقٍ {x} في {c} هذا الشهر"],
+grLog:["Log {x} grocery trip", "Registrar compra de {x}", "Enregistrer les courses ({x})", "Registrar compra de {x}", "记下这次购物 {x}", "Ghi chuyến đi chợ {x}", "سجّل مشتريات {x}"],
+grTrip:["Grocery trip", "Compra del súper", "Courses", "Compra do mercado", "超市购物", "Đi chợ", "مشتريات البقالة"],
+sbT1:["Call the insurance company", "Llamar a la aseguradora", "Appeler l'assurance", "Ligar para a seguradora", "给保险公司打电话", "Gọi công ty bảo hiểm", "الاتصال بشركة التأمين"],
+sbT2:["Birthday gift for Mom", "Regalo de cumpleaños para mamá", "Cadeau d'anniversaire pour maman", "Presente de aniversário da mãe", "给妈妈的生日礼物", "Quà sinh nhật cho mẹ", "هدية عيد ميلاد لأمي"],
+sbT3:["Return the package", "Devolver el paquete", "Renvoyer le colis", "Devolver o pacote", "退回包裹", "Gửi trả gói hàng", "إرجاع الطرد"],
+sbT4:["New tires", "Llantas nuevas", "Pneus neufs", "Pneus novos", "换新轮胎", "Lốp xe mới", "إطارات جديدة"],
+sbT5:["Pay the phone bill", "Pagar el teléfono", "Payer la facture de téléphone", "Pagar a conta do celular", "交话费", "Trả tiền điện thoại", "دفع فاتورة الهاتف"],
+tgTodo:["Your week runs like a sprint: Backlog → To do → Doing → Done.|The Backlog holds what's important but not urgent. Pull things into the week when you're ready.|Tag tasks 🔥 ⭐ ⚡ 💤 to set priority. Add a cost and where it's paid from, and you can log it in one tap once it's done.|Each Monday, unfinished tasks roll over and you get a quick recap of last week.", "Tu semana funciona como un sprint: Reserva → Por hacer → Haciendo → Hecho.|La Reserva guarda lo importante pero no urgente. Pásalo a la semana cuando estés listo.|Etiqueta tareas con 🔥 ⭐ ⚡ 💤 para darles prioridad. Agrega un costo y de dónde se paga, y podrás registrarlo con un toque al terminar.|Cada lunes lo pendiente pasa a la nueva semana y ves un resumen de la anterior.", "Votre semaine fonctionne comme un sprint : Réserve → À faire → En cours → Fait.|La Réserve garde l'important mais pas urgent. Ramenez-le dans la semaine quand vous êtes prêt.|Étiquetez les tâches 🔥 ⭐ ⚡ 💤 pour la priorité. Ajoutez un coût et comment le payer pour l'enregistrer en un geste une fois fait.|Chaque lundi, le reste est reporté et vous voyez un bilan de la semaine passée.", "Sua semana funciona como um sprint: Reserva → A fazer → Fazendo → Feito.|A Reserva guarda o que é importante mas não urgente. Traga para a semana quando estiver pronto.|Marque tarefas com 🔥 ⭐ ⚡ 💤 para dar prioridade. Adicione um custo e de onde sai o dinheiro, e registre com um toque quando terminar.|Toda segunda-feira o que faltou passa adiante e você vê um resumo da semana anterior.", "你的一周就像一次冲刺：待办池 → 待做 → 进行中 → 已完成。|待办池放重要但不紧急的事，准备好了再拉进本周。|用 🔥 ⭐ ⚡ 💤 标记优先级。填上费用和付款来源，完成后一键记账。|每周一，没做完的会顺延，并显示上周回顾。", "Tuần của bạn chạy như một sprint: Tồn đọng → Cần làm → Đang làm → Xong.|Tồn đọng giữ việc quan trọng nhưng chưa gấp. Kéo vào tuần khi bạn sẵn sàng.|Gắn 🔥 ⭐ ⚡ 💤 để đặt ưu tiên. Thêm chi phí và nguồn chi, xong việc là ghi sổ bằng một chạm.|Mỗi thứ Hai, việc chưa xong được chuyển sang và bạn xem tóm tắt tuần trước.", "أسبوعك يسير كسباق: المؤجَّل ← للتنفيذ ← قيد التنفيذ ← تم.|المؤجَّل يحفظ المهم غير العاجل. انقله إلى الأسبوع عندما تكون مستعدًا.|وسِّم المهام بـ 🔥 ⭐ ⚡ 💤 لتحديد الأولوية. أضف التكلفة ومصدر الدفع وسجّلها بلمسة عند الإنجاز.|كل يوم اثنين تنتقل المهام غير المكتملة وترى ملخصًا للأسبوع الماضي."],
+bkPartH:["Copy just one part", "Copiar solo una parte", "Copier une seule partie", "Copiar só uma parte", "只复制一部分", "Chỉ sao chép một phần", "انسخ جزءًا واحدًا فقط"],
+bkPartP:["Paste it into Restore on another device and only that part is replaced. Everything else stays as it is.", "Pégalo en Restaurar en otro dispositivo y solo se reemplaza esa parte. Lo demás queda igual.", "Collez-le dans Restaurer sur un autre appareil : seule cette partie est remplacée, le reste ne bouge pas.", "Cole em Restaurar em outro aparelho e só essa parte é substituída. O resto continua igual.", "在另一台设备的「恢复」中粘贴，只会替换这一部分，其余不变。", "Dán vào Khôi phục trên thiết bị khác thì chỉ phần đó được thay. Phần còn lại giữ nguyên.", "الصقه في الاستعادة على جهاز آخر فيُستبدل هذا الجزء فقط ويبقى الباقي كما هو."],
+bkTx:["Transaction history", "Historial de movimientos", "Historique des transactions", "Histórico de transações", "交易记录", "Lịch sử giao dịch", "سجل المعاملات"],
+bkCsv:["Transactions for a spreadsheet", "Movimientos para hoja de cálculo", "Transactions pour un tableur", "Transações para planilha", "交易记录（表格用）", "Giao dịch cho bảng tính", "المعاملات لجدول بيانات"],
+bkPartQ:["Replace your {p} with this copy? The rest of your data stays as it is.", "¿Reemplazar tu {p} con esta copia? El resto de tus datos no cambia.", "Remplacer votre {p} par cette copie ? Le reste de vos données ne change pas.", "Substituir seu {p} por esta cópia? O resto dos seus dados não muda.", "用这份副本替换你的「{p}」吗？其他数据不变。", "Thay {p} của bạn bằng bản sao này? Dữ liệu khác giữ nguyên.", "استبدال {p} بهذه النسخة؟ تبقى بقية بياناتك كما هي."],
+bkPartOk:["{p} restored.", "{p} restaurado.", "{p} restauré.", "{p} restaurado.", "「{p}」已恢复。", "Đã khôi phục {p}.", "تمت استعادة {p}."],
 setAria:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 setH:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 picH:["Your picture","Tu imagen","Ton image","Sua imagem","你的图片","Hình ảnh của bạn","صورتك"],
@@ -1029,7 +1121,7 @@ function applyLang(){
   buildHelp();renderPJ();
   document.querySelectorAll("[data-aria]").forEach(e=>{e.setAttribute("aria-label",tr(e.dataset.aria))});
   renderAcc();renderMonth();renderNotes();renderWelcome();renderFut(true);
-  try{renderTG()}catch(e){}try{renderLines()}catch(e){}try{sbSync()}catch(e){}try{todaySync()}catch(e){}try{pfAll()}catch(e){}try{renderTodo()}catch(e){}try{renderLts()}catch(e){}
+  try{renderTG()}catch(e){}try{renderLines()}catch(e){}try{sbSync()}catch(e){}try{todaySync()}catch(e){}try{pfAll()}catch(e){}try{renderTodo()}catch(e){}try{renderBoard()}catch(e){}try{renderLts()}catch(e){}
 }
 function setLang(c){if(!LANGS[c])return;LANG=c;try{localStorage.setItem("stackmoney.lang",c)}catch(e){}document.getElementById("lang").value=c;applyLang()}
 function initLang(){const el=document.getElementById("lang");el.innerHTML=LC.map(c=>`<option value="${c}">${LANGS[c].n}</option>`).join("");el.value=LANG;el.onchange=e=>setLang(e.target.value);applyLang()}
@@ -1075,7 +1167,7 @@ function gSaved(x){return Math.round(((+x.b||0)+gContrib(x.id))*100)/100}
 function gName(x,i){return (x.t||"").trim()||(S.goals.length>1?tr("goalN",{n:(i??S.goals.indexOf(x))+1}):tr("goalDef"))}
 function gOpts(sel){return `<optgroup label="🎯 ${esc(cn("Goals"))}">`+S.goals.map((x,i)=>`<option value="goal:${esc(x.id)}" ${"goal:"+x.id==sel?"selected":""}>${esc(gName(x,i))}</option>`).join("")+`</optgroup>`}
 function txCatL(t){const x=t.goal&&S.goals.find(g=>g.id===t.goal);return x?"🎯 "+gName(x):cn(t.cat)}
-function ensureUI(){S.ui=S.ui||{};S.plan=S.plan&&typeof S.plan=="object"?S.plan:{};["u","i","n","x"].forEach(k=>{if(!Array.isArray(S.plan[k]))S.plan[k]=[]});S.plan.kept=+S.plan.kept||0;if(!S.fut||!Array.isArray(S.fut.sc))S.fut={n:12,u:"m",sc:[]};S.ui.created=S.ui.created||Date.now();if(!S.caps||typeof S.caps!="object")S.caps={};if(!S.proj||!Array.isArray(S.proj.items))S.proj={b:0,items:[],tx:[]};S.proj.tx=S.proj.tx||[];goalsNorm()}
+function ensureUI(){S.ui=S.ui||{};S.plan=S.plan&&typeof S.plan=="object"?S.plan:{};["u","i","n","x"].forEach(k=>{if(!Array.isArray(S.plan[k]))S.plan[k]=[]});S.plan.kept=+S.plan.kept||0;if(!S.fut||!Array.isArray(S.fut.sc))S.fut={n:12,u:"m",sc:[]};S.ui.created=S.ui.created||Date.now();if(!S.caps||typeof S.caps!="object")S.caps={};if(!S.proj||!Array.isArray(S.proj.items))S.proj={b:0,items:[],tx:[]};S.proj.tx=S.proj.tx||[];goalsNorm();try{bdNorm()}catch(e){}}
 ensureUI();S.month=today().slice(0,7);tdData();if(S.ui.projPhCl===undefined)S.ui.projPhCl=true;
 /* first visit: start with every section folded except Net Worth (Budget) and Timeline (Game Plan) */
 if(!HAD)Object.assign(S.ui,{accCl:true,bankCl:true,capCl:true,acctCl:true,goalCl:true,nwCl:false,nwLgCl:false,logCl:true,pjcCl:true,pjhCl:true,plCl:true,tlCl:false,fcCl:true});
@@ -1143,7 +1235,7 @@ function loadSample(){
   S.sampBak=JSON.stringify(snap);
   S.acc={bank:[{n:ch,a:2450,x:""}],debt:[{n:tr("defCC"),a:640,m:35,x:""}],save:[{n:tr("defEF"),a:1200,x:""},{n:"Roth IRA",a:3500,x:""}]};
   S.tx={[m]:[mk("Paycheck",1800,"Income",1,ch),mk("Landlord",950,"Bills",2,ch),mk("Shell",42.5,"Gas",3,ch),mk("Netflix",15.49,"Subscription",4,ch),mk("Gym",30,"Self Care",5,ch),mk("Card payment",120,"Credit Card Payment",6,ch)]};
-  S.goals=[{id:"sg1",t:tr("sampGoal"),g:2000,b:650},{id:"sg2",t:tr("sampGoal2"),g:5000,b:1500},{id:"sg3",t:tr("sampGoal3"),g:300,b:0}];S.ui.goalSel="sg1";S.tx[m].push(Object.assign(mk(tr("sampGoal"),150,"Goals",7,ch),{goal:"sg1"}),Object.assign(mk(tr("sampGoal3"),60,"Goals",8,ch),{goal:"sg3"}));S.caps={Bills:1000,Gas:60,Subscription:20,"Self Care":25};S.month=m;save();syncAll();
+  S.goals=[{id:"sg1",t:tr("sampGoal"),g:2000,b:650},{id:"sg2",t:tr("sampGoal2"),g:5000,b:1500},{id:"sg3",t:tr("sampGoal3"),g:300,b:0}];S.ui.goalSel="sg1";S.board={wk:wkKey(),hist:[],kept:0,retro:null,items:[{id:"sb1",t:tr("sbT1"),p:"u",st:"doing",c:0},{id:"sb2",t:tr("sbT2"),p:"n",st:"todo",c:40,lk:"goal:sg3"},{id:"sb3",t:tr("sbT3"),p:"",st:"todo",c:0,blk:true},{id:"sb4",t:tr("sbT4"),p:"i",st:"backlog",c:180,s:plAddDays(21)},{id:"sb5",t:tr("sbT5"),p:"u",st:"done",c:0,d:true,dd:plToday()}]};S.tx[m].push(Object.assign(mk(tr("sampGoal"),150,"Goals",7,ch),{goal:"sg1"}),Object.assign(mk(tr("sampGoal3"),60,"Goals",8,ch),{goal:"sg3"}));S.caps={Bills:1000,Gas:60,Subscription:20,"Self Care":25};S.month=m;save();syncAll();
 }
 function clearSample(){
   if(!S.sampBak)return;const ui=S.ui;let o;try{o=JSON.parse(S.sampBak)}catch(e){return}
@@ -1176,7 +1268,7 @@ async function showPic(){
   $("pic").src=picURL;$("pic").hidden=!bl;$("sis").classList.toggle("hasimg",!!bl);$("pic-pv").src=picURL;$("pic-pv").hidden=!bl;$("pic-rm").hidden=!bl}
 $("set-b").onclick=()=>{const d=$("setd");$("pic-err").textContent="";showPic();d.showModal?d.showModal():d.setAttribute("open","")};
 function renderTG(){const ph=matchMedia("(max-width:820px)").matches,k=ph?document.body.dataset.tab:document.body.dataset.view,el=$("tg");
-  const m={home:"tgHome",budget:ph?"tgBudget":null,welcome:ph?"tgWelM":"tgBudgetD",add:"tgAdd",acc:"tgAcc",notes:"tgNotes",project:"tgGame4"},key=m[k];
+  const m={todo:"tgTodo",home:"tgHome",budget:ph?"tgBudget":null,welcome:ph?"tgWelM":"tgBudgetD",add:"tgAdd",acc:"tgAcc",notes:"tgNotes",project:"tgGame4"},key=m[k];
   if(!key||((S.ui.tg||{})[key])){el.hidden=true;return}
   el.dataset.k=key;$("tg-l").innerHTML=tr(key).split("|").map(x=>"<li>"+esc(x.trim())+"</li>").join("");el.hidden=false}
 $("tg-x").onclick=()=>{const k=$("tg").dataset.k;S.ui.tg=S.ui.tg||{};S.ui.tg[k]=true;save();$("tg").hidden=true};
@@ -1357,13 +1449,101 @@ function renderLts(){const w=$("lts-l"),f=$("fix-l");if(!w)return;const t=ltsCat
 document.addEventListener("change",e=>{const c=e.target.dataset&&e.target.dataset.fix;if(c===undefined)return;const t=new Set(fixCats());e.target.checked?t.add(c):t.delete(c);S.ui.fix=S.cats.filter(x=>t.has(x));save();renderHome()});
 document.addEventListener("change",e=>{const c=e.target.dataset&&e.target.dataset.lts;if(c===undefined)return;const t=new Set(ltsCats());e.target.checked?t.add(c):t.delete(c);S.ui.lts=S.cats.filter(x=>t.has(x));save();renderHome()});
 function tdData(){S.todo=S.todo&&typeof S.todo=="object"?S.todo:{};["misc","groc"].forEach(k=>{if(!Array.isArray(S.todo[k]))S.todo[k]=[]});return S.todo}
+
+/* ---------- sprint board: Backlog → To do → Doing → Done, one week per sprint ---------- */
+const BDC=["backlog","todo","doing","done"],BDP=["u","n","i","x",""],BDE={u:"🔥",i:"⭐",n:"⚡",x:"💤","":"•"},BDT={u:"plU",i:"plI",n:"plN",x:"plX"};
+let BDX=null;
+function wkKey(t){const d=t?new Date(t):new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return plIso(d.getTime())}
+function bdStamp(x){if(x.p=="n"&&+x.c>0&&!x.w)x.w=Date.now()+864e5;if(x.p=="x"&&!x.r)x.r=plAddDays(30)}
+function bdNorm(){
+  if(!S.board||!Array.isArray(S.board.items)){const P=S.plan||{},it=[],add=(x,p,st)=>it.push({...x,id:String(x.id||gid()),p,st,d:st=="done"});
+    (P.u||[]).forEach(x=>add(x,"u",x.d?"done":"todo"));(P.i||[]).forEach(x=>add(x,"i",x.d?"done":"backlog"));(P.n||[]).forEach(x=>add(x,"n",x.d?"done":"todo"));(P.x||[]).forEach(x=>add(x,"x","backlog"));
+    ((S.todo&&S.todo.misc)||[]).forEach(x=>add({id:x.id,t:x.t},"",x.d?"done":"todo"));
+    S.board={items:it.filter(x=>(x.t||"").trim()||+x.c>0),wk:wkKey(),hist:[],kept:+P.kept||0,retro:null};
+    S.plan={u:[],i:[],n:[],x:[],kept:0};if(S.todo)S.todo.misc=[]}
+  const B=S.board;B.wk=B.wk||wkKey();B.hist=Array.isArray(B.hist)?B.hist:[];B.kept=+B.kept||0;
+  B.items=B.items.filter(x=>x&&typeof x=="object");B.items.forEach(x=>{x.id=String(x.id||gid());if(!BDC.includes(x.st))x.st="todo";if(!BDP.includes(x.p))x.p="";x.d=x.st=="done";x.c=Math.max(0,+x.c||0)})}
+function bdRoll(){const B=S.board,w=wkKey();if(B.wk===w)return;
+  const done=B.items.filter(x=>x.st=="done"),open=B.items.filter(x=>x.st=="todo"||x.st=="doing");
+  B.retro=done.length+open.length?{wk:B.wk,a:done.length,b:done.length+open.length,ro:open.length}:null;if(B.retro)B.hist=[...B.hist,B.retro].slice(-12);
+  B.items=B.items.filter(x=>x.st!="done");open.forEach(x=>x.ro=(x.ro||0)+1);B.wk=w;save()}
+function bdPlan(){const o={u:[],i:[],n:[],x:[]};((S.board&&S.board.items)||[]).forEach(x=>{if(o[x.p])o[x.p].push(x)});return o}
+function bdLinkL(v){if(!v)return "";if(v.startsWith("goal:")){const g=S.goals.find(z=>"goal:"+z.id==v);return g?"🎯 "+gName(g):""}return cn(v)}
+function bdLinkOpts(v){return `<option value="">${esc(tr("bdLink0"))}</option>`+S.cats.filter(c=>c!=="Income").map(c=>`<option value="${esc(c)}" ${c==v?"selected":""}>${esc(cn(c))}</option>`).join("")+gOpts(v)}
+function bdPriOpts(v,long){return BDP.map(k=>`<option value="${k}" ${k==v?"selected":""}>${esc(k?tr(BDT[k])+(long?" · "+tr(BDT[k]+"a"):""):"• "+tr("bdNoTag"))}</option>`).join("")}
+function bdSet(x,st){x.st=st;x.d=st=="done";if(st=="done")x.dd=plToday();else delete x.lg;if(st!="todo"&&st!="doing")x.blk=false}
+function bdSort(L){return L.slice().sort((a,b)=>(b.blk?0:1)-(a.blk?0:1)||BDP.indexOf(a.p)-BDP.indexOf(b.p))}
+function bdItem(x){const t=plToday(),nx={backlog:["bdPull","todo"],todo:["bdStart","doing"],doing:["bdFin","done"]}[x.st],
+  ch=[];if(x.blk)ch.push(`<span class="bdch blk">${esc(tr("bdBlk"))}</span>`);
+  if(x.p=="n"&&x.c>0&&x.w&&x.st!="done")ch.push(x.w>Date.now()?`<span class="bdch">⏳ ${esc(tr("plCool",{d:plWhen(x.w)}))}</span>`:`<span class="bdch ok">✅ ${esc(tr("plReady"))}</span>`);
+  if(x.p=="i"&&x.s&&x.st!="done")ch.push(`<span class="bdch${x.s<t?" late":""}">📅 ${esc(plDay(x.s))}</span>`);
+  if(x.p=="x"&&x.r&&x.st!="done")ch.push(`<span class="bdch">🔁 ${esc(plDay(x.r))}</span>`);
+  if(x.lk&&bdLinkL(x.lk))ch.push(`<span class="bdch">→ ${esc(bdLinkL(x.lk))}</span>`);
+  if(x.ro&&x.st!="done"&&x.st!="backlog")ch.push(`<span class="bdch">↻ ${x.ro}</span>`);
+  const ask=x.p=="x"&&x.r&&x.r<=t&&x.st!="done";
+  let act;if(x.st=="done")act=x.c>0&&x.lk&&!x.lg?`<button type="button" class="bdmv log" data-bdlog="${x.id}">${esc(tr("bdLog",{x:fmt(x.c)}))}</button>`:x.lg?`<span class="bdch ok">${esc(tr("bdLogged"))}</span>`:`<button type="button" class="ghost bdmv" data-bdgo="${x.id}" data-to="todo">${esc(tr("bdUndo"))}</button>`;
+  else act=`<button type="button" class="bdmv${x.st=="doing"?" fin":""}" data-bdgo="${x.id}" data-to="${nx[1]}">${esc(tr(nx[0]))}</button>`;
+  let h=`<li class="bdi p-${x.p||"o"}${x.blk?" blk":""}${x.st=="done"?" dn":""}${BDX==x.id?" open":""}" data-bd="${x.id}"><span class="bdtg" title="${esc(x.p?tr(BDT[x.p]):tr("bdNoTag"))}">${BDE[x.p]}</span><button type="button" class="bdt" data-bdx="${x.id}" aria-expanded="${BDX==x.id}"><span>${esc(x.t||tr("plName"))}</span>${ch.length?`<span class="bdchs">${ch.join("")}</span>`:""}</button>${x.c>0?`<span class="bdc">${esc(fmt(x.c))}</span>`:""}${act}`;
+  if(ask)h+=`<div class="bdask"><b>${esc(tr("plAsk"))}</b><button type="button" data-bdyes="${x.id}">${esc(tr("plYes"))}</button><button type="button" class="ghost" data-bdno="${x.id}">${esc(tr("plNo"))}</button></div>`;
+  if(BDX==x.id){const f=(l,inner)=>`<label class="tef"><span>${esc(tr(l))}</span>${inner}</label>`;
+    h+=`<div class="bded"><div class="bdeg">${f("plName",`<input data-bdf="t" maxlength="120" value="${esc(x.t||"")}">`)}${f("bdPri",`<select data-bdf="p">${bdPriOpts(x.p,1)}</select>`)}${f("plCost",`<input data-bdf="c" class="money" type="text" inputmode="decimal" autocomplete="off" value="${x.c>0?esc(fmtIn(x.c)):""}" placeholder="$0.00">`)}${f("bdLink",`<select data-bdf="lk">${bdLinkOpts(x.lk||"")}</select>`)}${x.p=="i"?f("plDate",`<input data-bdf="s" type="date" value="${esc(x.s||"")}">`):""}${x.p=="x"?f("plBack",`<input data-bdf="r" type="date" value="${esc(x.r||"")}">`):""}</div>
+    <div class="bdeb">${x.st=="todo"||x.st=="doing"?`<button type="button" class="ghost${x.blk?" on":""}" data-bdblk="${x.id}" aria-pressed="${!!x.blk}">${esc(tr("bdBlk"))}</button>`:""}${x.st!="backlog"?`<button type="button" class="ghost" data-bdgo="${x.id}" data-to="${BDC[BDC.indexOf(x.st)-1]}">${esc(tr("bdPrev"))}</button>`:""}<button type="button" class="ghost" data-bddel="${x.id}">${esc(tr("del"))}</button><button type="button" class="ghost" data-bdx="${x.id}">${esc(tr("closeB"))}</button></div></div>`}
+  return h+"</li>"}
+function renderBoard(){if(!S.board)return;bdRoll();const B=S.board,I=B.items,col=S.ui.bdCol&&BDC.includes(S.ui.bdCol)?S.ui.bdCol:"todo",by=c=>bdSort(I.filter(x=>x.st==c));
+  $("bdc").dataset.col=col;
+  const ws=new Date(B.wk+"T12:00"),day=Math.min(7,Math.floor((new Date(plToday()+"T12:00")-ws)/864e5)+1);
+  let wl;try{wl=ws.toLocaleDateString(LANGS[LANG].h,{month:"short",day:"numeric"})}catch(e){wl=B.wk}
+  $("bd-wk").textContent=tr("bdWk",{d:wl});$("bd-day").textContent=tr("bdDay",{n:day});
+  const sp=I.filter(x=>x.st!="backlog"),dn=sp.filter(x=>x.st=="done").length,blk=I.filter(x=>x.blk&&x.st!="done");
+  $("bd-prog").textContent=sp.length?tr("bdProg",{a:dn,b:sp.length}):"";$("bd-bar").style.width=(sp.length?dn/sp.length*100:0)+"%";
+  $("bd-sum").textContent=(sp.length?tr("bdProg",{a:dn,b:sp.length}):tr("bdEmpty"))+(blk.length?" · "+tr("bdBlkN",{n:blk.length}):"");
+  const doing=by("doing").filter(x=>!x.blk);
+  $("bd-su").innerHTML=(doing.length?`<p><b>${esc(tr("bdOn"))}</b> ${doing.map(x=>`<span class="bdsuc">${BDE[x.p]} ${esc(x.t||tr("plName"))}</span>`).join(" ")}</p>`:`<p class="muted">${esc(tr("bdOn0"))}</p>`)+(blk.length?`<p class="neg"><b>${esc(tr("bdWait"))}</b> ${blk.map(x=>esc(x.t||tr("plName"))).join(", ")}</p>`:"");
+  const r=B.retro;$("bd-retro").innerHTML=r?`<div class="bdre"><p>${esc(tr("bdRetro",{a:r.a,b:r.b}))}${r.ro?" "+esc(tr("bdRoll",{n:r.ro})):""}</p><div class="row"><button type="button" data-bdplan>${esc(tr("bdPlanW"))}</button><button type="button" class="ghost" data-bdrok>${esc(tr("bdOk"))}</button></div></div>`:"";
+  const L={backlog:"bdBack",todo:"bdTodo",doing:"bdDoing",done:"bdDone"},H={backlog:"bdHBack",todo:"bdHTodo",doing:"bdHDoing",done:"bdHDone"};
+  $("bd-tabs").innerHTML=BDC.map(c=>`<button type="button" role="tab" class="${c==col?"on":""}" aria-selected="${c==col}" data-bdcol="${c}">${esc(tr(L[c]))} <small>${I.filter(x=>x.st==c).length}</small></button>`).join("");
+  $("bd-cols").innerHTML=BDC.map(c=>{const l=by(c);return `<section class="bdcol" data-col="${c}"><h3>${esc(tr(L[c]))} <small>${l.length}</small></h3>${l.length?"":`<p class="muted bdhint">${esc(tr(H[c]))}</p>`}<ul class="bdl">${l.map(bdItem).join("")}</ul></section>`}).join("");
+  const fp=$("bd-fp");if(!fp.options.length||fp.dataset.l!=LANG){const v=fp.value||"";fp.innerHTML=bdPriOpts(v);fp.dataset.l=LANG}
+  $("bd-ft").innerHTML=B.kept>0?`<p>${tr("plKept",{a:'<b class="pos">'+fmt(B.kept)+"</b>"})}</p>`+(+S.goal.g>0?`<button type="button" class="ghost" data-bdkept>${esc(tr("plToGoal",{a:fmt(B.kept)}))} · ${esc(gName(S.goal))}</button>`:""):"";
+  try{renderTL()}catch(e){}}
+function bdFind(id){return S.board.items.find(x=>x.id==id)}
+$("bd-f").addEventListener("submit",e=>{e.preventDefault();const i=$("bd-fi"),t=i.value.trim();if(!t){i.focus();return}
+  const p=$("bd-fp").value,c=Math.abs(parseMoney($("bd-fc").value)||0),ph=matchMedia("(max-width:820px)").matches,cur=S.ui.bdCol||"todo";
+  const st=ph?(cur=="done"?"todo":cur):(p=="i"||p=="x"?"backlog":"todo"),x={id:gid(),t,p,c,st,d:false};bdStamp(x);S.board.items.push(x);
+  if(!ph&&st!=cur)S.ui.bdCol=st;i.value="";$("bd-fc").value="";save();renderBoard();i.focus()});
+$("bdc").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!$("bdc").contains(b))return;const d=b.dataset,B=S.board;
+  if(d.bdcol){S.ui.bdCol=d.bdcol;save();renderBoard();return}
+  if(d.bdx){BDX=BDX==d.bdx?null:d.bdx;renderBoard();if(BDX){const n=document.querySelector(`[data-bd="${BDX}"] [data-bdf=t]`);if(n&&!n.value)n.focus()}return}
+  if(d.bdrok!==undefined){B.retro=null;save();renderBoard();return}
+  if(d.bdplan!==undefined){B.retro=null;S.ui.bdCol="backlog";save();renderBoard();$("bdc").scrollIntoView({block:"start",behavior:"smooth"});return}
+  if(d.bdkept!==undefined){S.goal.b=(+S.goal.b||0)+B.kept;B.kept=0;save();try{renderGoal()}catch(x){}renderBoard();return}
+  const id=d.bdgo||d.bdblk||d.bddel||d.bdlog||d.bdyes||d.bdno,x=id&&bdFind(id);if(!x)return;
+  if(d.bdgo){bdSet(x,d.to);if(x.st=="backlog"||x.st=="done")BDX=null}
+  else if(d.bdblk)x.blk=!x.blk;
+  else if(d.bddel){if((x.t||"").trim()&&!confirm(tr("plDelQ",{t:x.t})))return;B.items=B.items.filter(z=>z!==x);BDX=null}
+  else if(d.bdlog){const lk=x.lk,gm=lk.startsWith("goal:")?lk.slice(5):null,dt=today(),m=dt.slice(0,7),o={v:x.t||tr("plName"),a:x.c,acct:$("f-acct").value||acctNames()[0]||"",cat:gm?"Goals":lk,d:dt,n:""};if(gm)o.goal=gm;(S.tx[m]=S.tx[m]||[]).push(o);x.lg=true;save();renderMonth()}
+  else if(d.bdyes){x.p="i";x.r="";x.st="backlog"}
+  else if(d.bdno){B.kept+=x.c||0;B.items=B.items.filter(z=>z!==x)}
+  save();renderBoard()});
+$("bdc").addEventListener("input",e=>{const f=e.target.dataset.bdf;if(!f)return;const x=bdFind(e.target.closest("[data-bd]").dataset.bd);if(!x)return;
+  if(f=="t"){x.t=e.target.value;const sp=e.target.closest("li").querySelector(".bdt>span");if(sp)sp.textContent=x.t||tr("plName");save()}
+  else if(f=="c"){x.c=Math.abs(parseMoney(e.target.value)||0);bdStamp(x);save()}});
+$("bdc").addEventListener("change",e=>{const f=e.target.dataset.bdf;if(!f||f=="t")return;const x=bdFind(e.target.closest("[data-bd]").dataset.bd);if(!x)return;
+  if(f=="c"){renderBoard();return}
+  x[f]=e.target.value;if(f=="p"){delete x.w;delete x.r;bdStamp(x)}save();renderBoard()});
 function renderTodo(){const D=tdData();document.querySelectorAll("[data-td]").forEach(sec=>{const k=sec.dataset.td,L=D[k],open=L.filter(x=>!x.d),done=L.filter(x=>x.d);
-  sec.querySelector("[data-tdn]").textContent=L.length?tr("todoLeft",{n:open.length}):"";
-  sec.querySelector("[data-tdu]").innerHTML=[...open,...done].map(x=>`<li class="${x.d?"dn":""}"><label><input type="checkbox" data-tdck="${esc(x.id)}" ${x.d?"checked":""}><span>${esc(x.t)}</span></label><button type="button" class="x" data-tddel="${esc(x.id)}" aria-label="${esc(tr("del"))}">✕</button></li>`).join("")||`<li class="tde muted">${esc(tr("todoEmpty"))}</li>`;
+  sec.querySelector(".tdhint").hidden=L.length>0;
+  sec.querySelector("[data-tdu]").innerHTML=[...open,...done].map(x=>`<li class="${x.d?"dn":""}"><label><input type="checkbox" data-tdck="${esc(x.id)}" ${x.d?"checked":""}><span>${esc(x.t)}</span></label>${+x.c>0?`<span class="grp">${esc(fmt(+x.c))}</span>`:""}<button type="button" class="x" data-tddel="${esc(x.id)}" aria-label="${esc(tr("del"))}">✕</button></li>`).join("")||`<li class="tde muted">${esc(tr("todoEmpty"))}</li>`;
   const c=sec.querySelector("[data-tdclr]");c.hidden=!done.length;c.textContent=tr("todoClear",{n:done.length})});
-  $("td-sum").textContent=[["misc","todoMisc"],["groc","todoGroc"]].map(([k,l])=>tr(l)+" "+tr("todoLeft",{n:D[k].filter(x=>!x.d).length})).join(" · ")}
+  const G=D.groc,est=G.filter(x=>!x.d).reduce((n,x)=>n+(+x.c||0),0),got=G.filter(x=>x.d).reduce((n,x)=>n+(+x.c||0),0),gc="Groceries",cap=+S.caps[gc]||0,
+    spent=(S.tx[S.month]||[]).filter(t=>t.cat==gc).reduce((n,t)=>n+(+t.a||0),0),left=cap-spent;
+  $("gr-ft").innerHTML=(est>0||cap>0?`<p class="muted">${[est>0?esc(tr("grEst",{x:fmt(est)})):"",cap>0?`<span class="${left-est<0?"neg":""}">${esc(tr("grLeft",{x:fmt(left),c:cn(gc)}))}</span>`:""].filter(Boolean).join(" · ")}</p>`:"")+(got>0?`<button type="button" data-grlog>${esc(tr("grLog",{x:fmt(got)}))}</button>`:"");
+  $("td-sum").textContent=G.length?tr("todoLeft",{n:G.filter(x=>!x.d).length})+(est>0?" · "+fmt(est):""):""}
+document.addEventListener("click",e=>{if(!e.target.closest("[data-grlog]"))return;const G=tdData().groc,got=G.filter(x=>x.d),a=Math.round(got.reduce((n,x)=>n+(+x.c||0),0)*100)/100;if(!(a>0))return;
+  const dt=today(),m=dt.slice(0,7);(S.tx[m]=S.tx[m]||[]).push({v:tr("grTrip"),a,acct:$("f-acct").value||acctNames()[0]||"",cat:"Groceries",d:dt,n:got.map(x=>x.t).join(", ").slice(0,120)});
+  S.todo.groc=G.filter(x=>!x.d);save();renderTodo();renderMonth()});
 document.addEventListener("submit",e=>{const f=e.target.closest("[data-tdf]");if(!f)return;e.preventDefault();const i=f.querySelector("[data-tdin]"),t=i.value.trim();if(!t)return;
-  tdData()[f.closest("[data-td]").dataset.td].unshift({id:Math.random().toString(36).slice(2,9),t,d:false});i.value="";save();renderTodo();i.focus()});
+  {const ci=f.querySelector("[data-tdc]"),c=ci?Math.abs(parseMoney(ci.value)||0):0;tdData()[f.closest("[data-td]").dataset.td].unshift({id:Math.random().toString(36).slice(2,9),t,d:false,...(c>0?{c}:{})});if(ci)ci.value=""}i.value="";save();renderTodo();i.focus()});
 document.addEventListener("change",e=>{const id=e.target.dataset&&e.target.dataset.tdck;if(!id)return;const L=tdData()[e.target.closest("[data-td]").dataset.td],x=L.find(z=>z.id===id);if(x){x.d=e.target.checked;save();renderTodo()}});
 document.addEventListener("click",e=>{const sec=e.target.closest("[data-td]");if(!sec)return;const k=sec.dataset.td,D=tdData();
   const del=e.target.closest("[data-tddel]");if(del){D[k]=D[k].filter(z=>z.id!==del.dataset.tddel);save();renderTodo()}
@@ -1555,7 +1735,7 @@ document.addEventListener("input",e=>{
 });
 $("month").value=S.month;
 $("month").onchange=e=>{S.month=e.target.value||S.month;save();renderMonth()};
-function todaySync(r){const now=new Date(),m=today().slice(0,7);$("today-d").textContent=now.toLocaleDateString(LANGS[LANG].h,{month:"long",day:"numeric",year:"numeric"});if(S.month!==m){S.month=m;$("month").value=m;save();if(r)renderMonth()}}
+function todaySync(r){try{if(S.board&&S.board.wk!==wkKey())renderBoard()}catch(e){}const now=new Date(),m=today().slice(0,7);$("today-d").textContent=now.toLocaleDateString(LANGS[LANG].h,{month:"long",day:"numeric",year:"numeric"});if(S.month!==m){S.month=m;$("month").value=m;save();if(r)renderMonth()}}
 todaySync();setInterval(()=>todaySync(1),60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)todaySync(1)});
 $("f-d").value=today();
 $("add-tx").onclick=()=>{
@@ -1573,8 +1753,19 @@ $("bk-copy").onclick=async()=>{
   try{await navigator.clipboard.writeText(t);$("bk-copy").textContent=tr("copied")}catch(e){$("bk").select();$("bk-copy").textContent=tr("selCopy")}
   S.ui.lastBackup=Date.now();save();renderHelp();
   setTimeout(()=>{$("bk-copy").textContent=tr("copyB")},2500)};
+const BKP={tx:["tx"],gp:["proj"],ex:["board","todo"]},BKL={tx:"bkTx",gp:"pjSwProject",ex:"tabTodo"};
+async function bkCopyTo(b,t){$("bk").value=t;const l=b.innerHTML;try{await navigator.clipboard.writeText(t);b.textContent=tr("copied")}catch(e){$("bk").select();b.textContent=tr("selCopy")}setTimeout(()=>{b.innerHTML=l},2500)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-bkp],[data-bkcsv]");if(!b)return;
+  if(b.dataset.bkp){const k=b.dataset.bkp,o={_part:k,v:1};BKP[k].forEach(f=>o[f]=S[f]);bkCopyTo(b,JSON.stringify(o));return}
+  const q=v=>{v=String(v??"");return /[\t\n"]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  const rows=allTx().sort((a,b)=>(a.d||"").localeCompare(b.d||"")).map(t=>[t.d,t.v,(t.cat=="Income"?1:-1)*(+t.a||0),t.acct,txCatL(t).replace(/^🎯 /,""),t.n].map(q).join("\t"));
+  bkCopyTo(b,[[tr("thDate"),tr("phVendor"),tr("phAmount"),tr("phAccount"),tr("thCat"),tr("notes")].join("\t"),...rows].join("\n"))});
 $("bk-show").onclick=()=>{$("bk").value=JSON.stringify(S);$("bk").select()};
-$("bk-load").onclick=()=>{try{const o=JSON.parse($("bk").value);if(!o.acc||!o.tx)throw 0;S=o;ensureUI();S.goal=S.goal||{t:"",g:0,b:0};S.goal.b=+S.goal.b||0;S.notes=S.notes||[];S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");S.month=today().slice(0,7);save();$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(S.goal.b);renderAcc();renderMonth();renderNotes()}catch(e){alert(tr("badBackup"))}};
+$("bk-load").onclick=()=>{try{const o=JSON.parse($("bk").value);
+  if(o&&o._part&&BKP[o._part]){const k=o._part;if(!BKP[k].some(f=>o[f]&&typeof o[f]=="object"))throw 0;if(!confirm(tr("bkPartQ",{p:tr(BKL[k])})))return;
+    BKP[k].forEach(f=>{if(o[f]&&typeof o[f]=="object")S[f]=o[f]});if(k=="tx")Object.values(S.tx).flat().forEach(t=>{if(t&&t.cat&&t.cat!=="Goals"&&!S.cats.includes(t.cat))S.cats.push(t.cat)});
+    if(k=="ex")delete S.board.retro;ensureUI();tdData();save();fillSelects();renderMonth();try{renderPJ()}catch(x){}try{renderBoard();renderTodo()}catch(x){}$("bk").value="";alert(tr("bkPartOk",{p:tr(BKL[k])}));return}
+  if(!o.acc||!o.tx)throw 0;S=o;ensureUI();S.goal=S.goal||{t:"",g:0,b:0};S.goal.b=+S.goal.b||0;S.notes=S.notes||[];S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");S.month=today().slice(0,7);save();$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(gSaved(S.goal));renderAcc();renderMonth();renderNotes();try{tdData();renderPJ();renderBoard();renderTodo()}catch(x){}}catch(e){alert(tr("badBackup"))}};
 $("reset").onclick=()=>{if(confirm(tr("eraseConfirm"))){S=fresh();ensureUI();save();$("month").value=S.month;$("goal-t").value="";$("goal-g").value="";$("goal-b").value="";F.bc={acct:"(All)",ex:[]};F.lg=LGDEF();renderAcc();renderMonth();renderNotes()}};
 /* ---------- animation helpers ---------- */
 const SMA=(a,v,d,x)=>`<animate attributeName="${a}" values="${v}" dur="${d}" repeatCount="indefinite" ${x||""}/>`;
@@ -1677,31 +1868,20 @@ function fUpdate(){
   $("fu-chart").innerHTML=fChart();try{plFoot()}catch(e){}}
 const PQ=[{k:"u",c:"q1",t:"plU",s:"plUa",h:"plUh",o:"plUs"},{k:"i",c:"q2",t:"plI",s:"plIa",h:"plIh",o:"plIs"},{k:"n",c:"q3",t:"plN",s:"plNa",h:"plNh",o:"plNs"},{k:"x",c:"q4",t:"plX",s:"plXa",h:"plXh",o:"plXs"}];
 function plBest(){const T=S.fut.sc.map(fTot),m=Math.max(0,...T);return m>0?{m,s:S.fut.sc[T.indexOf(m)].t}:null}
-function plLeft(col){return S.plan[col].filter(x=>!x.d).reduce((n,x)=>n+(Math.max(0,+x.c||0)),0)}
+function plLeft(col){return bdPlan()[col].filter(x=>!x.d).reduce((n,x)=>n+(Math.max(0,+x.c||0)),0)}
 function plToday(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function plDay(iso){try{const[y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(LANGS[LANG].h,{weekday:"short",month:"short",day:"numeric"})}catch(e){return iso}}
 function plAddDays(n){const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function plIso(ms){const d=new Date(ms);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function plWhen(ms){try{return new Date(ms).toLocaleString(LANGS[LANG].h,{weekday:"short",hour:"numeric",minute:"2-digit"})}catch(e){return ""}}
 function plStamp(c,x,fresh){if(c=="n"&&(fresh||!x.w))x.w=Date.now()+864e5;if(c=="x"&&(fresh||!x.r))x.r=plAddDays(30)}
-function plSched(){const open=S.plan.i.filter(x=>!x.d),t=plToday(),late=open.filter(x=>x.s&&x.s<t).length,none=open.filter(x=>!x.s).length,next=open.filter(x=>x.s&&x.s>=t).sort((a,b)=>a.s.localeCompare(b.s))[0];
+function plSched(){const open=bdPlan().i.filter(x=>!x.d),t=plToday(),late=open.filter(x=>x.s&&x.s<t).length,none=open.filter(x=>!x.s).length,next=open.filter(x=>x.s&&x.s>=t).sort((a,b)=>a.s.localeCompare(b.s))[0];
   let h="";
   if(next){const dd=Math.round((new Date(next.s+"T00:00")-new Date(t+"T00:00"))/864e5);h+=`<p>${tr("plNext",{t:"<b>"+esc(next.t||tr("plName"))+"</b>",d:'<span class="co">'+esc(plDay(next.s))+"</span>",w:esc(dd==0?tr("plToday"):dd==1?tr("plTmrw"):tr("plInDays",{n:dd}))})}</p>`}
   if(late)h+=`<p class="neg">${esc(tr("plLate",{n:late}))}</p>`;
   if(none)h+=`<p class="hint">${esc(tr("plNoDate",{n:none}))}</p>`;
   return h}
-function plFoot(){const b=plBest(),L={},cnt=c=>S.plan[c].filter(x=>!x.d).length;PQ.forEach(q=>L[q.k]=plLeft(q.k));
-  const mo=v=>{const n=Math.max(1,Math.ceil(v));return `<span class="co">${n} ${esc(tr(n==1?"unitM1":"unitM"))}${n>=24?` (${(n/12).toFixed(1)} ${esc(tr("unitY"))})`:""}</span>`};
-  PQ.forEach(q=>{const c=q.k,el=document.querySelector(`#pl [data-plf="${c}"]`);if(!el)return;const amt=L[c];if(c=="i"){el.innerHTML=plSched();return}
-    let h="";
-    if(amt>0){
-      if(c=="x")h+=`<p>${tr("plSkip",{a:'<b class="pos">'+fmt(amt)+"</b>"})}</p>`;
-      else if(!b)h+=`<p class="hint">${esc(tr("plNoSave"))}</p>`;
-      else if(c=="u")h+=`<p>${tr("plFundU",{m:mo(amt/b.m),a:"<b>"+fmt(b.m)+"</b>",s:esc(b.s)})}</p>`;
-      else h+=`<p>${tr("plFundN",{m:mo(amt/b.m)})}</p>`}
-    if(c=="n"){const cool=S.plan.n.filter(x=>!x.d&&x.w>Date.now()).length;if(cool)h+=`<p class="hint">${esc(tr("plCoolN",{n:cool}))}</p>`}
-    if(c=="x"&&S.plan.kept>0){h+=`<p>${tr("plKept",{a:'<b class="pos">'+fmt(S.plan.kept)+"</b>"})}</p>`;if(+S.goal.g>0)h+=`<button type="button" class="ghost" data-plgoal="1">${esc(tr("plToGoal",{a:fmt(S.plan.kept)}))}</button>`}
-    el.innerHTML=h});$("pl-sum").textContent=PQ.map(q=>tr(q.t).split(" ")[0]+" "+S.plan[q.k].filter(x=>!x.d).length).join(" · ");try{renderTL()}catch(e){}}
+function plFoot(){try{renderTL()}catch(e){}}
 const QUOTES=[["Every gold piece you save is a slave to work for you. Every copper it earns is its child that also can earn for you. If you would become wealthy, then what you save must earn, and its children must earn, that all may help to give to you the abundance you crave.", "George S. Clason, The Richest Man in Babylon"], ["The rich ruleth over the poor, and the borrower is servant to the lender.", "Proverbs 22:7 (KJV)"], ["A man is literally what he thinks, his character being the complete sum of all his thoughts.", "James Allen, As a Man Thinketh"], ["Very little indeed is necessary for living a happy life.", "Marcus Aurelius, Meditations (tr. George Long)"], ["Economy is not a natural instinct, but the growth of experience, example, and forethought.", "Samuel Smiles, Thrift"], ["Of things some are in our power, and others are not.", "Epictetus, Enchiridion (tr. George Long)"], ["Trust thyself: every heart vibrates to that iron string.", "Ralph Waldo Emerson, Self-Reliance"], ["He who is satisfied with his lot is rich; he who goes on acting with energy has a (firm) will.", "Lao Tzu, Tao Te Ching (tr. James Legge)"], ["Do, every day, all that you can do that day, and do each act in an efficient manner.", "Wallace D. Wattles, The Science of Getting Rich"], ["“Heaven helps those who help themselves” is a well-tried maxim…", "Samuel Smiles, Self-Help"], ["It is not the man who has too little, but the man who craves more, that is poor.", "Seneca, Letters to Lucilius"], ["Greatness consists not in the holding of some future office, but really consists in doing great deeds with little means…", "Russell H. Conwell, Acres of Diamonds"], ["First get thee an army of golden slaves and then many a rich banquet may you enjoy without regret.", "George S. Clason, The Richest Man in Babylon"], ["Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase.", "Proverbs 13:11 (KJV)"], ["Men are anxious to improve their circumstances, but are unwilling to improve themselves; they therefore remain bound.", "James Allen, As a Man Thinketh"], ["Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.", "Marcus Aurelius, Meditations (tr. George Long)"], ["Freak the fuck out\nand panic sell\neverything right now.\n\nIt's fucking over.", "Warren Buffett (he never said this)"], ["Let no man say that he can not economize.", "Samuel Smiles, Thrift"], ["Men are disturbed not by the things which happen, but by the opinions about the things.", "Epictetus, Enchiridion (tr. George Long)"], ["Insist on yourself; never imitate.", "Ralph Waldo Emerson, Self-Reliance"], ["The journey of a thousand li commenced with a single step.", "Lao Tzu, Tao Te Ching (tr. James Legge)"], ["There is a Science of getting rich, and it is an exact science, like algebra or arithmetic.", "Wallace D. Wattles, The Science of Getting Rich"], ["The spirit of self-help is the root of all genuine growth in the individual.", "Samuel Smiles, Self-Help"], ["A part of all you earn is yours to keep.", "George S. Clason, The Richest Man in Babylon"], ["There is treasure to be desired and oil in the dwelling of the wise; but a foolish man spendeth it up.", "Proverbs 21:20 (KJV)"], ["Self-control is strength; Right Thought is mastery; Calmness is power.", "James Allen, As a Man Thinketh"], ["No longer talk at all about the kind of man that a good man ought to be, but be such.", "Marcus Aurelius, Meditations (tr. George Long)"], ["Thrift produces capital, and capital is the conserved result of labor.", "Samuel Smiles, Thrift"], ["Never say about anything, I have lost it, but say I have restored it.", "Epictetus, Enchiridion (tr. George Long)"], ["Nothing can bring you peace but yourself.", "Ralph Waldo Emerson, Self-Reliance"], ["Who is content needs fear no shame.", "Lao Tzu, Tao Te Ching (tr. James Legge)"], ["Wealth, like a tree, grows from a tiny seed.", "George S. Clason, The Richest Man in Babylon"], ["Opportunity is a haughty goddess who wastes no time with those who are unprepared.", "George S. Clason, The Richest Man in Babylon"], ["Where the determination is, the way can be found.", "George S. Clason, The Richest Man in Babylon"]];
 let QI=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)%QUOTES.length;
 function allQ(){const mine=Array.isArray(S.ui.myQ)?S.ui.myQ.filter(q=>q&&q.t).map(q=>[q.t,q.a||"",q.id]):[];return QUOTES.concat(mine)}
@@ -1721,7 +1901,7 @@ renderLines();
 {const w=$("lines-b"),h=w.querySelector(".lnh"),set=v=>{w.classList.toggle("open",v);h.setAttribute("aria-expanded",String(v))};set(!!S.ui.lnOpen);
  const tg=()=>{S.ui.lnOpen=!w.classList.contains("open");set(S.ui.lnOpen);save()};h.addEventListener("click",tg);h.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();tg()}})}
 $("q-p").onclick=()=>{QI--;renderQuote()};$("q-n").onclick=()=>{QI++;renderQuote()};renderQuote();
-function renderTL(){const P=S.plan,t=plToday(),ev=[],b=plBest();
+function renderTL(){const P=bdPlan(),t=plToday(),ev=[],b=plBest();
   P.i.filter(x=>!x.d&&x.s).forEach(x=>ev.push({d:x.s,q:"q2",l:tr("tlPlan",{t:x.t||tr("plName")})}));
   P.n.filter(x=>!x.d&&x.w).forEach(x=>ev.push({d:plIso(x.w),q:"q3",l:tr("tlDecide",{t:x.t||tr("plName")}),tm:x.w>Date.now()?(()=>{try{return new Date(x.w).toLocaleTimeString(LANGS[LANG].h,{hour:"numeric",minute:"2-digit"})}catch(e){return ""}})():""}));
   P.x.filter(x=>x.r).forEach(x=>ev.push({d:x.r,q:"q4",l:tr("tlCheck",{t:x.t||tr("plName")})}));
@@ -1739,26 +1919,7 @@ function renderTL(){const P=S.plan,t=plToday(),ev=[],b=plBest();
   $("tlb").innerHTML=h+tk+"</div></div>";
   {const nx=up[0];$("tl-sum").textContent=(past.length?tr("tlLateN",{n:past.length})+" · ":"")+(nx?tr("tlNextS",{d:plDay(nx.d),l:nx.l}):"")}
   const sc=$("tlb").querySelector(".tlh"),nw=sc.querySelector(".now");if(nw&&document.documentElement.dir!="rtl")sc.scrollLeft=Math.max(0,nw.offsetLeft-(past.length?150:8))}
-function renderPlan(){const P=S.plan;P.n.forEach(x=>{if(!x.w)x.w=Date.now()});P.x.forEach(x=>plStamp("x",x));const col=q=>{const c=q.k,L=P[c];
-  return `<div class="plc ${q.c}${L.some(x=>(x.t||"").trim())?" has":""}"><h3>${esc(tr(q.t))}<small>${esc(tr(q.s))}</small></h3><p class="hint">${esc(tr(q.h))}</p>`+
-  (L.length?L.map((x,k)=>`<div class="pli${x.d?" dn":""}" data-pl="${x.id}" data-col="${c}"><span class="rk">${k+1}!</span>${c=="x"?`<span class="pcbx"></span>`:`<input type="checkbox" data-pf="d" ${x.d?"checked":""} aria-label="${esc(tr("plDone"))}">`}<input class="nm" data-pf="t" value="${esc(x.t)}" placeholder="${esc(tr("plName"))}" aria-label="${esc(tr("plName"))}">${c=="i"?`<label class="pdt${x.s&&!x.d&&x.s<plToday()?" late":""}"><span>${esc(tr("plDate"))}</span><input type="date" data-pf="s" value="${esc(x.s||"")}" aria-label="${esc(tr("plDate"))}"></label>`:`<input class="ct money" data-pf="c" type="text" inputmode="decimal" autocomplete="off" value="${esc(fmtIn(+x.c||0))}" placeholder="${esc(tr("plCost"))}" aria-label="${esc(tr("plCost"))}">`}${c=="n"&&!x.d?(x.w>Date.now()?`<span class="pchip">⏳ ${esc(tr("plCool",{d:plWhen(x.w)}))}</span>`:`<span class="pchip rd">✅ ${esc(tr("plReady"))}</span>`):""}${c=="x"?`<label class="pdt${x.r&&x.r<=plToday()?" due":""}"><span>${esc(tr("plBack"))}</span><input type="date" data-pf="r" value="${esc(x.r||"")}" aria-label="${esc(tr("plBack"))}"></label>`:""}<span class="bt">${k?`<button type="button" class="ghost" data-plup="${x.id}" aria-label="${esc(tr("plUp"))}" title="${esc(tr("plUp"))}">↑</button>`:""}<select data-plmv="${x.id}" aria-label="${esc(tr("plMove"))}" title="${esc(tr("plMove"))}">${PQ.map(o=>`<option value="${o.k}"${o.k==c?" selected":""}>${esc(tr(o.o))}</option>`).join("")}</select><button type="button" class="ghost" data-pldel="${x.id}" aria-label="${esc(tr("plDel"))}" title="${esc(tr("plDel"))}">✕</button></span>${c=="x"&&x.r&&x.r<=plToday()?`<div class="pask"><b>${esc(tr("plAsk"))}</b><button type="button" data-plyes="${x.id}">${esc(tr("plYes"))}</button><button type="button" class="ghost" data-plno="${x.id}">${esc(tr("plNo"))}</button></div>`:""}</div>`).join(""):`<div class="empty">${esc(tr("plEmpty"))}</div>`)+
-  `<button type="button" class="ghost pla" data-pladd="${c}">${esc(tr("plAdd"))}</button><div class="plf" data-plf="${c}"></div></div>`};
-  $("plb").innerHTML=`<div class="pax" aria-hidden="true"><span></span><span>${esc(tr("plAxU"))}</span><span>${esc(tr("plAxN"))}</span></div><div class="plg"><span class="pay" aria-hidden="true">${esc(tr("plAyI"))}</span>${col(PQ[0])}${col(PQ[1])}<span class="pay" aria-hidden="true">${esc(tr("plAyN"))}</span>${col(PQ[2])}${col(PQ[3])}</div>`;plFoot()}
 $("pltl").addEventListener("click",e=>{const b=e.target.closest("[data-tls]");if(!b)return;const sc=$("tlb").querySelector(".tlh");if(sc)sc.scrollBy({left:(+b.dataset.tls)*(document.documentElement.dir=="rtl"?-1:1)*Math.max(200,sc.clientWidth*.7),behavior:"smooth"})});
-$("pl").addEventListener("input",e=>{const t=e.target,r=t.closest("[data-pl]");if(!r)return;const x=S.plan[r.dataset.col].find(z=>z.id==r.dataset.pl);if(!x)return;
-  if(t.dataset.pf=="t"){x.t=t.value;const qc=t.closest(".plc");if(qc)qc.classList.toggle("has",S.plan[r.dataset.col].some(z=>(z.t||"").trim()))}else if(t.dataset.pf=="c")x.c=Math.abs(parseMoney(t.value));else if(t.dataset.pf=="r"){x.r=t.value;save();renderPlan();return}else if(t.dataset.pf=="s"){x.s=t.value;const lb=t.closest(".pdt");if(lb)lb.classList.toggle("late",!!x.s&&!x.d&&x.s<plToday())}else return;save();plFoot()});
-$("pl").addEventListener("change",e=>{const t=e.target,r=t.closest("[data-pl]");if(!r)return;const P=S.plan,c=r.dataset.col,k=P[c].findIndex(z=>z.id==r.dataset.pl);if(k<0)return;
-  if(t.dataset.pf=="d"){P[c][k].d=t.checked;r.classList.toggle("dn",t.checked);const lb=r.querySelector(".pdt");if(lb){const x=P[c][k];lb.classList.toggle("late",!!x.s&&!x.d&&x.s<plToday())}save();plFoot()}
-  else if(t.dataset.plmv&&t.value!=c&&P[t.value]){const it=P[c].splice(k,1)[0];plStamp(t.value,it,true);P[t.value].push(it);save();renderPlan()}});
-$("pl").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const P=S.plan,find=id=>{for(const q of PQ){const k=P[q.k].findIndex(z=>z.id==id);if(k>-1)return[q.k,k]}return[]};
-  if(b.dataset.pladd){const id=fid(),it={id,t:"",c:0,d:false};plStamp(b.dataset.pladd,it,true);P[b.dataset.pladd].push(it);save();renderPlan();const n=document.querySelector(`#pl [data-pl="${id}"] .nm`);if(n)n.focus();return}
-  if(b.dataset.plgoal){S.goal.b=(+S.goal.b||0)+S.plan.kept;S.plan.kept=0;save();try{renderGoal()}catch(x){}renderPlan();return}
-  if(b.dataset.plyes||b.dataset.plno){const[c,k]=find(b.dataset.plyes||b.dataset.plno);if(!c)return;const it=P[c].splice(k,1)[0];
-    if(b.dataset.plyes){it.s="";P.i.push(it)}else S.plan.kept+=Math.max(0,+it.c||0);save();renderPlan();return}
-  const id=b.dataset.plup||b.dataset.pldel;if(!id)return;const[c,k]=find(id);if(!c)return;
-  if(b.dataset.plup&&k>0){const L=P[c];[L[k-1],L[k]]=[L[k],L[k-1]]}
-  else if(b.dataset.pldel){if(P[c][k].t&&!confirm(tr("plDelQ",{t:P[c][k].t})))return;P[c].splice(k,1)}
-  save();renderPlan()});
 function renderFut(force){
   $("fu-guide").hidden=!!S.ui.hideFut;
   const F2=S.fut;if(!F2.sc.length){F2.sc.push({id:fid(),t:tr("scName",{n:1}),rows:Object.keys(S.caps).length?fBudgetRows():[{id:fid(),n:cn("Income"),a:0},{id:fid(),n:tr("scCostDef"),a:0}]})}
@@ -1854,7 +2015,7 @@ function pjHist(){
   $("pj-h").innerHTML=P.tx.length?P.tx.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>{const it=P.items.find(i=>i.id===t.item);return `<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td>${fmt(t.a)}</td><td>${esc(t.acct)}</td><td>${esc(it?pjName(it):"")}</td><td>${esc(t.n)}</td><td class="tact"><button class="x" data-pjte="${esc(t.id)}" title="${esc(tr("editL"))}" aria-label="${esc(tr("editL"))}">✏️</button><button class="x" data-pjtx="${esc(t.id)}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(PEDT===t.id?pjEdRow(t):"")}).join(""):`<tr><td colspan="7" class="muted">${tr("pjNoTx")}</td></tr>`;
 }
 function renderPJ(){
-  if(!$("pl").contains(document.activeElement))renderPlan();
+  try{renderTL()}catch(e){}
   const P=S.proj;
   $("pj-rows").innerHTML=P.items.map((it,i)=>{const a=pjAct(it.id),ov=+it.p>0&&a>it.p;return `<tr><td><input data-pji="${i}" data-f="n" value="${esc(it.n)}" placeholder="${esc(tr("pjItemPh"))}"></td><td><input class="money" type="text" inputmode="decimal" autocomplete="off" data-pji="${i}" data-f="p" value="${fmtIn(+it.p||0)}" placeholder="$0.00"></td><td class="${ov?"neg":""}" data-pja="${it.id}">${fmt(a)}</td><td><button class="x" data-pjdel="${i}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(PDEL===i?pjDelRow(i):"")}).join("");
   pjSel();pjAcct();pjHist();
@@ -1919,7 +2080,7 @@ function setView(v){S.ui.view=v;if(v=="future")renderFut(true);document.body.dat
 $("viewsw").onclick=e=>{const b=e.target.closest("button");if(b){setView(b.dataset.view);save();scrollTo(0,0)}};
 $("pj-d").value=today();
 document.body.dataset.tab=RETURNING?"home":"welcome";
-renderTodo();setView(!RETURNING?"welcome":["project","future","todo","add"].includes(S.ui.view)?S.ui.view:"budget");
+renderTodo();renderBoard();setView(!RETURNING?"welcome":["project","future","todo","add"].includes(S.ui.view)?S.ui.view:"budget");
 $("logc").classList.toggle("cl",!!S.ui.logCl);
 document.querySelectorAll(".colc").forEach(c=>{const h=c.querySelector(".clh"),k=c.dataset.ck,set=v=>{document.querySelectorAll(`.colc[data-ck="${k}"]`).forEach(x=>{x.classList.toggle("shut",v);x.querySelector(".clh").setAttribute("aria-expanded",String(!v))})};set(!!S.ui[k]);
   const tg=()=>{S.ui[k]=!c.classList.contains("shut");set(S.ui[k]);save()};h.addEventListener("click",tg);h.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();tg()}})});
