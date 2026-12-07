@@ -220,14 +220,14 @@ html.sbmin .bar-top #set-b,html.sbmin .bar-top #pers-b,html.sbmin .bar-top #help
 .psum{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end}.psum .gfl{flex:1 1 180px}.pjfig{flex:0 0 190px;margin-inline-start:auto;margin-top:-34px;display:flex;flex-direction:column;align-items:center}.pjfig .mbub{margin-bottom:8px;font-size:13px;max-width:190px}#pj-scene svg{width:118px;height:auto;display:block;overflow:visible}@media(max-width:600px){.pjfig{flex-basis:100%;margin:4px auto 0}}.psum:has(.pjfig){align-items:center}.pstat{flex:1 1 180px;display:flex;flex-direction:column;gap:2px;font-size:14px}
 .ptb{min-width:0}.ptb td{padding:4px 6px}.ptb input{width:100%}.ptb tfoot th{color:var(--tx);font-weight:700}#pj-err{color:var(--rd);font-size:13px;min-height:18px;margin:6px 0 0}
 @media(min-width:821px){body[data-view=add] #bview>:not(#addc):not(#logc){display:none!important}body[data-view=budget] #addc{display:none}body[data-view=project] #bview,body[data-view=welcome] #bview,body[data-view=future] #bview,body[data-view=todo] #bview{display:none}body[data-view=todo] #tview{display:block}body[data-view=future] #fview{display:block}body[data-view=project] #pview{display:block}body[data-view=welcome] #wview{display:block}}
-@media(max-width:820px){body[data-tab=welcome] #wview{display:block}body[data-tab=welcome] #bview{display:none}body:not([data-tab=home]) #whyb{display:none}#viewsw{display:none}.hm{grid-template-columns:1fr}#homec,#capc{display:none}body[data-tab=home] #homec,body[data-tab=acc] #capc{display:block}body[data-tab=home] #nwc,body[data-tab=home] .flow,body[data-tab=home] #catc,body[data-tab=home] #logc{display:none}body:not([data-tab=home]):not([data-tab=budget]) #startc,body:not([data-tab=home]):not([data-tab=budget]) #sampb,body:not([data-tab=home]):not([data-tab=budget]) #remb{display:none}}
+@media(max-width:820px){body[data-tab=welcome] #wview{display:block}body[data-tab=welcome] #bview{display:none}body:not([data-tab=home]) #whyb{display:none}#viewsw{display:none}.hm{grid-template-columns:1fr}#homec,#capc,#hgc{display:none}body[data-tab=home] #homec,body[data-tab=home] #hgc:not([hidden]),body[data-tab=acc] #capc{display:block}body[data-tab=home] #nwc,body[data-tab=home] .flow,body[data-tab=home] #catc,body[data-tab=home] #logc{display:none}body:not([data-tab=home]):not([data-tab=budget]) #startc,body:not([data-tab=home]):not([data-tab=budget]) #sampb,body:not([data-tab=home]):not([data-tab=budget]) #remb{display:none}}
 .banr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}.banr[hidden],#startc[hidden]{display:none}#startc{margin-bottom:12px}
 .bbtn{display:flex;gap:6px}.stl{list-style:none;padding:0;margin:0 0 10px}.stl li{padding:4px 0;display:flex;gap:8px;align-items:center}
 .stl label{display:flex;gap:10px;align-items:center;flex:1;cursor:pointer}.stl input{width:20px;height:20px;padding:0;flex:none;accent-color:var(--gr)}.stl input:disabled{cursor:default}
 .stl li.dn span{text-decoration:line-through;color:var(--mu)}.sg{padding:2px 12px;font-size:13px;flex:none}
 .stbar{height:6px;border-radius:3px;background:var(--bd);overflow:hidden;margin:0 0 8px}.stbar i{display:block;height:100%;width:0;background:var(--gr);transition:width .4s}
 #help-b{flex:none;width:34px;padding:6px 0;font-weight:700}
-#qc .qh{display:flex;justify-content:space-between;align-items:center;gap:8px}#qc h3{margin:0;font-size:15px}#qc .qn{display:flex;gap:6px}#qc .qn button{width:38px;height:34px;padding:0;font-size:20px;line-height:1}#qc blockquote{white-space:pre-line;margin:10px 0 6px;padding-inline-start:14px;border-inline-start:4px solid #22c55e;font-size:17px;line-height:1.5;font-style:italic}#qc #q-a{margin:0;font-size:13px}:is(#setd,#persd) .sets{border-top:1px solid var(--bd);padding:12px 0 4px}:is(#setd,#persd) .seth{margin:0 0 8px;font-size:16px}:is(#setd,#persd) .setb{border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}:is(#setd,#persd) .setb>*{margin:0}:is(#setd,#persd) h4{margin:0;font-size:14px}:is(#setd,#persd) .setb textarea,:is(#setd,#persd) .setb input:not([type=file]),:is(#setd,#persd) .setb select{width:100%}:is(#lines-b,#bgset) .lnh{cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center}:is(#lines-b,#bgset) .lnh::after{content:"\25b8";color:var(--mu)}:is(#lines-b,#bgset).open .lnh::after{content:"\25be"}:is(#lines-b,#bgset) .lnbd{display:none;width:100%;flex-direction:column;gap:6px}:is(#lines-b,#bgset).open .lnbd{display:flex}#ln-f{width:100%;display:flex;flex-direction:column;gap:8px}#ln-f label{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:600}#ln-f input{width:100%;font-weight:400}#q-list{list-style:none;padding:0;margin:0;width:100%}#q-list li{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px dashed var(--bd);font-size:14px}#q-list small{color:var(--mu)}#q-list[hidden]{display:none}#q-ft{min-height:80px;width:100%;font:inherit;background:var(--inp);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px}#qc #q-a::before{content:"— "}
+#qc .qh{display:flex;justify-content:space-between;align-items:center;gap:8px}#qc h3{margin:0;font-size:15px}#qc .qn{display:flex;gap:6px}#qc .qn button{width:38px;height:34px;padding:0;font-size:20px;line-height:1}#qc blockquote{white-space:pre-line;margin:10px 0 6px;padding-inline-start:14px;border-inline-start:4px solid #22c55e;font-size:17px;line-height:1.5;font-style:italic}#qc #q-a{margin:0;font-size:13px}:is(#setd,#persd) .sets{border-top:1px solid var(--bd);padding:12px 0 4px}:is(#setd,#persd) .seth{margin:0 0 8px;font-size:16px}:is(#setd,#persd) .setb{border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}:is(#setd,#persd) .setb>*{margin:0}:is(#setd,#persd) h4{margin:0;font-size:14px}:is(#setd,#persd) .setb textarea,:is(#setd,#persd) .setb input:not([type=file]),:is(#setd,#persd) .setb select{width:100%}:is(#lines-b,#bgset,.pcl) .lnh{cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center}:is(#lines-b,#bgset,.pcl) .lnh::after{content:"\25b8";color:var(--mu)}:is(#lines-b,#bgset,.pcl).open .lnh::after{content:"\25be"}:is(#lines-b,#bgset,.pcl) .lnbd{display:none;width:100%;flex-direction:column;gap:6px}:is(#lines-b,#bgset,.pcl).open .lnbd{display:flex}#ln-f{width:100%;display:flex;flex-direction:column;gap:8px}#ln-f label{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:600}#ln-f input{width:100%;font-weight:400}#q-list{list-style:none;padding:0;margin:0;width:100%}#q-list li{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px dashed var(--bd);font-size:14px}#q-list small{color:var(--mu)}#q-list[hidden]{display:none}#q-ft{min-height:80px;width:100%;font:inherit;background:var(--inp);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px}#qc #q-a::before{content:"— "}
 dialog#aboutd .abn{line-height:1.55;margin:0;font-size:15px}.wlh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}.wlh h2{margin:0}
 dialog#aboutd,dialog#helpd,dialog#setd,dialog#persd{border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);max-width:560px;width:calc(100% - 32px);max-height:85vh;overflow:auto;padding:0}
 #aboutd::backdrop,#helpd::backdrop,#setd::backdrop,#persd::backdrop{background:rgba(0,0,0,.45)}.hin{padding:16px}.hh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.hh h2{margin:0;font-size:17px}
@@ -287,7 +287,7 @@ html.sbmin .bar-top>.row .sbl{display:inline}
 .acc .agrp2{margin-top:0}.acc .agrp2>h2.agh2{display:flex;justify-content:flex-start;align-items:baseline;flex-wrap:wrap;gap:4px 14px;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;padding-inline-end:36px;margin:0;font-size:16px;font-weight:700;text-align:start}.acc .agrp2>h2.agh2::after{top:50%;transform:translateY(-50%);inset-inline-end:14px}.acc .agrp2>h2 .chs{color:var(--mu);font-weight:500;font-size:13px}.acc .agrp2.shut>h2{margin-bottom:0}.acc .agrp2>.clb{margin-top:10px}
 
 #goalc .gpic{display:none}
-@media(min-width:821px){.nwtop:has(.flow:not(.shut)) #goalc.shut{align-self:stretch;display:flex;flex-direction:column}.nwtop:has(.flow:not(.shut)) #goalc.shut>h2{margin-bottom:0;border-radius:12px 12px 0 0}.nwtop:has(.flow:not(.shut)) #goalc.shut .gpic{display:block;flex:1;min-height:120px;margin:0 -14px -14px;border-radius:0 0 12px 12px;overflow:hidden}}
+@media(min-width:821px){.nwtop #goalc.shut{align-self:stretch;display:flex;flex-direction:column}.nwtop #goalc.shut>h2{margin-bottom:0;border-radius:12px 12px 0 0}.nwtop #goalc.shut .gpic{display:block;flex:1;min-height:170px;margin:0 -14px -14px;border-radius:0 0 12px 12px;overflow:hidden}}
 .nwtop #goalc .gpic{position:relative}.gph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:14px;width:100%;height:100%;background:transparent;border:0;border-radius:0 0 12px 12px;color:var(--tx);padding:10px 16px;cursor:pointer}.gph:hover{background:color-mix(in srgb,var(--ac) 6%,transparent)}.gph svg{height:100%;max-height:160px;width:auto;aspect-ratio:140/136;flex:none}
 .gpb{position:relative;background:var(--inp);border:1.5px solid var(--bd);border-radius:14px;padding:10px 14px;font-weight:700;font-size:15px;max-width:230px;text-align:start;line-height:1.35}.gpb::before{content:"";position:absolute;inset-inline-start:-9px;top:22px;border:8px solid transparent;border-inline-end-color:var(--bd);border-inline-start:0}
 
@@ -340,6 +340,16 @@ body.hasbg{background:transparent}html:has(body.hasbg){background:var(--bg)}
 body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-tab=todo] .ti,body[data-tab=add] #tabs [data-tab=add] .ti,body[data-tab=budget] #tabs [data-tab=budget] .ti,body[data-tab=project] #tabs [data-tab=project] .ti{transform:translateY(-4px) scale(1.28);background:color-mix(in srgb,var(--ac) 20%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--ac) 35%,transparent);animation:tipop .45s ease}
 @keyframes tipop{0%{transform:translateY(0) scale(1)}55%{transform:translateY(-6px) scale(1.38)}100%{transform:translateY(-4px) scale(1.28)}}
 @media(prefers-reduced-motion:reduce){#tabs .ti{transition:none;animation:none!important}}}
+.gch{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.gchip{height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--inp);color:var(--tx);font-size:14px;font-weight:600;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gchip.on{background:#a21caf;border-color:#a21caf;color:#fff}.gchip.gadd{background:transparent;border-style:dashed;color:var(--mu)}
+.gct{font-size:12.5px;color:var(--mu);margin-top:-2px}.gdel{align-self:flex-start;font-size:13px;height:32px;padding:0 10px}
+#hgc h2{margin:0 0 8px}#hgl{display:flex;flex-direction:column;gap:4px}
+.hgr{display:grid;grid-template-columns:1fr;gap:5px;width:100%;text-align:start;background:transparent;border:0;border-top:1px solid var(--bd);border-radius:0;padding:10px 2px;color:var(--tx);font:inherit;cursor:pointer;height:auto}.hgr:first-child{border-top:0;padding-top:2px}
+.hgt{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.hgt b{font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hgt small{font-size:13px;font-weight:700;flex:none}
+.hgb{display:block;height:10px;border-radius:99px;background:var(--inp);border:1px solid var(--bd);overflow:hidden}.hgb i{display:block;height:100%;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:99px}
+.hgs{font-size:13px;color:var(--mu)}.hgr.done .hgs{color:var(--gr)}
+#whyc>.clb{margin-top:8px}#hgc[hidden]{display:none!important}
+.pcl .lnbd>.ltsg,.pcl .lnbd>#q-list{width:100%}.pcl .lnh{margin:0}.pcl.open .lnh{margin-bottom:8px}
 </style></head>
 <body data-tab="home">
 <div id="bgl" class="pfr" aria-hidden="true"><i class="bl1"></i><i class="bl2"></i><i class="bl3"></i></div>
@@ -362,12 +372,13 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 <div class="two nwg nwtop">
     <div class="card flow colc" data-ck="nwCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="flowH">🧭 Net Worth Breakdown</span></h2><div class="clb"><div id="flow"></div></div></div>
     <div class="card colc" id="goalc" data-ck="goalCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span id="goalh">🎯 Goal</span><span class="chs" id="goal-sum"></span><span class="gsb" id="goal-sbar" aria-hidden="true" hidden><i id="goal-sfill"></i></span></h2><div class="clb">
-      <p class="muted" data-t="hintGoal" style="margin:0 0 10px"></p>
+      <div class="gch" id="goal-ch"></div>
+  <p class="muted" id="goal-hint" data-t="hintGoal" style="margin:0 0 10px"></p>
       <div class="gl">
         <div class="gf">
           <input id="goal-t" maxlength="60" data-ph="goalPh" data-aria="goalNameAria" placeholder="What are you saving for?" aria-label="Goal name">
           <label class="gfl"><span data-t="goalAmt">Goal amount</span><input id="goal-g" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$0.00"></label>
-          <label class="gfl"><span data-t="goalSaved">Saved so far</span><input id="goal-b" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$0.00"></label>
+          <label class="gfl"><span data-t="goalSaved">Saved so far</span><input id="goal-b" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$0.00"></label><small class="gct" id="goal-ct" hidden></small><button type="button" class="ghost gdel" id="goal-del" hidden></button>
         </div>
         <div class="rx" id="rx" hidden><div class="rxb" id="rxb"></div><div id="rxs" aria-hidden="true"></div></div>
         <div class="gv">
@@ -415,6 +426,7 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 </div>
 
 <div class="card" id="homec"><h2 data-t="homeH">Left to spend</h2><div class="hm"><div class="hms"><div class="mbub ok" id="mbub"></div><div id="mscene"></div><div class="mamt" id="mamt" hidden></div></div><div id="hmcats"></div></div></div>
+<div class="card" id="hgc" hidden><h2>🎯 <span data-t="cGoals">Savings goals</span></h2><div id="hgl"></div></div>
 <div class="card" id="whyb" hidden><b data-t="whyRemember">Remember your why</b><p class="why" id="whyt" style="margin:6px 0 0"></p></div>
 
 <i id="acc-slot" hidden></i>
@@ -453,7 +465,7 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 <div id="wview"><div class="wl">
  <div class="card wlh"><h2 id="wl-t"></h2></div>
  <div id="wl-slot" class="wl-slot"></div>
- <div class="card"><h2 data-t="wlWhyH">Your Why</h2><p class="muted" id="wl-whyp" data-t="wlWhyP"></p><p class="why" id="wl-bp" hidden data-t="wlBackP"></p><textarea id="wl-why" data-ph="wlWhyPh" placeholder="My why is…"></textarea><button id="wl-go" data-t="wlGo">Go to my budget</button></div>
+ <div class="card colc" id="whyc" data-ck="whyCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="wlWhyH">My Why</span><span class="chs" id="why-sum"></span></h2><div class="clb"><p class="muted" id="wl-whyp" data-t="wlWhyP"></p><p class="why" id="wl-bp" hidden data-t="wlBackP"></p><textarea id="wl-why" data-ph="wlWhyPh" placeholder="My why is…"></textarea><button id="wl-go" data-t="wlGo">Go to my budget</button></div></div>
  <div class="card" id="qc"><div class="qh"><h3 data-t="qH">💬 Quote of the day</h3><div class="qn"><button type="button" class="ghost" id="q-p" data-aria="tlPrev" aria-label="Earlier">‹</button><button type="button" class="ghost" id="q-n" data-aria="tlNext" aria-label="Later">›</button></div></div><blockquote id="q-t" lang="en"></blockquote><p id="q-a" class="muted"></p></div>
 </div></div>
 <i id="fv-slot" hidden></i>
@@ -491,16 +503,15 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 <div id="notes"></div>
 <dialog id="setd"><div class="hin"><div class="hh"><h2 data-t="setH">Settings</h2><button class="ghost" id="set-x" data-t="closeB">Close</button></div>
 
-<button type="button" class="ghost" data-pers="1" style="margin:4px 0 10px"><span data-t="setPersH">🎨 Personalization</span> ›</button>
-<section class="sets"><h3 class="seth" data-t="setBakH">💾 Backup &amp; privacy</h3><details class="card" id="bkc"><summary data-t="backupH">Backup &amp; restore</summary>
+<section class="sets" style="border-top:0;padding-top:0"><h3 class="seth" data-t="setBakH">💾 Backup &amp; privacy</h3><details class="card" id="bkc"><summary data-t="backupH">Backup &amp; restore</summary>
   <p class="muted" data-t="backupHelp">Copy this text somewhere safe. To restore, paste it back and press Restore.</p>
   <textarea id="bk"></textarea>
   <div class="row"><button id="bk-copy" data-t="copyB">Copy backup</button><button id="bk-show" class="ghost" data-t="showB">Show backup</button><button id="bk-load" data-t="restoreB">Restore</button><button id="reset" class="ghost" data-t="resetB">Reset everything</button></div>
 </details><p class="muted" style="margin:0 0 12px;font-size:13px" data-t="privacy">🔒 Private by design: everything you enter is stored only in this browser on this device. It is never sent to any server. Clearing your browser data will erase it, so use “Copy backup” now and then and keep the text somewhere safe. Don’t use a shared or public computer. Never enter account numbers or passwords here; balances and amounts are all this tool needs.</p></section>
-<section class="sets"><h3 class="seth" data-t="setHelpH">❓ Help</h3><div class="row" style="flex-wrap:wrap;margin:0 0 8px"><button class="ghost" type="button" data-about="1">ℹ️ <span data-t="abH">About Budgeting Tool</span></button><button class="ghost" id="set-notes" type="button"><span>📝</span> <span data-t="tabNotes">Notes</span></button></div><div class="setb"><h4 data-t="setSampH">Sample data</h4><p class="muted" data-t="setSampP"></p><button type="button" id="set-samp" data-t="sample">Load sample data</button><button type="button" class="ghost" id="set-sampx" data-t="sampClear" hidden>Clear sample data</button></div><h4 data-t="fixH">Typing help</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="typTip"></p></section></div></dialog>
+<section class="sets"><h3 class="seth" data-t="setHelpH">❓ Help</h3><div class="row" style="flex-wrap:wrap;margin:0 0 8px"><button class="ghost" id="tg-reset" type="button">💡 <span data-t="tgReset">Show tab guides again</span></button><button class="ghost" type="button" data-about="1">ℹ️ <span data-t="abH">About Budgeting Tool</span></button><button class="ghost" id="set-notes" type="button"><span>📝</span> <span data-t="tabNotes">Notes</span></button></div><div class="setb"><h4 data-t="setSampH">Sample data</h4><p class="muted" data-t="setSampP"></p><button type="button" id="set-samp" data-t="sample">Load sample data</button><button type="button" class="ghost" id="set-sampx" data-t="sampClear" hidden>Clear sample data</button></div><h4 data-t="typH">Typing help</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="typTip"></p></section></div></dialog>
 <dialog id="aboutd" aria-labelledby="ab-h"><div class="hin"><div class="hh"><h2 id="ab-h" data-t="abH">About Budgeting Tool</h2><button class="ghost" id="ab-x" data-t="closeB">Close</button></div><h3 style="margin:4px 0 6px;font-size:15px" data-t="wlNoteH">Why I made this</h3><p class="abn" data-t="wlNote"></p><p class="muted" style="font-size:13px;margin:12px 0 0" data-t="tagline">Your numbers stay in this browser. Nothing is uploaded.</p></div></dialog>
 <dialog id="persd" aria-labelledby="pers-h"><div class="hin"><div class="hh"><h2 id="pers-h" data-t="setPersH">🎨 Personalization</h2><button class="ghost" id="pers-x" data-t="closeB">Close</button></div>
-<section class="sets" style="border-top:0;padding-top:0"><div class="setb"><h4 data-t="ltsH">Left to spend</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="ltsP"></p><div class="ltsg" id="lts-l"></div><h4 style="margin-top:14px" data-t="fixH">Fixed monthly bills</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="fixP"></p><div class="ltsg" id="fix-l"></div></div><div class="setb"><h4 data-t="picH">Your picture</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="picP"></p><img id="pic-pv" alt="" hidden><div class="row" style="margin-top:8px"><button id="pic-add" data-t="picAdd">Choose picture</button><button class="ghost" id="pic-rm" data-t="picRm" hidden>Remove</button></div><input type="file" id="pic-f" accept="image/*" hidden><p id="pic-err" style="color:var(--rd);font-size:13px;margin:6px 0 0"></p></div><div class="setb"><h4 data-t="gpicH">Goal picture</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="gpicP"></p><div data-pfslot="goal"></div></div><div class="setb"><h4 data-t="gppH">Game Plan picture</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="gppP"></p><div data-pfslot="gp"></div></div><div class="setb" id="bgset"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false" aria-controls="bg-body"><span data-t="bgH">Background</span></h4><div id="bg-body" class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="bgPicP"></p><div data-pfslot="bg"></div></div></div><div class="setb"><h4 data-t="qMine">Your quotes</h4><p class="muted" data-t="qMineP"></p><ul id="q-list"></ul><textarea id="q-ft" data-ph="qPhT" placeholder="Quote" maxlength="500"></textarea><input id="q-fa" data-ph="qPhA" placeholder="Who said it (optional)" maxlength="80"><button type="button" id="q-save" data-t="qAddB">Add quote</button></div><div class="setb" id="lines-b"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false" aria-controls="ln-body"><span data-t="lnH">Stick figure lines</span></h4><div id="ln-body" class="lnbd"><p class="muted" data-t="lnP"></p><div id="ln-f"></div><button type="button" class="ghost" id="ln-reset" data-t="lnReset">Use the original lines</button></div></div><div class="setb"><h4 data-t="setGuidesH">Tab guides</h4><button class="ghost" id="tg-reset" type="button" data-t="tgReset">Show tab guides again</button></div></section></div></dialog>
+<section class="sets" style="border-top:0;padding-top:0"><div class="setb pcl" data-pk="lts"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false"><span data-t="ltsH">Left to spend</span></h4><div class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="ltsP"></p><div class="ltsg" id="lts-l"></div></div></div><div class="setb pcl" data-pk="fix"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false"><span data-t="fixH">Fixed monthly bills</span></h4><div class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="fixP"></p><div class="ltsg" id="fix-l"></div></div></div><div class="setb pcl" data-pk="pic"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false"><span data-t="picH">Your picture</span></h4><div class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="picP"></p><img id="pic-pv" alt="" hidden><div class="row" style="margin-top:8px"><button id="pic-add" data-t="picAdd">Choose picture</button><button class="ghost" id="pic-rm" data-t="picRm" hidden>Remove</button></div><input type="file" id="pic-f" accept="image/*" hidden><p id="pic-err" style="color:var(--rd);font-size:13px;margin:6px 0 0"></p></div></div><div class="setb pcl" data-pk="gpic"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false"><span data-t="gpicH">Goal picture</span></h4><div class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="gpicP"></p><div data-pfslot="goal"></div></div></div><div class="setb pcl" data-pk="gpp"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false"><span data-t="gppH">Game Plan picture</span></h4><div class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="gppP"></p><div data-pfslot="gp"></div></div></div><div class="setb" id="bgset"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false" aria-controls="bg-body"><span data-t="bgH">Background</span></h4><div id="bg-body" class="lnbd"><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="bgPicP"></p><div data-pfslot="bg"></div></div></div><div class="setb pcl" data-pk="q"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false"><span data-t="qMine">Your quotes</span></h4><div class="lnbd"><p class="muted" data-t="qMineP"></p><ul id="q-list"></ul><textarea id="q-ft" data-ph="qPhT" placeholder="Quote" maxlength="500"></textarea><input id="q-fa" data-ph="qPhA" placeholder="Who said it (optional)" maxlength="80"><button type="button" id="q-save" data-t="qAddB">Add quote</button></div></div><div class="setb" id="lines-b"><h4 class="lnh" role="button" tabindex="0" aria-expanded="false" aria-controls="ln-body"><span data-t="lnH">Stick figure lines</span></h4><div id="ln-body" class="lnbd"><p class="muted" data-t="lnP"></p><div id="ln-f"></div><button type="button" class="ghost" id="ln-reset" data-t="lnReset">Use the original lines</button></div></div></section></div></dialog>
 <dialog id="helpd"><div class="hin"><div class="hh"><h2 data-t="helpH">How to use Budgeting Tool</h2><button class="ghost" id="help-x" data-t="closeB">Close</button></div><div id="helpbody"></div><button class="ghost" type="button" data-about="1" style="margin-top:6px">ℹ️ <span data-t="abH">About Budgeting Tool</span></button></div></dialog>
 
 <script>
@@ -519,7 +530,7 @@ tabWelcome:["Welcome", "Bienvenido", "Bienvenue", "Bem-vindo", "欢迎", "Chào 
 tabBack:["Welcome back!", "¡Bienvenido de nuevo!", "Bon retour !", "Bem-vindo de volta!", "欢迎回来!", "Chào mừng bạn trở lại!", "أهلًا بعودتك!"],
 wlNoteH:["Why I made this", "Por qué creé esto", "Pourquoi j'ai créé cet outil", "Por que criei isto", "我为什么做这个", "Vì sao tôi tạo ra công cụ này", "لماذا صنعت هذا"],
 wlNote:["Being financially literate is an important part of being an adult. Take responsibility for each action you make because they will add up. Financial literacy is a tool that can greatly improve your odds of achieving your goal by analyzing yourself to create a plan and timeline. I hope this is able to get you closer to where you want to be as it has for me. Godspeed.", "Ser financieramente alfabetizado es una parte importante de ser adulto. Hazte responsable de cada acción que tomes, porque se van sumando. La educación financiera es una herramienta que puede mejorar mucho tus probabilidades de lograr tu meta, al analizarte a ti mismo para crear un plan y un calendario. Espero que esto te acerque a donde quieres estar, como me ha acercado a mí. Que Dios te acompañe.", "Savoir gérer son argent est une part importante de l'âge adulte. Assume chacune de tes actions, car elles s'additionnent. La culture financière est un outil qui peut grandement améliorer tes chances d'atteindre ton objectif, en t'analysant pour créer un plan et un calendrier. J'espère que cela te rapprochera de là où tu veux être, comme cela m'a rapproché. Que Dieu t'accompagne.", "Ter literacia financeira é uma parte importante de ser adulto. Assume a responsabilidade por cada ação que tomas, porque elas se somam. A literacia financeira é uma ferramenta que pode melhorar muito as tuas chances de alcançar o teu objetivo, ao analisares a ti mesmo para criar um plano e um cronograma. Espero que isto te aproxime de onde queres estar, como me aproximou a mim. Que Deus te acompanhe.", "具备财务知识是成年人的重要组成部分。请为你的每一个行动负责，因为它们会不断累积。财务知识是一种工具，通过分析自己来制定计划和时间表，可以大大提高你实现目标的机会。希望它能让你更接近想要到达的地方，就像它帮助了我一样。愿上帝与你同行。", "Hiểu biết về tài chính là một phần quan trọng của việc trưởng thành. Hãy chịu trách nhiệm cho từng hành động của bạn vì chúng sẽ cộng dồn lại. Kiến thức tài chính là công cụ có thể nâng cao đáng kể cơ hội đạt được mục tiêu, bằng cách phân tích bản thân để lập kế hoạch và lộ trình. Tôi hy vọng điều này giúp bạn đến gần hơn nơi bạn muốn đến, như nó đã giúp tôi. Chúc bạn thượng lộ bình an.", "الثقافة المالية جزء مهم من النضج. تحمّل مسؤولية كل قرار تتخذه لأنها تتراكم. الثقافة المالية أداة يمكنها أن ترفع فرصك كثيرًا في تحقيق هدفك عبر تحليل نفسك لوضع خطة وجدول زمني. آمل أن تقرّبك هذه الأداة مما تريد الوصول إليه كما قرّبتني. في رعاية الله."],
-wlWhyH:["Your Why", "Tu porqué", "Votre pourquoi", "Seu porquê", "你的初衷", "Lý do của bạn", "سببك"],
+wlWhyH:["My Why", "Mi porqué", "Mon pourquoi", "Meu porquê", "我的初衷", "Lý do của tôi", "سببي"],
 wlWhyP:["Why are you budgeting? What do you want your money to do for you and the people you care about? Write it here. Life will do what life does, so when you drift off the path, come back and read this to find your way.", "¿Por qué haces un presupuesto? ¿Qué quieres que tu dinero haga por ti y por las personas que quieres? Escríbelo aquí. La vida hará lo que la vida hace, así que cuando te desvíes del camino, vuelve y lee esto para reencontrarlo.", "Pourquoi faites-vous un budget ? Que voulez-vous que votre argent fasse pour vous et pour ceux qui comptent ? Écrivez-le ici. La vie fait ce que la vie fait : quand vous vous éloignez du chemin, revenez lire ceci pour vous retrouver.", "Por que você faz um orçamento? O que você quer que o seu dinheiro faça por você e pelas pessoas que ama? Escreva aqui. A vida faz o que a vida faz; quando você se desviar do caminho, volte e leia isto para se reencontrar.", "你为什么要做预算?你希望钱为你和你在乎的人做些什么?写在这里吧。生活总会按它的方式发展,当你偏离方向时,回来读一读,它会帮你找回路。", "Vì sao bạn lập ngân sách? Bạn muốn tiền bạc làm gì cho bạn và những người bạn quan tâm? Hãy viết ra đây. Cuộc sống cứ làm điều nó vẫn làm, nên khi bạn lạc khỏi con đường, hãy quay lại đọc để tìm lại hướng đi.", "لماذا تضع ميزانية؟ ماذا تريد أن يفعل مالك لك وللأشخاص الذين تهتم بهم؟ اكتبه هنا. الحياة تفعل ما تفعله الحياة، فحين تنحرف عن الطريق عد واقرأ هذا لتجد طريقك."],
 wlWhyPh:["My why is…", "Mi porqué es…", "Mon pourquoi est…", "Meu porquê é…", "我的初衷是……", "Lý do của tôi là…", "سببي هو…"],
 wlBackP:["Good to see you again. Here is the reason you started:", "Qué bueno verte de nuevo. Este es el motivo por el que empezaste:", "Content de vous revoir. Voici la raison pour laquelle vous avez commencé :", "Que bom ver você de novo. Este é o motivo pelo qual você começou:", "很高兴再见到你。这是你开始的原因:", "Rất vui được gặp lại bạn. Đây là lý do bạn bắt đầu:", "سعيد برؤيتك مجددًا. هذا هو سبب بدايتك:"],
@@ -733,7 +744,7 @@ lnReset:["Use the original lines", "Usar las frases originales", "Revenir aux r�
 sbTg:["Collapse sidebar", "Contraer barra lateral", "Réduire la barre latérale", "Recolher barra lateral", "收起侧边栏", "Thu gọn thanh bên", "طي الشريط الجانبي"],
 sbOpen:["Expand sidebar", "Expandir barra lateral", "Agrandir la barre latérale", "Expandir barra lateral", "展开侧边栏", "Mở rộng thanh bên", "توسيع الشريط الجانبي"],
 persL:["Personalization", "Personalización", "Personnalisation", "Personalização", "个性化", "Cá nhân hóa", "التخصيص"],
-tgWelM:["The tabs at the bottom are your app: Home shows what's left to spend, Budget holds your categories, accounts and projection, Add logs a purchase, and Game Plan helps you plan a project.|Tap 🎨 to personalize (your picture, quotes and stick figure lines) and ⚙️ for backups and help.|Left to spend only shows the everyday categories you pick in 🎨.|Start by writing Your Why below, then tap “Go to my budget”.", "Las pestañas de abajo son tu app: Inicio muestra lo que queda por gastar, Presupuesto tiene tus categorías, cuentas y proyección, Agregar registra una compra y Plan de juego te ayuda a planear un proyecto.|Toca 🎨 para personalizar (tu foto, frases y frases del muñeco) y ⚙️ para copias de seguridad y ayuda.|«Disponible para gastar» solo muestra las categorías que elijas en 🎨.|Empieza escribiendo Tu porqué abajo y luego toca «Ir a mi presupuesto».", "Les onglets du bas sont votre app : Accueil montre ce qu'il reste à dépenser, Budget regroupe vos catégories, comptes et projection, Ajouter note un achat et Plan de match vous aide à planifier un projet.|Touchez 🎨 pour personnaliser (photo, citations, répliques du bonhomme) et ⚙️ pour les sauvegardes et l'aide.|« Reste à dépenser » n'affiche que les catégories choisies dans 🎨.|Commencez par écrire Votre pourquoi ci-dessous, puis touchez « Aller à mon budget ».", "As abas de baixo são o seu app: Início mostra o que sobra para gastar, Orçamento reúne suas categorias, contas e projeção, Adicionar registra uma compra e Plano de jogo ajuda a planejar um projeto.|Toque em 🎨 para personalizar (foto, frases e falas do bonequinho) e em ⚙️ para backup e ajuda.|“Sobra para gastar” mostra só as categorias que você escolher em 🎨.|Comece escrevendo Seu porquê abaixo e depois toque em “Ir para o meu orçamento”.", "底部的标签就是整个应用：首页显示还能花多少，预算包含你的类别、账户和预测，添加用来记录消费，行动计划帮你规划项目。|点 🎨 进行个性化（照片、语录和小人台词），点 ⚙️ 进行备份和获取帮助。|「还能花多少」只显示你在 🎨 中选择的类别。|先在下面写下你的初衷，然后点「前往我的预算」。", "Các tab ở dưới là cả ứng dụng: Trang chủ cho biết còn bao nhiêu để chi, Ngân sách gồm danh mục, tài khoản và dự báo, Thêm để ghi khoản chi, Kế hoạch giúp bạn lên kế hoạch cho một dự án.|Chạm 🎨 để cá nhân hóa (ảnh, câu nói, lời người que) và ⚙️ để sao lưu và trợ giúp.|“Còn lại để chi” chỉ hiện các danh mục bạn chọn trong 🎨.|Hãy bắt đầu bằng việc viết Lý do của bạn bên dưới, rồi chạm “Đến ngân sách của tôi”.", "التبويبات في الأسفل هي التطبيق كله: الرئيسية تعرض المتبقي للإنفاق، والميزانية تضم فئاتك وحساباتك والتوقعات، وإضافة لتسجيل عملية شراء، وخطة العمل لتخطيط مشروع.|المس 🎨 للتخصيص (صورتك والاقتباسات وعبارات الشخصية) و⚙️ للنسخ الاحتياطي والمساعدة.|«المتبقي للإنفاق» يعرض فقط الفئات التي تختارها في 🎨.|ابدأ بكتابة سببك بالأسفل ثم المس «اذهب إلى ميزانيتي»."],
+tgWelM:["The tabs at the bottom are your app: Home shows what's left to spend, Budget holds your categories, accounts and projection, Add logs a purchase, and Game Plan helps you plan a project.|Tap 🎨 to personalize (your picture, quotes and stick figure lines) and ⚙️ for backups and help.|Left to spend only shows the everyday categories you pick in 🎨.|Start by writing My Why below, then tap “Go to my budget”.", "Las pestañas de abajo son tu app: Inicio muestra lo que queda por gastar, Presupuesto tiene tus categorías, cuentas y proyección, Agregar registra una compra y Plan de juego te ayuda a planear un proyecto.|Toca 🎨 para personalizar (tu foto, frases y frases del muñeco) y ⚙️ para copias de seguridad y ayuda.|«Disponible para gastar» solo muestra las categorías que elijas en 🎨.|Empieza escribiendo Tu porqué abajo y luego toca «Ir a mi presupuesto».", "Les onglets du bas sont votre app : Accueil montre ce qu'il reste à dépenser, Budget regroupe vos catégories, comptes et projection, Ajouter note un achat et Plan de match vous aide à planifier un projet.|Touchez 🎨 pour personnaliser (photo, citations, répliques du bonhomme) et ⚙️ pour les sauvegardes et l'aide.|« Reste à dépenser » n'affiche que les catégories choisies dans 🎨.|Commencez par écrire Votre pourquoi ci-dessous, puis touchez « Aller à mon budget ».", "As abas de baixo são o seu app: Início mostra o que sobra para gastar, Orçamento reúne suas categorias, contas e projeção, Adicionar registra uma compra e Plano de jogo ajuda a planejar um projeto.|Toque em 🎨 para personalizar (foto, frases e falas do bonequinho) e em ⚙️ para backup e ajuda.|“Sobra para gastar” mostra só as categorias que você escolher em 🎨.|Comece escrevendo Seu porquê abaixo e depois toque em “Ir para o meu orçamento”.", "底部的标签就是整个应用：首页显示还能花多少，预算包含你的类别、账户和预测，添加用来记录消费，行动计划帮你规划项目。|点 🎨 进行个性化（照片、语录和小人台词），点 ⚙️ 进行备份和获取帮助。|「还能花多少」只显示你在 🎨 中选择的类别。|先在下面写下你的初衷，然后点「前往我的预算」。", "Các tab ở dưới là cả ứng dụng: Trang chủ cho biết còn bao nhiêu để chi, Ngân sách gồm danh mục, tài khoản và dự báo, Thêm để ghi khoản chi, Kế hoạch giúp bạn lên kế hoạch cho một dự án.|Chạm 🎨 để cá nhân hóa (ảnh, câu nói, lời người que) và ⚙️ để sao lưu và trợ giúp.|“Còn lại để chi” chỉ hiện các danh mục bạn chọn trong 🎨.|Hãy bắt đầu bằng việc viết Lý do của bạn bên dưới, rồi chạm “Đến ngân sách của tôi”.", "التبويبات في الأسفل هي التطبيق كله: الرئيسية تعرض المتبقي للإنفاق، والميزانية تضم فئاتك وحساباتك والتوقعات، وإضافة لتسجيل عملية شراء، وخطة العمل لتخطيط مشروع.|المس 🎨 للتخصيص (صورتك والاقتباسات وعبارات الشخصية) و⚙️ للنسخ الاحتياطي والمساعدة.|«المتبقي للإنفاق» يعرض فقط الفئات التي تختارها في 🎨.|ابدأ بكتابة سببك بالأسفل ثم المس «اذهب إلى ميزانيتي»."],
 pjBudH:["🧾 Project budget", "🧾 Presupuesto del proyecto", "🧾 Budget du projet", "🧾 Orçamento do projeto", "🧾 项目预算", "🧾 Ngân sách dự án", "🧾 ميزانية المشروع"],
 pjSumS:["{n} categories · Projected {p} · Actual {a}", "{n} categorías · Previsto {p} · Real {a}", "{n} catégories · Prévu {p} · Réel {a}", "{n} categorias · Previsto {p} · Real {a}", "{n} 个类别 · 预计 {p} · 实际 {a}", "{n} danh mục · Dự kiến {p} · Thực tế {a}", "{n} فئات · المتوقع {p} · الفعلي {a}"],
 capSum:["{n} limits · Spent {s} of {b}", "{n} límites · Gastado {s} de {b}", "{n} limites · Dépensé {s} sur {b}", "{n} limites · Gasto {s} de {b}", "{n} 个上限 · 已花 {s} / {b}", "{n} hạn mức · Đã chi {s} / {b}", "{n} حدود · أُنفق {s} من {b}"],
@@ -827,6 +838,16 @@ todoAdd:["Add", "Agregar", "Ajouter", "Adicionar", "添加", "Thêm", "إضاف�
 todoLeft:["{n} left", "quedan {n}", "{n} restant(s)", "faltam {n}", "剩 {n} 项", "còn {n}", "متبقٍ {n}"],
 todoEmpty:["Nothing here yet.", "Nada aquí todavía.", "Rien pour l'instant.", "Nada aqui ainda.", "还没有内容。", "Chưa có gì.", "لا شيء بعد."],
 todoClear:["Clear checked ({n})", "Quitar marcados ({n})", "Effacer cochés ({n})", "Limpar marcados ({n})", "清除已勾选（{n}）", "Xóa mục đã xong ({n})", "مسح المُنجز ({n})"],
+cGoals:["Savings goals", "Metas de ahorro", "Objectifs d'épargne", "Metas de poupança", "储蓄目标", "Mục tiêu tiết kiệm", "أهداف الادخار"],
+goalAdd:["+ Add goal", "+ Agregar meta", "+ Ajouter un objectif", "+ Adicionar meta", "+ 添加目标", "+ Thêm mục tiêu", "+ إضافة هدف"],
+goalN:["Goal {n}", "Meta {n}", "Objectif {n}", "Meta {n}", "目标 {n}", "Mục tiêu {n}", "الهدف {n}"],
+goalDel:["Delete this goal", "Eliminar esta meta", "Supprimer cet objectif", "Excluir esta meta", "删除此目标", "Xóa mục tiêu này", "حذف هذا الهدف"],
+goalDelQ:["Tap again to delete", "Toca otra vez para eliminar", "Touchez encore pour supprimer", "Toque de novo para excluir", "再点一次删除", "Chạm lần nữa để xóa", "اضغط مرة أخرى للحذف"],
+goalCt:["Includes {x} added from your transactions", "Incluye {x} aportados desde tus movimientos", "Dont {x} ajoutés via vos transactions", "Inclui {x} vindos das suas transações", "其中 {x} 来自你记录的交易", "Gồm {x} từ các giao dịch của bạn", "يشمل {x} من معاملاتك"],
+goalCtM:["+{x} this month", "+{x} este mes", "+{x} ce mois-ci", "+{x} este mês", "本月 +{x}", "+{x} tháng này", "+{x} هذا الشهر"],
+sampGoal2:["Emergency fund", "Fondo de emergencia", "Fonds d'urgence", "Reserva de emergência", "应急基金", "Quỹ khẩn cấp", "صندوق الطوارئ"],
+sampGoal3:["Gifts", "Regalos", "Cadeaux", "Presentes", "礼物", "Quà tặng", "الهدايا"],
+typH:["Typing help", "Ayuda para escribir", "Aide à la saisie", "Ajuda para digitar", "输入帮助", "Trợ giúp nhập liệu", "مساعدة في الكتابة"],
 setAria:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 setH:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 picH:["Your picture","Tu imagen","Ton image","Sua imagem","你的图片","Hình ảnh của bạn","صورتك"],
@@ -863,7 +884,7 @@ sampBanner:["You’re viewing sample data. Your own numbers are saved and will r
 sampClear:["Clear sample data", "Borrar datos de ejemplo", "Effacer les données d'exemple", "Limpar dados de exemplo", "清除示例数据", "Xóa dữ liệu mẫu", "مسح البيانات التجريبية"],
 sampGoal:["Vacation fund", "Fondo para vacaciones", "Fonds vacances", "Fundo de férias", "旅行基金", "Quỹ du lịch", "صندوق الإجازة"],
 hintAcc:["Type balances as shown in your bank app. Nothing is connected to your bank.", "Escribe los saldos como aparecen en tu app del banco. Nada está conectado a tu banco.", "Saisissez les soldes comme dans votre appli bancaire. Rien n'est relié à votre banque.", "Digite os saldos como aparecem no app do banco. Nada está conectado ao seu banco.", "按银行应用中的金额输入余额。本工具不会连接你的银行。", "Nhập số dư như trong ứng dụng ngân hàng. Không có gì được kết nối với ngân hàng của bạn.", "اكتب الأرصدة كما تظهر في تطبيق البنك. لا يوجد أي اتصال ببنكك."],
-hintGoal:["Enter a goal and what you’ve saved. The figure reacts as you hit milestones.", "Ingresa una meta y lo que llevas ahorrado. El muñeco reacciona al alcanzar hitos.", "Saisissez un objectif et votre épargne. Le bonhomme réagit à chaque palier.", "Informe uma meta e quanto já economizou. O bonequinho reage a cada marco.", "输入目标和已攒金额,达到里程碑时小人会有反应。", "Nhập mục tiêu và số đã tiết kiệm. Chú người que sẽ phản ứng khi bạn đạt các mốc.", "أدخل هدفًا وما ادّخرته. تتفاعل الشخصية عند بلوغ المراحل."],
+hintGoal:["Save for several things at once: tap a goal above or add a new one. To put money toward a goal, pick it under Savings goals when you add a transaction.", "Ahorra para varias cosas a la vez: toca una meta arriba o agrega otra. Para aportar a una meta, elígela en Metas de ahorro al agregar un movimiento.", "Épargnez pour plusieurs projets : touchez un objectif ci-dessus ou ajoutez-en un. Pour y verser de l'argent, choisissez-le sous Objectifs d'épargne en ajoutant une transaction.", "Economize para várias coisas ao mesmo tempo: toque numa meta acima ou crie outra. Para guardar dinheiro numa meta, escolha-a em Metas de poupança ao adicionar uma transação.", "可同时为多个目标存钱：点上方的目标或新建一个。记账时在「储蓄目标」中选择它，就能为该目标存入金额。", "Tiết kiệm cho nhiều thứ cùng lúc: chạm một mục tiêu ở trên hoặc thêm mới. Để góp tiền vào mục tiêu, hãy chọn nó trong Mục tiêu tiết kiệm khi thêm giao dịch.", "ادّخر لعدة أشياء معًا: اضغط على هدف أعلاه أو أضف هدفًا جديدًا. لتخصيص مال لهدف، اختره ضمن أهداف الادخار عند إضافة معاملة."],
 remB:["It’s been {d} days since your last backup.", "Han pasado {d} días desde tu última copia de seguridad.", "Cela fait {d} jours depuis votre dernière sauvegarde.", "Faz {d} dias desde o seu último backup.", "距离上次备份已过去 {d} 天。", "Đã {d} ngày kể từ lần sao lưu gần nhất.", "مرّت {d} يومًا منذ آخر نسخة احتياطية."],
 remNever:["Back up your data so you never lose it.", "Haz una copia de seguridad para no perder tus datos.", "Sauvegardez vos données pour ne jamais les perdre.", "Faça um backup para nunca perder seus dados.", "请备份数据,以免丢失。", "Hãy sao lưu dữ liệu để không bao giờ bị mất.", "انسخ بياناتك احتياطيًا حتى لا تفقدها أبدًا."],
 remLater:["Remind me later", "Recordármelo luego", "Me le rappeler plus tard", "Lembrar depois", "稍后提醒", "Nhắc tôi sau", "ذكّرني لاحقًا"],
@@ -995,7 +1016,7 @@ cCC:["Credit Card Payment","Pago de tarjeta de crédito","Paiement de carte de c
 cMisc:["Misc","Varios","Divers","Diversos","其他","Khác","متفرقات"],
 cUnc:["Uncategorized","Sin categoría","Sans catégorie","Sem categoria","未分类","Chưa phân loại","غير مصنّف"]
 };
-const DEFCAT={"Income":"cInc","Bills":"cBills","Transportation":"cTrans","Gas":"cGas","Subscription":"cSub","Self Care":"cCare","Self Improvement":"cImp","Credit Card Payment":"cCC","Misc":"cMisc","Uncategorized":"cUnc","Groceries":"cGroc","Restaurants":"cRest","Entertainment":"cEnt"};
+const DEFCAT={"Income":"cInc","Goals":"cGoals","Bills":"cBills","Transportation":"cTrans","Gas":"cGas","Subscription":"cSub","Self Care":"cCare","Self Improvement":"cImp","Credit Card Payment":"cCC","Misc":"cMisc","Uncategorized":"cUnc","Groceries":"cGroc","Restaurants":"cRest","Entertainment":"cEnt"};
 const nd=s=>String(s??"").replace(/[\u0660-\u0669]/g,c=>c.charCodeAt(0)-1632).replace(/[\u06f0-\u06f9]/g,c=>c.charCodeAt(0)-1776).replace(/[\uff10-\uff19]/g,c=>c.charCodeAt(0)-65248).replace(/[\u066b\uff0e]/g,".");
 const word=k=>{const a=T[k];return a?(a[LC.indexOf(LANG)]||a[0]):k};
 const cn=c=>DEFCAT[c]?word(DEFCAT[c]):c;
@@ -1040,7 +1061,21 @@ const HAD=(()=>{try{return!!localStorage.getItem(KEY)}catch(e){return false}})()
 let S;
 try{S=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){S=fresh()}
 S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");
-function ensureUI(){S.ui=S.ui||{};S.plan=S.plan&&typeof S.plan=="object"?S.plan:{};["u","i","n","x"].forEach(k=>{if(!Array.isArray(S.plan[k]))S.plan[k]=[]});S.plan.kept=+S.plan.kept||0;if(!S.fut||!Array.isArray(S.fut.sc))S.fut={n:12,u:"m",sc:[]};S.ui.created=S.ui.created||Date.now();if(!S.caps||typeof S.caps!="object")S.caps={};if(!S.proj||!Array.isArray(S.proj.items))S.proj={b:0,items:[],tx:[]};S.proj.tx=S.proj.tx||[]}
+const gid=()=>"g"+Math.random().toString(36).slice(2,9);
+function goalAct(){return S.goals.find(x=>x.id===S.ui.goalSel)||S.goals[0]}
+function goalsNorm(){const own=Object.getOwnPropertyDescriptor(S,"goal"),old=own&&("value" in own)?own.value:null;
+  if(!Array.isArray(S.goals)||!S.goals.length){const o=old&&typeof old=="object"?old:{};S.goals=[{id:gid(),t:o.t||"",g:+o.g||0,b:+o.b||0}]}
+  S.goals=S.goals.filter(x=>x&&typeof x=="object");if(!S.goals.length)S.goals=[{id:gid(),t:"",g:0,b:0}];
+  S.goals.forEach(x=>{x.id=x.id||gid();x.t=x.t||"";x.g=+x.g||0;x.b=+x.b||0});
+  if(own)delete S.goal;
+  Object.defineProperty(S,"goal",{configurable:true,enumerable:false,get(){return goalAct()},set(v){const a=goalAct();if(v&&typeof v=="object"&&v!==a)Object.assign(a,{t:v.t||"",g:+v.g||0,b:+v.b||0})}})}
+/* money moved into a goal from Add a transaction */
+function gContrib(id,m){let n=0;(m?[m]:Object.keys(S.tx||{})).forEach(k=>(S.tx[k]||[]).forEach(t=>{if(t.goal===id&&t.cat!=="Income")n+=+t.a||0}));return Math.round(n*100)/100}
+function gSaved(x){return Math.round(((+x.b||0)+gContrib(x.id))*100)/100}
+function gName(x,i){return (x.t||"").trim()||(S.goals.length>1?tr("goalN",{n:(i??S.goals.indexOf(x))+1}):tr("goalDef"))}
+function gOpts(sel){return `<optgroup label="🎯 ${esc(cn("Goals"))}">`+S.goals.map((x,i)=>`<option value="goal:${esc(x.id)}" ${"goal:"+x.id==sel?"selected":""}>${esc(gName(x,i))}</option>`).join("")+`</optgroup>`}
+function txCatL(t){const x=t.goal&&S.goals.find(g=>g.id===t.goal);return x?"🎯 "+gName(x):cn(t.cat)}
+function ensureUI(){S.ui=S.ui||{};S.plan=S.plan&&typeof S.plan=="object"?S.plan:{};["u","i","n","x"].forEach(k=>{if(!Array.isArray(S.plan[k]))S.plan[k]=[]});S.plan.kept=+S.plan.kept||0;if(!S.fut||!Array.isArray(S.fut.sc))S.fut={n:12,u:"m",sc:[]};S.ui.created=S.ui.created||Date.now();if(!S.caps||typeof S.caps!="object")S.caps={};if(!S.proj||!Array.isArray(S.proj.items))S.proj={b:0,items:[],tx:[]};S.proj.tx=S.proj.tx||[];goalsNorm()}
 ensureUI();S.month=today().slice(0,7);tdData();if(S.ui.projPhCl===undefined)S.ui.projPhCl=true;
 /* first visit: start with every section folded except Net Worth (Budget) and Timeline (Game Plan) */
 if(!HAD)Object.assign(S.ui,{accCl:true,bankCl:true,capCl:true,acctCl:true,goalCl:true,nwCl:false,nwLgCl:false,logCl:true,pjcCl:true,pjhCl:true,plCl:true,tlCl:false,fcCl:true});
@@ -1101,14 +1136,14 @@ function renderHelp(){
   $("remb").hidden=!(has&&!S.sampBak&&days>=30&&Date.now()>(S.ui.snooze||0));
   $("remt").textContent=S.ui.lastBackup?tr("remB",{d:days}):tr("remNever");
 }
-function syncAll(){$("wl-why").value=S.ui.why||"";try{whyHint()}catch(e){}$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(S.goal.b);F.bc={acct:"(All)",ex:[]};F.lg=LGDEF();renderAcc();renderMonth();renderNotes()}
+function syncAll(){$("wl-why").value=S.ui.why||"";try{whyHint()}catch(e){}$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(gSaved(S.goal));F.bc={acct:"(All)",ex:[]};F.lg=LGDEF();renderAcc();renderMonth();renderNotes()}
 function loadSample(){
   const snap=JSON.parse(JSON.stringify(S));delete snap.sampBak;
   const m=today().slice(0,7),d=n=>m+"-"+String(n).padStart(2,"0"),mk=(v,a,cat,day,acct)=>({v,a,acct,cat,d:d(day),n:""}),ch=tr("defChk");
   S.sampBak=JSON.stringify(snap);
   S.acc={bank:[{n:ch,a:2450,x:""}],debt:[{n:tr("defCC"),a:640,m:35,x:""}],save:[{n:tr("defEF"),a:1200,x:""},{n:"Roth IRA",a:3500,x:""}]};
   S.tx={[m]:[mk("Paycheck",1800,"Income",1,ch),mk("Landlord",950,"Bills",2,ch),mk("Shell",42.5,"Gas",3,ch),mk("Netflix",15.49,"Subscription",4,ch),mk("Gym",30,"Self Care",5,ch),mk("Card payment",120,"Credit Card Payment",6,ch)]};
-  S.goal={t:tr("sampGoal"),g:2000,b:800};S.caps={Bills:1000,Gas:60,Subscription:20,"Self Care":25};S.month=m;save();syncAll();
+  S.goals=[{id:"sg1",t:tr("sampGoal"),g:2000,b:650},{id:"sg2",t:tr("sampGoal2"),g:5000,b:1500},{id:"sg3",t:tr("sampGoal3"),g:300,b:0}];S.ui.goalSel="sg1";S.tx[m].push(Object.assign(mk(tr("sampGoal"),150,"Goals",7,ch),{goal:"sg1"}),Object.assign(mk(tr("sampGoal3"),60,"Goals",8,ch),{goal:"sg3"}));S.caps={Bills:1000,Gas:60,Subscription:20,"Self Care":25};S.month=m;save();syncAll();
 }
 function clearSample(){
   if(!S.sampBak)return;const ui=S.ui;let o;try{o=JSON.parse(S.sampBak)}catch(e){return}
@@ -1225,9 +1260,9 @@ $("help-b").onclick=()=>{const d=$("helpd");d.showModal?d.showModal():d.setAttri
 $("help-x").onclick=()=>$("helpd").close();
 $("helpd").addEventListener("click",e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
 function renderGoal(){
-  const g=+S.goal.g||0,b=+S.goal.b||0,p=g>0?Math.max(0,Math.min(100,b/g*100)):0,done=g>0&&b>=g;
+  const g=+S.goal.g||0,b=gSaved(S.goal),p=g>0?Math.max(0,Math.min(100,b/g*100)):0,done=g>0&&b>=g;
   $("goalh").textContent="🎯 "+((S.goal.t||"").trim()||tr("goalDef"));
-  {const g=+S.goal.g||0,b=+S.goal.b||0;$("goal-sum").textContent=g>0?tr("goalSumS",{p:Math.min(999,Math.round(b/g*100)),b:fmt(b),g:fmt(g)}):tr("goalSum0");$("goal-sbar").hidden=!(g>0);$("goal-sfill").style.width=(g>0?Math.max(0,Math.min(100,b/g*100)):0)+"%"}
+  {const g=+S.goal.g||0,b=gSaved(S.goal);$("goal-sum").textContent=g>0?tr("goalSumS",{p:Math.min(999,Math.round(b/g*100)),b:fmt(b),g:fmt(g)}):tr("goalSum0");$("goal-sbar").hidden=!(g>0);$("goal-sfill").style.width=(g>0?Math.max(0,Math.min(100,b/g*100)):0)+"%"}
   $("gfill").style.height=p+"%";
   $("gtank").classList.toggle("done",done);$("gtank").setAttribute("aria-valuenow",Math.round(p));
   $("gtop").textContent=g>0?fmt0(g):tr("goalDef");
@@ -1237,7 +1272,30 @@ function renderGoal(){
   $("gtg").className="tg "+(done?"pos":"");
   const r=g>0?Math.round(b/g*10000)/10000:0;
   rxUpdate(r<.25?"idle":r>1?"super":r>=1?"done":r>=.9?"cry":r>=.75?"flip":r>=.5?"cheer":"clap");
+  try{goalsSide()}catch(e){}
 }
+
+function goalsSide(){
+  const a=S.goal,ac=document.activeElement;
+  $("goal-ch").innerHTML=S.goals.map((x,i)=>`<button type="button" class="gchip${x===a?" on":""}" data-gsel="${esc(x.id)}" aria-pressed="${x===a}">${esc(gName(x,i))}</button>`).join("")+`<button type="button" class="gchip gadd" data-gadd>${esc(tr("goalAdd"))}</button>`;
+  [["goal-t",a.t],["goal-g",fmtIn(a.g)],["goal-b",fmtIn(gSaved(a))]].forEach(([id,v])=>{if(ac!==$(id))$(id).value=v});
+  $("goal-hint").hidden=S.goals.some(x=>x.g>0);
+  const c=gContrib(a.id),cm=gContrib(a.id,S.month);$("goal-ct").hidden=!(c>0);$("goal-ct").textContent=c>0?tr("goalCt",{x:fmt(c)})+(cm>0?" · "+tr("goalCtM",{x:fmt(cm)}):""):"";
+  const d=$("goal-del");d.hidden=S.goals.length<2;if(d.dataset.arm!=a.id){d.dataset.arm="";d.textContent=tr("goalDel")}
+  {const f=$("f-cat");if(f){const og=f.querySelector("optgroup");if(og)og.outerHTML=gOpts(f.value)}}
+  renderHomeGoals()}
+function renderHomeGoals(){const L=S.goals.map((x,i)=>({x,i,sv:gSaved(x),m:gContrib(x.id,S.month)})).filter(o=>o.x.g>0||o.sv>0),w=$("hgc");
+  w.hidden=!L.length;if(!L.length)return;
+  $("hgl").innerHTML=L.map(({x,i,sv,m})=>{const p=x.g>0?Math.min(100,sv/x.g*100):0,done=x.g>0&&sv>=x.g;
+    return `<button type="button" class="hgr${done?" done":""}" data-hgo="${esc(x.id)}"><span class="hgt"><b>${esc(gName(x,i))}</b>${m>0?`<small class="pos">${esc(tr("goalCtM",{x:fmt(m)}))}</small>`:""}</span><span class="hgb"><i style="width:${p}%"></i></span><span class="hgs">${x.g>0?esc(tr("goalSumS",{p:Math.min(999,Math.round(sv/x.g*100)),b:fmt(sv),g:fmt(x.g)})):esc(fmt(sv))}${done?" 🎉":""}</span></button>`}).join("")}
+function goalPick(id){S.ui.goalSel=id;save();$("goal-del").dataset.arm="";renderGoal()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-gsel],[data-gadd],#goal-del,[data-hgo]");if(!b)return;
+  if(b.dataset.gsel){goalPick(b.dataset.gsel);return}
+  if(b.dataset.gadd!==undefined){const x={id:gid(),t:"",g:0,b:0};S.goals.push(x);goalPick(x.id);$("goal-t").focus();return}
+  if(b.id=="goal-del"){const a=S.goal;if(S.goals.length<2)return;if(b.dataset.arm!==a.id){b.dataset.arm=a.id;b.textContent=tr("goalDelQ");return}
+    S.goals=S.goals.filter(x=>x!==a);b.dataset.arm="";goalPick(S.goals[0].id);fillSelects();renderMonth();return}
+  if(b.dataset.hgo){goalPick(b.dataset.hgo);const ph=matchMedia("(max-width:820px)").matches;if(ph){document.body.dataset.tab="budget"}else setView("budget");
+    const g=$("goalc");if(g.classList.contains("shut"))g.querySelector(".clh").click();setTimeout(()=>g.scrollIntoView({block:"start",behavior:"smooth"}),60)}});
 function renderNW(){
   const net=Math.round((sum([...S.acc.bank,...S.acc.save])-sum(S.acc.debt))*100)/100;
   $("nwv").textContent=fmt(net);$("nwv").className="nwv "+(net<0?"neg":"pos");
@@ -1283,8 +1341,8 @@ function fillSelects(){
 }
 function renderCats(){
   renderCaps();
-  let cc=$("f-cat").value||S.ui.lastCat||"";if(!S.cats.includes(cc))cc="";
-  $("f-cat").innerHTML=`<option value="" disabled ${cc?"":"selected"}>${esc(tr("pjPickItem"))}</option>`+S.cats.map(c=>`<option value="${esc(c)}" ${c==cc?"selected":""}>${esc(cn(c))}</option>`).join("");
+  let cc=$("f-cat").value||S.ui.lastCat||"";if(!S.cats.includes(cc)&&!S.goals.some(x=>"goal:"+x.id==cc))cc="";
+  $("f-cat").innerHTML=`<option value="" disabled ${cc?"":"selected"}>${esc(tr("pjPickItem"))}</option>`+S.cats.map(c=>`<option value="${esc(c)}" ${c==cc?"selected":""}>${esc(cn(c))}</option>`).join("")+gOpts(cc);
   fillFilters();
   $("chips").innerHTML=S.cats.map((c,i)=>c=="Income"?`<span class="chip lock" title="${esc(tr("builtIn"))}">${esc(cn(c))} 🔒</span>`:(CREN===i?`<span class="chip ced"><input data-crin="${i}" maxlength="30" value="${esc(cn(c))}" aria-label="${esc(tr("renameL")+" "+cn(c))}"><button class="x" data-crok="${i}" aria-label="${esc(tr("saveL"))}">✓</button></span>`:`<span class="chip"><button type="button" class="cnm" data-cren="${i}" title="${esc(tr("renameL"))}" aria-label="${esc(tr("renameL")+" "+cn(c))}">${esc(cn(c))} <span aria-hidden="true">✏️</span></button><button class="x" data-cdel="${i}" aria-label="${esc(tr("del")+" "+cn(c))}">✕</button></span>`)).join("");
 }
@@ -1346,19 +1404,19 @@ $("cm-n").onkeydown=e=>{if(e.key=="Enter"){e.preventDefault();addCat()}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-cdel]");if(b)delCat(+b.dataset.cdel)});
 const allTx=()=>Object.entries(S.tx).flatMap(([m,a])=>a.map((t,i)=>({...t,m,i})));
 let EDT=null;
-function txEdRow(t){const an=acctNames(),ac=an.includes(t.acct)?an:[t.acct,...an],cs=S.cats.includes(t.cat)?S.cats:[t.cat,...S.cats];
+function txEdRow(t){const an=acctNames(),ac=an.includes(t.acct)?an:[t.acct,...an],tg=t.goal&&S.goals.some(x=>x.id===t.goal)?t.goal:null,cs=S.cats.includes(t.cat)||tg?S.cats:[t.cat,...S.cats];
   const f=(k,h)=>`<label class="tef"><span>${esc(tr(k))}</span>${h}</label>`;
   return `<tr class="ted"><td colspan="7"><div class="tedw"><b>${esc(tr("txEdH"))}</b><div class="tedg">`+
   f("phAmount",`<input id="te-a" class="money" type="text" inputmode="decimal" autocomplete="off" value="${fmtIn(+t.a||0)}">`)+
   f("phVendor",`<input id="te-v" maxlength="60" value="${esc(t.v||"")}">`)+
-  f("thCat",`<select id="te-c">${cs.map(c=>`<option value="${esc(c)}" ${c==t.cat?"selected":""}>${esc(cn(c))}</option>`).join("")}</select>`)+
+  f("thCat",`<select id="te-c">${cs.map(c=>`<option value="${esc(c)}" ${c==t.cat&&!tg?"selected":""}>${esc(cn(c))}</option>`).join("")+gOpts(tg?"goal:"+tg:"")}</select>`)+
   f("phAccount",`<select id="te-ac">${ac.map(n=>`<option ${n==t.acct?"selected":""}>${esc(n)}</option>`).join("")}</select>`)+
   f("thDate",`<input id="te-d" type="date" value="${esc(t.d||"")}">`)+
   f("notes",`<input id="te-n" maxlength="120" value="${esc(t.n||"")}">`)+
   `</div><div class="tedb"><button type="button" id="te-save">${esc(tr("saveL"))}</button><button type="button" class="ghost" id="te-cancel">${esc(tr("cancelL"))}</button><button type="button" class="ghost tedel" data-tx="${t.i}" data-m="${t.m}">${esc(tr("del"))}</button><span class="neg" id="te-err" role="alert"></span></div></div></td></tr>`}
 function txEdSave(){if(!EDT)return;const L=S.tx[EDT.m],o=L&&L[EDT.i];if(!o){EDT=null;renderMonth();return}
   const ar=$("te-a").value,d=$("te-d").value;if(!/\d/.test(ar)||!d){$("te-err").textContent=tr("txEdErr");return}
-  const nt={...o,a:Math.abs(parseMoney(ar)),v:$("te-v").value.trim(),cat:$("te-c").value,acct:$("te-ac").value,d,n:$("te-n").value},m=d.slice(0,7);
+  const cv=$("te-c").value,gm=cv.startsWith("goal:")?cv.slice(5):null,nt={...o,a:Math.abs(parseMoney(ar)),v:$("te-v").value.trim(),cat:gm?"Goals":cv,acct:$("te-ac").value,d,n:$("te-n").value},m=d.slice(0,7);if(gm)nt.goal=gm;else delete nt.goal;
   if(m==EDT.m)L[EDT.i]=nt;else{L.splice(EDT.i,1);(S.tx[m]=S.tx[m]||[]).push(nt)}
   EDT=null;save();renderMonth()}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
@@ -1406,8 +1464,8 @@ function renderMonth(){
   const list=base.filter(t=>lgInc("acct",t.acct)&&lgInc("cat",t.cat)&&lgInc("mon",t.m)&&(!q||((t.v||"")+" "+(t.n||"")).toLowerCase().includes(q)));
   const net=list.reduce((n,t)=>n+(t.cat=="Income"?+t.a:-t.a),0);
   $("lg-count").textContent=base.length?tr("showing",{a:list.length,b:base.length,n:fmt(net)}):"";
-  $("log").innerHTML=list.length?list.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>`<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td class="${t.cat=="Income"?"pos":"neg"}">${fmt(t.cat=="Income"?+t.a:-t.a)}</td><td>${esc(t.acct)}</td><td>${esc(cn(t.cat))}</td><td>${esc(t.n)}</td><td class="tact"><button class="x" data-txe="${t.i}" data-m="${t.m}" title="${esc(tr("editL"))}" aria-label="${esc(tr("editL"))}">✏️</button><button class="x" data-tx="${t.i}" data-m="${t.m}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(EDT&&EDT.m==t.m&&EDT.i==t.i?txEdRow(t):"")).join(""):`<tr><td colspan="7" class="muted">${base.length?tr("noMatch"):tr("nothingYet")}</td></tr>`;
-  renderHome();
+  $("log").innerHTML=list.length?list.slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(t=>`<tr><td>${esc(t.d)}</td><td>${esc(t.v)}</td><td class="${t.cat=="Income"?"pos":"neg"}">${fmt(t.cat=="Income"?+t.a:-t.a)}</td><td>${esc(t.acct)}</td><td>${esc(txCatL(t))}</td><td>${esc(t.n)}</td><td class="tact"><button class="x" data-txe="${t.i}" data-m="${t.m}" title="${esc(tr("editL"))}" aria-label="${esc(tr("editL"))}">✏️</button><button class="x" data-tx="${t.i}" data-m="${t.m}" aria-label="${esc(tr("del"))}">✕</button></td></tr>`+(EDT&&EDT.m==t.m&&EDT.i==t.i?txEdRow(t):"")).join(""):`<tr><td colspan="7" class="muted">${base.length?tr("noMatch"):tr("nothingYet")}</td></tr>`;
+  renderHome();try{renderGoal()}catch(e){}
 }
 $("bc-acct").onchange=e=>{F.bc.acct=e.target.value;renderMonth()};
 $("bc-list").onchange=e=>{const c=e.target.dataset.bc;if(c===undefined)return;const i=F.bc.ex.indexOf(c);if(e.target.checked){if(i>=0)F.bc.ex.splice(i,1)}else if(i<0)F.bc.ex.push(c);bcSum();renderMonth()};
@@ -1481,12 +1539,12 @@ document.addEventListener("click",e=>{
   else if(t.dataset.del){S.acc[t.dataset.del].splice(+t.dataset.i,1);save();renderAcc();renderMonth()}
   else if(t.dataset.tx!==undefined){EDT=null;S.tx[t.dataset.m].splice(+t.dataset.tx,1);save();renderMonth()}
 });
-$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(S.goal.b);
-$("goal-t").oninput=e=>{S.goal.t=e.target.value;save();renderGoal()};
+$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(gSaved(S.goal));
+$("goal-t").oninput=e=>{S.goal.t=e.target.value;save();renderGoal();try{renderMonth()}catch(x){}};
 $("goal-g").oninput=e=>{S.goal.g=parseMoney(e.target.value);save();renderGoal()};
 $("goal-g").onchange=e=>{e.target.value=fmtIn(S.goal.g)};
-$("goal-b").oninput=e=>{S.goal.b=parseMoney(e.target.value);save();renderGoal()};
-$("goal-b").onchange=e=>{e.target.value=fmtIn(S.goal.b)};
+$("goal-b").oninput=e=>{S.goal.b=Math.round((parseMoney(e.target.value)-gContrib(S.goal.id))*100)/100;save();renderGoal()};
+$("goal-b").onchange=e=>{e.target.value=fmtIn(gSaved(S.goal))};
 document.addEventListener("input",e=>{
   const t=e.target;if(!t.classList||!t.classList.contains("money"))return;
   const pos=t.selectionStart,before=nd(t.value.slice(0,pos)).replace(/[^0-9.]/g,"").length,nv=liveMoney(t.value);
@@ -1506,7 +1564,7 @@ $("add-tx").onclick=()=>{
   if(!$("f-cat").value){$("tx-err").textContent=tr("pjPickItem");$("f-cat").focus();return}
   $("tx-err").textContent="";S.ui.lastCat=$("f-cat").value;
   const d=$("f-d").value||today(),m=d.slice(0,7);
-  (S.tx[m]=S.tx[m]||[]).push({v:$("f-v").value.trim(),a:Math.abs(a),acct:$("f-acct").value,cat:$("f-cat").value,d,n:$("f-n").value});
+  {const cv=$("f-cat").value,gm=cv.startsWith("goal:")?cv.slice(5):null,o={v:$("f-v").value.trim(),a:Math.abs(a),acct:$("f-acct").value,cat:gm?"Goals":cv,d,n:$("f-n").value};if(gm)o.goal=gm;(S.tx[m]=S.tx[m]||[]).push(o)}
   save();
   $("f-v").value="";$("f-a").value="";$("f-n").value="";$("f-a").focus();renderMonth();renderHelp();
 };
@@ -1656,6 +1714,8 @@ const LNK=[["mChill","lnChill"],["mGood","lnGood"],["mOh","lnLow"],["mOhOver","l
 function renderLines(){const M=S.ui.myLines||{};$("ln-f").innerHTML=LNK.map(([k,l])=>`<label><span>${esc(tr(l))}</span><input data-ln="${k}" maxlength="90" value="${esc(M[k]||"")}" placeholder="${esc(tr(k,{x:"{x}"}))}"></label>`).join("")}
 function refreshFigures(){try{renderHome()}catch(e){}try{pjTotals()}catch(e){}}
 $("ln-f").addEventListener("input",e=>{const k=e.target.dataset.ln;if(!k)return;S.ui.myLines=S.ui.myLines||{};const v=e.target.value;if(v.trim())S.ui.myLines[k]=v;else delete S.ui.myLines[k];save();refreshFigures()});
+document.querySelectorAll(".pcl").forEach(w=>{const h=w.querySelector(".lnh"),k=w.dataset.pk,set=v=>{w.classList.toggle("open",v);h.setAttribute("aria-expanded",String(v))};S.ui.pcl=S.ui.pcl||{};set(!!S.ui.pcl[k]);
+  const tg=()=>{S.ui.pcl=S.ui.pcl||{};S.ui.pcl[k]=!w.classList.contains("open");set(S.ui.pcl[k]);save()};h.addEventListener("click",tg);h.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();tg()}})});
 $("ln-reset").onclick=()=>{S.ui.myLines={};save();renderLines();refreshFigures()};
 renderLines();
 {const w=$("lines-b"),h=w.querySelector(".lnh"),set=v=>{w.classList.toggle("open",v);h.setAttribute("aria-expanded",String(v))};set(!!S.ui.lnOpen);
@@ -1739,7 +1799,7 @@ function renderWelcome(){
   renderHome();
 }
 $("wl-why").value=S.ui.why||"";
-const whyHint=()=>{$("wl-whyp").style.display=$("wl-why").value.trim()?"none":""};whyHint();
+const whyHint=()=>{const v=$("wl-why").value.trim();$("wl-whyp").style.display=v?"none":"";$("why-sum").textContent=v?(v.length>60?v.slice(0,58).trimEnd()+"…":v).replace(/\s+/g," "):""};whyHint();
 $("wl-why").oninput=e=>{S.ui.why=e.target.value;save();whyHint();$("wl-bp").hidden=!(RETURNING&&e.target.value.trim());renderHome()};
 $("wl-hd").onclick=()=>{document.body.dataset.tab="welcome";scrollTo(0,0)};
 $("wl-go").onclick=()=>{setView("budget");save();document.body.dataset.tab="home";scrollTo(0,0)};
@@ -1865,8 +1925,8 @@ document.querySelectorAll(".colc").forEach(c=>{const h=c.querySelector(".clh"),k
   const tg=()=>{S.ui[k]=!c.classList.contains("shut");set(S.ui[k]);save()};h.addEventListener("click",tg);h.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();tg()}})});
 {$("fwrap").querySelector(".clh").addEventListener("click",()=>{if(!$("fwrap").classList.contains("shut"))setTimeout(()=>renderFut(true),30)})}
 {const mq=matchMedia("(max-width:820px)"),place=()=>{const n=$("nwc"),h=$("homec"),nw=document.querySelector(".nwtop"),g=$("goalc"),a=$("accw"),f=$("fview");
-  if(mq.matches){$("hc-slot").after(n,h);nw.after(a);$("fwrap-b").append(f);$("fwrap").after(g)}
-  else{$("tv-slot").after($("tview"));$("wl-slot").append(n,h);$("acc-slot").after(a);$("fv-slot").after(f);nw.append(g)}};place();try{mq.addEventListener("change",place)}catch(e){mq.addListener(place)}}
+  if(mq.matches){$("hc-slot").after(n,h,$("hgc"));nw.after(a);$("fwrap-b").append(f);$("fwrap").after(g)}
+  else{$("tv-slot").after($("tview"));$("wl-slot").append(n,h,$("hgc"));$("acc-slot").after(a);$("fv-slot").after(f);nw.append(g)}};place();try{mq.addEventListener("change",place)}catch(e){mq.addListener(place)}}
 {const w=$("accw"),b=$("acc-tg"),set=v=>{w.classList.toggle("shut",v);b.setAttribute("aria-expanded",String(!v))};set(!!S.ui.accCl);b.addEventListener("click",()=>{S.ui.accCl=!w.classList.contains("shut");set(S.ui.accCl);save()})}
 {const hc=$("pjhc"),hh=hc.querySelector("h2"),set=v=>{hc.classList.toggle("shut",v);hh.setAttribute("aria-expanded",String(!v))};set(!!S.ui.pjhCl);
  const tg=()=>{S.ui.pjhCl=!hc.classList.contains("shut");set(S.ui.pjhCl);save()};hh.addEventListener("click",tg);hh.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();tg()}})}
