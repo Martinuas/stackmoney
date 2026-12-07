@@ -350,7 +350,7 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 .hgs{font-size:13px;color:var(--mu)}.hgr.done .hgs{color:var(--gr)}
 #whyc>.clb{margin-top:8px}#hgc[hidden]{display:none!important}
 .pcl .lnbd>.ltsg,.pcl .lnbd>#q-list{width:100%}.pcl .lnh{margin:0}.pcl.open .lnh{margin-bottom:8px}
-#bdc .clb{display:flex;flex-direction:column;gap:10px}#bdc .clb>*{margin:0}
+#bdc:not(.shut) .clb{display:flex;flex-direction:column;gap:10px}#bdc .clb>*{margin:0}
 .bdre{border:1.5px solid var(--ac);border-radius:12px;padding:10px 12px;background:color-mix(in srgb,var(--ac) 10%,transparent)}.bdre p{margin:0 0 8px;font-weight:600}.bdre .row{gap:8px;margin:0}
 .bdtop{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px}.bdwk{display:flex;flex-direction:column;line-height:1.2}.bdwk span{font-size:12.5px}
 .bdbar{height:10px;border-radius:99px;background:var(--inp);border:1px solid var(--bd);overflow:hidden}.bdbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:99px;transition:width .3s}.bdpg{font-size:13px;white-space:nowrap}
@@ -393,6 +393,8 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 .acc:not(.shut){background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:0 12px 12px}.acc:not(.shut)>.acch{border:0;border-bottom:1px solid var(--bd);border-radius:12px 12px 0 0;margin:0 -12px 12px;width:calc(100% + 24px)}.acc:not(.shut)>.card:first-of-type{margin-top:0}
 .tdu .grp{background:transparent;border:1px solid var(--bd);border-radius:99px;height:28px;padding:0 10px;font-size:13px;font-weight:700;color:var(--tx);cursor:pointer;flex:none}.tdu .grp.add{color:var(--mu);border-style:dashed;font-weight:600}
 .tdef{display:flex;flex-wrap:wrap;gap:6px;width:100%;align-items:center}.tdef input[data-tde=t]{flex:1 1 160px;min-width:0}.tdef input[data-tde=c]{width:96px;flex:none}.tdef button{height:36px;font-size:13px}
+.bksum{font-size:13px;margin:6px 0 8px}.bksum:empty{display:none}
+.bknl{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mu);margin:8px 0 4px}.bknl input{width:100%;color:var(--tx)}
 </style></head>
 <body data-tab="home">
 <div id="bgl" class="pfr" aria-hidden="true"><i class="bl1"></i><i class="bl2"></i><i class="bl3"></i></div>
@@ -554,7 +556,7 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 <section class="sets" style="border-top:0;padding-top:0"><h3 class="seth" data-t="setBakH">💾 Backup &amp; privacy</h3><details class="card" id="bkc"><summary data-t="backupH">Backup &amp; restore</summary>
   <p class="muted" data-t="backupHelp">Copy this text somewhere safe. To restore, paste it back and press Restore.</p>
   <textarea id="bk"></textarea>
-  <div class="row"><button id="bk-copy" data-t="copyB">Copy backup</button><button id="bk-show" class="ghost" data-t="showB">Show backup</button><button id="bk-load" data-t="restoreB">Restore</button><button id="reset" class="ghost" data-t="resetB">Reset everything</button></div>
+  <label class="bknl"><span data-t="bkNoteL">Note for this backup (optional)</span><input id="bk-note" maxlength="120" autocomplete="off" placeholder="Backup #1"></label><p class="muted bksum" id="bk-last"></p><p class="muted bksum" id="bk-sum" role="status"></p><div class="row"><button id="bk-copy" data-t="copyB">Copy backup</button><button id="bk-show" class="ghost" data-t="showB">Show backup</button><button id="bk-load" data-t="restoreB">Restore</button><button id="reset" class="ghost" data-t="resetB">Reset everything</button></div>
   <h4 class="bkph" data-t="bkPartH">Copy just one part</h4><p class="muted" style="margin:0 0 8px;font-size:14px" data-t="bkPartP"></p>
   <div class="row bkpr"><button type="button" class="ghost" data-bkp="tx">🧾 <span data-t="bkTx">Transaction history</span></button><button type="button" class="ghost" data-bkp="gp">📐 <span data-t="pjSwProject">Game Plan</span></button><button type="button" class="ghost" data-bkp="ex">📋 <span data-t="tabTodo">Execute</span></button><button type="button" class="ghost" data-bkcsv>📊 <span data-t="bkCsv">Transactions for a spreadsheet</span></button></div>
 </details><p class="muted" style="margin:0 0 12px;font-size:13px" data-t="privacy">🔒 Private by design: everything you enter is stored only in this browser on this device. It is never sent to any server. Clearing your browser data will erase it, so use “Copy backup” now and then and keep the text somewhere safe. Don’t use a shared or public computer. Never enter account numbers or passwords here; balances and amounts are all this tool needs.</p></section>
@@ -959,6 +961,21 @@ bkCut:["Only part of the backup was pasted. Copy the whole thing again with Copy
 bkBadTip:["If you sent it through email or a notes app, it may have been changed on the way. Try AirDrop or a text file instead.", "Si la enviaste por correo o una app de notas, pudo cambiar en el camino. Prueba con AirDrop o un archivo de texto.", "Si vous l'avez envoyée par e-mail ou une app de notes, elle a pu être modifiée en route. Essayez AirDrop ou un fichier texte.", "Se você enviou por e-mail ou app de notas, ele pode ter sido alterado no caminho. Tente AirDrop ou um arquivo de texto.", "如果是通过邮件或备忘录发送的，途中可能被改动。试试隔空投送或文本文件。", "Nếu bạn gửi qua email hoặc ứng dụng ghi chú, nó có thể bị thay đổi. Hãy thử AirDrop hoặc tệp văn bản.", "إذا أرسلتها عبر البريد أو تطبيق ملاحظات فربما تغيّرت في الطريق. جرّب AirDrop أو ملفًا نصيًا."],
 bkOk:["Backup restored.", "Copia restaurada.", "Sauvegarde restaurée.", "Backup restaurado.", "备份已恢复。", "Đã khôi phục bản sao lưu.", "تمت استعادة النسخة الاحتياطية."],
 grPaid:["Price paid", "Precio pagado", "Prix payé", "Preço pago", "实付价格", "Giá đã trả", "السعر المدفوع"],
+bkHas:["This backup has: {s}", "Esta copia tiene: {s}", "Cette sauvegarde contient : {s}", "Este backup tem: {s}", "此备份包含：{s}", "Bản sao lưu gồm: {s}", "تحتوي هذه النسخة على: {s}"],
+bsTx:["{n} transactions", "{n} movimientos", "{n} transactions", "{n} transações", "{n} 笔交易", "{n} giao dịch", "{n} معاملة"],
+bsAcc:["{n} accounts", "{n} cuentas", "{n} comptes", "{n} contas", "{n} 个账户", "{n} tài khoản", "{n} حساب"],
+bsGoal:["{n} goals", "{n} metas", "{n} objectifs", "{n} metas", "{n} 个目标", "{n} mục tiêu", "{n} هدف"],
+bsTask:["{n} sprint tasks", "{n} tareas", "{n} tâches", "{n} tarefas", "{n} 个任务", "{n} việc", "{n} مهمة"],
+bsGroc:["{n} grocery items", "{n} productos", "{n} articles de courses", "{n} itens de mercado", "{n} 项杂货", "{n} món đi chợ", "{n} غرض بقالة"],
+bsNote:["{n} notes", "{n} notas", "{n} notes", "{n} notas", "{n} 条便签", "{n} ghi chú", "{n} ملاحظة"],
+bsProj:["{n} project items", "{n} partidas del proyecto", "{n} postes du projet", "{n} itens do projeto", "{n} 个项目条目", "{n} mục dự án", "{n} بند مشروع"],
+bsSc:["{n} scenarios", "{n} escenarios", "{n} scénarios", "{n} cenários", "{n} 个情景", "{n} kịch bản", "{n} سيناريو"],
+bkNum:["Backup #{n}", "Copia #{n}", "Sauvegarde nº {n}", "Backup #{n}", "备份 #{n}", "Bản sao lưu #{n}", "النسخة رقم {n}"],
+bkOnly:["{p} only", "solo {p}", "{p} seulement", "só {p}", "仅{p}", "chỉ {p}", "{p} فقط"],
+bkNoteL:["Note for this backup (optional)", "Nota para esta copia (opcional)", "Note pour cette sauvegarde (facultatif)", "Nota para este backup (opcional)", "这次备份的备注（可选）", "Ghi chú cho bản sao lưu này (tùy chọn)", "ملاحظة لهذه النسخة (اختياري)"],
+bkNotePh:["Backup #{n}, e.g. “before moving to my phone”", "Copia #{n}, p. ej. «antes de pasar al teléfono»", "Sauvegarde nº {n}, ex. « avant de passer au téléphone »", "Backup #{n}, ex.: “antes de passar para o celular”", "备份 #{n}，例如「换到手机之前」", "Bản #{n}, ví dụ “trước khi chuyển sang điện thoại”", "النسخة {n}، مثلًا «قبل النقل إلى الهاتف»"],
+bkLastL:["Last copy: {s}", "Última copia: {s}", "Dernière copie : {s}", "Última cópia: {s}", "上次复制：{s}", "Lần chép gần nhất: {s}", "آخر نسخ: {s}"],
+bkFullQ:["Restore this backup? It replaces everything on this device (pictures stay).", "¿Restaurar esta copia? Reemplaza todo en este dispositivo (las fotos se quedan).", "Restaurer cette sauvegarde ? Elle remplace tout sur cet appareil (les images restent).", "Restaurar este backup? Ele substitui tudo neste aparelho (as fotos ficam).", "恢复这份备份吗？它会替换此设备上的所有内容（图片保留）。", "Khôi phục bản sao lưu này? Mọi thứ trên thiết bị sẽ bị thay (ảnh vẫn giữ).", "استعادة هذه النسخة؟ ستستبدل كل شيء على هذا الجهاز (تبقى الصور)."],
 setAria:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 setH:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 picH:["Your picture","Tu imagen","Ton image","Sua imagem","你的图片","Hình ảnh của bạn","صورتك"],
@@ -1140,7 +1157,7 @@ function applyLang(){
   buildHelp();renderPJ();
   document.querySelectorAll("[data-aria]").forEach(e=>{e.setAttribute("aria-label",tr(e.dataset.aria))});
   renderAcc();renderMonth();renderNotes();renderWelcome();renderFut(true);
-  try{renderTG()}catch(e){}try{renderLines()}catch(e){}try{sbSync()}catch(e){}try{todaySync()}catch(e){}try{pfAll()}catch(e){}try{renderTodo()}catch(e){}try{renderBoard()}catch(e){}try{tszApply()}catch(e){}try{renderLts()}catch(e){}
+  try{renderTG()}catch(e){}try{renderLines()}catch(e){}try{sbSync()}catch(e){}try{todaySync()}catch(e){}try{pfAll()}catch(e){}try{renderTodo()}catch(e){}try{renderBoard()}catch(e){}try{renderBkLast()}catch(e){}try{tszApply()}catch(e){}try{renderLts()}catch(e){}
 }
 function setLang(c){if(!LANGS[c])return;LANG=c;try{localStorage.setItem("stackmoney.lang",c)}catch(e){}document.getElementById("lang").value=c;applyLang()}
 function initLang(){const el=document.getElementById("lang");el.innerHTML=LC.map(c=>`<option value="${c}">${LANGS[c].n}</option>`).join("");el.value=LANG;el.onchange=e=>setLang(e.target.value);applyLang()}
@@ -1773,19 +1790,31 @@ $("add-tx").onclick=()=>{
   save();
   $("f-v").value="";$("f-a").value="";$("f-n").value="";$("f-a").focus();renderMonth();renderHelp();
 };
+const bkFull=()=>JSON.stringify({...S,_lang:LANG});
+/* every copy gets a number, a time and an optional note; a plain first line makes it easy to spot in Notes or Messages */
+function bkWhen(ms){try{return new Date(ms).toLocaleString(LANGS[LANG].h,{month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"})}catch(e){return ""}}
+function bkLine(m){return [tr("bkNum",{n:m.n}),bkWhen(m.at),m.part?tr("bkOnly",{p:tr(BKL[m.part])}):"",m.note?"“"+m.note+"”":""].filter(Boolean).join(" · ")}
+function bkStamp(part){S.ui.bkN=(+S.ui.bkN||0)+1;const m={n:S.ui.bkN,at:Date.now(),note:($("bk-note").value||"").trim().replace(/[{}]/g,"").slice(0,120)};if(part)m.part=part;
+  S.ui.bkLast={n:m.n,at:m.at,note:m.note,part:part||""};save();renderBkLast();return m}
+function bkWrap(m,json){return "Budgeting Tool — "+bkLine(m)+"\n"+json}
+function renderBkLast(){const L=S.ui.bkLast,el=$("bk-last");if(!el)return;el.textContent=L&&L.n?tr("bkLastL",{s:bkLine(L)}):"";$("bk-note").placeholder=tr("bkNotePh",{n:(+S.ui.bkN||0)+1})}
+function bkSummary(o){const n=(a)=>Array.isArray(a)?a.length:0,tx=Object.values(o.tx||{}).reduce((t,a)=>t+n(a),0),ac=o.acc?n(o.acc.bank)+n(o.acc.debt)+n(o.acc.save):0,
+  b=o.board?n(o.board.items):0,g=o.todo?n(o.todo.groc):0,parts=[[tx,"bsTx"],[ac,"bsAcc"],[n(o.goals)||(o.goal&&+o.goal.g?1:0),"bsGoal"],[b,"bsTask"],[g,"bsGroc"],[n(o.notes),"bsNote"],[o.proj?n(o.proj.items):0,"bsProj"],[o.fut?n(o.fut.sc):0,"bsSc"]];
+  return parts.filter(([v])=>v>0).map(([v,k])=>tr(k,{n:v})).join(" · ")}
 $("bk-copy").onclick=async()=>{
-  const t=JSON.stringify(S);$("bk").value=t;
+  const m=bkStamp(),t=bkWrap(m,JSON.stringify({...S,_lang:LANG,_meta:m}));$("bk").value=t;$("bk-note").value="";$("bk-sum").textContent=tr("bkHas",{s:bkSummary(S)});
   try{await navigator.clipboard.writeText(t);$("bk-copy").textContent=tr("copied")}catch(e){$("bk").select();$("bk-copy").textContent=tr("selCopy")}
   S.ui.lastBackup=Date.now();save();renderHelp();
   setTimeout(()=>{$("bk-copy").textContent=tr("copyB")},2500)};
 const BKP={tx:["tx"],gp:["proj"],ex:["board","todo"]},BKL={tx:"bkTx",gp:"pjSwProject",ex:"tabTodo"};
 async function bkCopyTo(b,t){$("bk").value=t;const l=b.innerHTML;try{await navigator.clipboard.writeText(t);b.textContent=tr("copied")}catch(e){$("bk").select();b.textContent=tr("selCopy")}setTimeout(()=>{b.innerHTML=l},2500)}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-bkp],[data-bkcsv]");if(!b)return;
-  if(b.dataset.bkp){const k=b.dataset.bkp,o={_part:k,v:1};BKP[k].forEach(f=>o[f]=S[f]);bkCopyTo(b,JSON.stringify(o));return}
+  if(b.dataset.bkp){const k=b.dataset.bkp,m=bkStamp(k),o={_part:k,v:1,_meta:m};BKP[k].forEach(f=>o[f]=S[f]);$("bk-note").value="";bkCopyTo(b,bkWrap(m,JSON.stringify(o)));return}
   const q=v=>{v=String(v??"");return /[\t\n"]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
   const rows=allTx().sort((a,b)=>(a.d||"").localeCompare(b.d||"")).map(t=>[t.d,t.v,(t.cat=="Income"?1:-1)*(+t.a||0),t.acct,txCatL(t).replace(/^🎯 /,""),t.n].map(q).join("\t"));
   bkCopyTo(b,[[tr("thDate"),tr("phVendor"),tr("phAmount"),tr("phAccount"),tr("thCat"),tr("notes")].join("\t"),...rows].join("\n"))});
-$("bk-show").onclick=()=>{$("bk").value=JSON.stringify(S);$("bk").select()};
+renderBkLast();
+$("bk-show").onclick=()=>{$("bk").value=bkFull();$("bk-sum").textContent=tr("bkHas",{s:bkSummary(S)});$("bk").select()};
 /* restore: forgive text that got changed on the way (line breaks, curly quotes, extra words around it) */
 function bkParse(raw){const t=String(raw||"").replace(/^﻿/,"").replace(/[​-‍⁠­]/g,"").trim();if(!t)throw new Error("empty");
   const nl=t.replace(/[\r\n\t]+/g,""),cq=nl.replace(/[“”„‟″«»]/g,'"'),cut=x=>{const a=x.indexOf("{"),b=x.lastIndexOf("}");return a>-1&&b>a?x.slice(a,b+1):x};
@@ -1794,14 +1823,17 @@ function bkParse(raw){const t=String(raw||"").replace(/^﻿/,"").replace(/[​-�
 function bkAfter(){try{$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(gSaved(S.goal));fillSelects();renderAcc();renderMonth();renderNotes();tdData();renderPJ();renderBoard();renderTodo();applyLang()}catch(x){location.reload()}}
 $("bk-load").onclick=()=>{let o;try{o=bkParse($("bk").value)}catch(e){alert(e.message=="empty"?tr("bkEmpty"):e.message=="cut"?tr("bkCut"):tr("badBackup")+" "+tr("bkBadTip"));return}
   const old=JSON.stringify(S);
-  if(o._part&&BKP[o._part]){const k=o._part;if(!BKP[k].some(f=>o[f]&&typeof o[f]=="object")){alert(tr("badBackup"));return}if(!confirm(tr("bkPartQ",{p:tr(BKL[k])})))return;
+  if(o._part&&BKP[o._part]){const k=o._part;if(!BKP[k].some(f=>o[f]&&typeof o[f]=="object")){alert(tr("badBackup"));return}if(!confirm((o._meta&&o._meta.n?bkLine(o._meta)+"\n\n":"")+tr("bkPartQ",{p:tr(BKL[k])})))return;delete o._meta;
     try{BKP[k].forEach(f=>{if(o[f]&&typeof o[f]=="object")S[f]=o[f]});if(k=="tx")Object.values(S.tx).flat().forEach(t=>{if(t&&t.cat&&t.cat!=="Goals"&&!S.cats.includes(t.cat))S.cats.push(t.cat)});
       if(k=="ex"&&S.board)delete S.board.retro;ensureUI();tdData()}catch(x){S=JSON.parse(old);ensureUI();alert(tr("badBackup"));return}
     save();$("bk").value="";bkAfter();alert(tr("bkPartOk",{p:tr(BKL[k])}));return}
   if(!o.acc||!o.tx){alert(tr("badBackup")+" "+tr("bkBadTip"));return}
-  try{S=o;ensureUI();S.goal=S.goal||{t:"",g:0,b:0};S.notes=Array.isArray(S.notes)?S.notes:[];S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");S.month=today().slice(0,7)}
+  const lg=o._lang,mt=o._meta;delete o._lang;delete o._meta;
+  if(mt&&mt.n&&!confirm(bkLine(mt)+"\n\n"+tr("bkFullQ")))return;
+  const bkn=Math.max(+S.ui.bkN||0,mt&&+mt.n||0);
+  try{S=o;ensureUI();S.ui.bkN=Math.max(+S.ui.bkN||0,bkn);S.goal=S.goal||{t:"",g:0,b:0};S.notes=Array.isArray(S.notes)?S.notes:[];S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");S.month=today().slice(0,7)}
   catch(x){S=JSON.parse(old);ensureUI();alert(tr("badBackup"));return}
-  save();$("bk").value="";bkAfter();alert(tr("bkOk"))};
+  save();$("bk").value="";if(lg&&LANGS[lg]&&lg!==LANG)try{setLang(lg)}catch(x){}bkAfter();$("bk-sum").textContent="";alert(tr("bkOk")+(mt&&mt.n?" "+tr("bkNum",{n:mt.n}):"")+"\n"+bkSummary(S))};
 $("reset").onclick=()=>{if(confirm(tr("eraseConfirm"))){S=fresh();ensureUI();save();$("month").value=S.month;$("goal-t").value="";$("goal-g").value="";$("goal-b").value="";F.bc={acct:"(All)",ex:[]};F.lg=LGDEF();renderAcc();renderMonth();renderNotes()}};
 /* ---------- animation helpers ---------- */
 const SMA=(a,v,d,x)=>`<animate attributeName="${a}" values="${v}" dur="${d}" repeatCount="indefinite" ${x||""}/>`;
