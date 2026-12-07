@@ -391,6 +391,8 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 @media (orientation:landscape) and (max-height:500px) and (min-width:821px){.wrap>:not(.bar-top){zoom:calc(.88 * var(--tz,1))}}
 .tszg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:100%}.tszg button{height:auto;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 4px;background:var(--inp);color:var(--tx);border:1.5px solid var(--bd);border-radius:10px;font-size:12.5px}.tszg button b{line-height:1}.tszg button.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 16%,var(--inp))}
 .acc:not(.shut){background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:0 12px 12px}.acc:not(.shut)>.acch{border:0;border-bottom:1px solid var(--bd);border-radius:12px 12px 0 0;margin:0 -12px 12px;width:calc(100% + 24px)}.acc:not(.shut)>.card:first-of-type{margin-top:0}
+.tdu .grp{background:transparent;border:1px solid var(--bd);border-radius:99px;height:28px;padding:0 10px;font-size:13px;font-weight:700;color:var(--tx);cursor:pointer;flex:none}.tdu .grp.add{color:var(--mu);border-style:dashed;font-weight:600}
+.tdef{display:flex;flex-wrap:wrap;gap:6px;width:100%;align-items:center}.tdef input[data-tde=t]{flex:1 1 160px;min-width:0}.tdef input[data-tde=c]{width:96px;flex:none}.tdef button{height:36px;font-size:13px}
 </style></head>
 <body data-tab="home">
 <div id="bgl" class="pfr" aria-hidden="true"><i class="bl1"></i><i class="bl2"></i><i class="bl3"></i></div>
@@ -531,6 +533,9 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 </div>
 <i id="tv-slot" hidden></i>
 <div id="tview"><div class="tvw">
+  <div class="card colc" id="tdc" data-ck="tdCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="todoGroc">Groceries</span><span class="chs" id="td-sum"></span></h2><div class="clb">
+      <section class="tdl" data-td="groc"><p class="muted tdhint" data-t="todoGrocP"></p><form class="tdf" data-tdf><input data-tdin data-ph="todoPhG" placeholder="Add a grocery item…" maxlength="120" autocomplete="off"><input data-tdc class="money grc" type="text" inputmode="decimal" autocomplete="off" placeholder="$" data-aria="plCost" aria-label="Cost"><button type="submit" data-t="todoAdd">Add</button></form><ul class="tdu" data-tdu></ul><div class="grft" id="gr-ft"></div><button type="button" class="ghost tdclr" data-tdclr hidden></button></section>
+  </div></div>
   <div class="card colc" id="bdc" data-ck="bdCl" data-col="todo"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="bdH">This week's sprint</span><span class="chs" id="bd-sum"></span></h2><div class="clb">
     <div id="bd-retro"></div>
     <div class="bdtop"><div class="bdwk"><b id="bd-wk"></b><span class="muted" id="bd-day"></span></div><div class="bdbar"><i id="bd-bar"></i></div><span class="muted bdpg" id="bd-prog"></span></div>
@@ -539,9 +544,6 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
     <form class="bdf" id="bd-f"><input id="bd-fi" maxlength="120" autocomplete="off" data-ph="bdPh" placeholder="Add a task…"><div class="bdfr"><select id="bd-fp" data-aria="bdPri" aria-label="Priority"></select><input id="bd-fc" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$" data-aria="plCost" aria-label="Cost"><button type="submit" data-t="todoAdd">Add</button></div></form>
     <div class="bdcols" id="bd-cols"></div>
     <div class="bdft" id="bd-ft"></div>
-  </div></div>
-  <div class="card colc" id="tdc" data-ck="tdCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="todoGroc">Groceries</span><span class="chs" id="td-sum"></span></h2><div class="clb">
-      <section class="tdl" data-td="groc"><p class="muted tdhint" data-t="todoGrocP"></p><form class="tdf" data-tdf><input data-tdin data-ph="todoPhG" placeholder="Add a grocery item…" maxlength="120" autocomplete="off"><input data-tdc class="money grc" type="text" inputmode="decimal" autocomplete="off" placeholder="$" data-aria="plCost" aria-label="Cost"><button type="submit" data-t="todoAdd">Add</button></form><ul class="tdu" data-tdu></ul><div class="grft" id="gr-ft"></div><button type="button" class="ghost tdclr" data-tdclr hidden></button></section>
   </div></div>
 </div></div>
 </div>
@@ -952,6 +954,11 @@ tsz1:["Default", "Normal", "Normal", "Padrão", "默认", "Mặc định", "اف
 tsz2:["Large", "Grande", "Grand", "Grande", "大", "Lớn", "كبير"],
 tsz3:["Larger", "Más grande", "Plus grand", "Maior", "更大", "Lớn hơn", "أكبر"],
 tsz4:["Largest", "Máximo", "Très grand", "Máximo", "最大", "Lớn nhất", "الأكبر"],
+bkEmpty:["Paste your backup text in the box first.", "Primero pega el texto de tu copia en el cuadro.", "Collez d'abord le texte de sauvegarde dans la case.", "Primeiro cole o texto do backup na caixa.", "请先把备份文字粘贴到框里。", "Hãy dán văn bản sao lưu vào ô trước.", "الصق نص النسخة الاحتياطية في المربع أولًا."],
+bkCut:["Only part of the backup was pasted. Copy the whole thing again with Copy backup and paste all of it here.", "Solo se pegó una parte de la copia. Vuelve a copiarla completa con «Copiar respaldo» y pégala toda aquí.", "Seule une partie de la sauvegarde a été collée. Recopiez-la entièrement avec « Copier la sauvegarde » et collez tout ici.", "Só parte do backup foi colada. Copie tudo de novo com «Copiar backup» e cole aqui inteiro.", "只粘贴了部分备份。请用「复制备份」重新复制全部内容，再完整粘贴到这里。", "Chỉ dán được một phần bản sao lưu. Hãy dùng Sao chép bản sao lưu để chép lại toàn bộ rồi dán hết vào đây.", "تم لصق جزء فقط من النسخة. انسخها كاملة مرة أخرى بزر نسخ النسخة الاحتياطية والصقها كلها هنا."],
+bkBadTip:["If you sent it through email or a notes app, it may have been changed on the way. Try AirDrop or a text file instead.", "Si la enviaste por correo o una app de notas, pudo cambiar en el camino. Prueba con AirDrop o un archivo de texto.", "Si vous l'avez envoyée par e-mail ou une app de notes, elle a pu être modifiée en route. Essayez AirDrop ou un fichier texte.", "Se você enviou por e-mail ou app de notas, ele pode ter sido alterado no caminho. Tente AirDrop ou um arquivo de texto.", "如果是通过邮件或备忘录发送的，途中可能被改动。试试隔空投送或文本文件。", "Nếu bạn gửi qua email hoặc ứng dụng ghi chú, nó có thể bị thay đổi. Hãy thử AirDrop hoặc tệp văn bản.", "إذا أرسلتها عبر البريد أو تطبيق ملاحظات فربما تغيّرت في الطريق. جرّب AirDrop أو ملفًا نصيًا."],
+bkOk:["Backup restored.", "Copia restaurada.", "Sauvegarde restaurée.", "Backup restaurado.", "备份已恢复。", "Đã khôi phục bản sao lưu.", "تمت استعادة النسخة الاحتياطية."],
+grPaid:["Price paid", "Precio pagado", "Prix payé", "Preço pago", "实付价格", "Giá đã trả", "السعر المدفوع"],
 setAria:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 setH:["Settings","Ajustes","Paramètres","Configurações","设置","Cài đặt","الإعدادات"],
 picH:["Your picture","Tu imagen","Ton image","Sua imagem","你的图片","Hình ảnh của bạn","صورتك"],
@@ -1543,9 +1550,10 @@ $("bdc").addEventListener("input",e=>{const f=e.target.dataset.bdf;if(!f)return;
 $("bdc").addEventListener("change",e=>{const f=e.target.dataset.bdf;if(!f||f=="t")return;const x=bdFind(e.target.closest("[data-bd]").dataset.bd);if(!x)return;
   if(f=="c"){renderBoard();return}
   x[f]=e.target.value;if(f=="p"){delete x.w;delete x.r;bdStamp(x)}save();renderBoard()});
+let TDE=null;
 function renderTodo(){const D=tdData();document.querySelectorAll("[data-td]").forEach(sec=>{const k=sec.dataset.td,L=D[k],open=L.filter(x=>!x.d),done=L.filter(x=>x.d);
   sec.querySelector(".tdhint").hidden=L.length>0;
-  sec.querySelector("[data-tdu]").innerHTML=[...open,...done].map(x=>`<li class="${x.d?"dn":""}"><label><input type="checkbox" data-tdck="${esc(x.id)}" ${x.d?"checked":""}><span>${esc(x.t)}</span></label>${+x.c>0?`<span class="grp">${esc(fmt(+x.c))}</span>`:""}<button type="button" class="x" data-tddel="${esc(x.id)}" aria-label="${esc(tr("del"))}">✕</button></li>`).join("")||`<li class="tde muted">${esc(tr("todoEmpty"))}</li>`;
+  sec.querySelector("[data-tdu]").innerHTML=[...open,...done].map(x=>TDE===x.id?`<li class="tded"><form class="tdef" data-tdef="${esc(x.id)}"><input data-tde="t" maxlength="120" value="${esc(x.t)}" aria-label="${esc(tr("plName"))}"><input data-tde="c" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$0.00" value="${+x.c>0?esc(fmtIn(+x.c)):""}" aria-label="${esc(tr("grPaid"))}"><button type="submit">${esc(tr("saveL"))}</button><button type="button" class="ghost" data-tdecx>${esc(tr("cancelL"))}</button></form></li>`:`<li class="${x.d?"dn":""}"><label><input type="checkbox" data-tdck="${esc(x.id)}" ${x.d?"checked":""}><span>${esc(x.t)}</span></label><button type="button" class="grp${+x.c>0?"":" add"}" data-tded="${esc(x.id)}" title="${esc(tr("editL"))}" aria-label="${esc(tr("editL")+" "+x.t)}">${+x.c>0?esc(fmt(+x.c)):"+ $"}</button><button type="button" class="x" data-tddel="${esc(x.id)}" aria-label="${esc(tr("del"))}">✕</button></li>`).join("")||`<li class="tde muted">${esc(tr("todoEmpty"))}</li>`;
   const c=sec.querySelector("[data-tdclr]");c.hidden=!done.length;c.textContent=tr("todoClear",{n:done.length})});
   const G=D.groc,est=G.filter(x=>!x.d).reduce((n,x)=>n+(+x.c||0),0),got=G.filter(x=>x.d).reduce((n,x)=>n+(+x.c||0),0),gc="Groceries",cap=+S.caps[gc]||0,
     spent=(S.tx[S.month]||[]).filter(t=>t.cat==gc).reduce((n,t)=>n+(+t.a||0),0),left=cap-spent;
@@ -1554,10 +1562,14 @@ function renderTodo(){const D=tdData();document.querySelectorAll("[data-td]").fo
 document.addEventListener("click",e=>{if(!e.target.closest("[data-grlog]"))return;const G=tdData().groc,got=G.filter(x=>x.d),a=Math.round(got.reduce((n,x)=>n+(+x.c||0),0)*100)/100;if(!(a>0))return;
   const dt=today(),m=dt.slice(0,7);(S.tx[m]=S.tx[m]||[]).push({v:tr("grTrip"),a,acct:$("f-acct").value||acctNames()[0]||"",cat:"Groceries",d:dt,n:got.map(x=>x.t).join(", ").slice(0,120)});
   S.todo.groc=G.filter(x=>!x.d);save();renderTodo();renderMonth()});
+document.addEventListener("submit",e=>{const f=e.target.closest("[data-tdef]");if(!f)return;e.preventDefault();const sec=f.closest("[data-td]"),x=tdData()[sec.dataset.td].find(z=>z.id===f.dataset.tdef);
+  if(x){const t=f.querySelector('[data-tde="t"]').value.trim(),c=Math.abs(parseMoney(f.querySelector('[data-tde="c"]').value)||0);if(t)x.t=t;if(c>0)x.c=c;else delete x.c;save()}TDE=null;renderTodo()});
 document.addEventListener("submit",e=>{const f=e.target.closest("[data-tdf]");if(!f)return;e.preventDefault();const i=f.querySelector("[data-tdin]"),t=i.value.trim();if(!t)return;
   {const ci=f.querySelector("[data-tdc]"),c=ci?Math.abs(parseMoney(ci.value)||0):0;tdData()[f.closest("[data-td]").dataset.td].unshift({id:Math.random().toString(36).slice(2,9),t,d:false,...(c>0?{c}:{})});if(ci)ci.value=""}i.value="";save();renderTodo();i.focus()});
 document.addEventListener("change",e=>{const id=e.target.dataset&&e.target.dataset.tdck;if(!id)return;const L=tdData()[e.target.closest("[data-td]").dataset.td],x=L.find(z=>z.id===id);if(x){x.d=e.target.checked;save();renderTodo()}});
 document.addEventListener("click",e=>{const sec=e.target.closest("[data-td]");if(!sec)return;const k=sec.dataset.td,D=tdData();
+  const ed=e.target.closest("[data-tded]");if(ed){TDE=ed.dataset.tded;renderTodo();const i=sec.querySelector('[data-tde="c"]');if(i){i.focus();i.select()}return}
+  if(e.target.closest("[data-tdecx]")){TDE=null;renderTodo();return}
   const del=e.target.closest("[data-tddel]");if(del){D[k]=D[k].filter(z=>z.id!==del.dataset.tddel);save();renderTodo()}
   else if(e.target.closest("[data-tdclr]")){D[k]=D[k].filter(z=>!z.d);save();renderTodo()}});
 function renameCat(i,v){
@@ -1774,11 +1786,22 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-bkp],[data
   const rows=allTx().sort((a,b)=>(a.d||"").localeCompare(b.d||"")).map(t=>[t.d,t.v,(t.cat=="Income"?1:-1)*(+t.a||0),t.acct,txCatL(t).replace(/^🎯 /,""),t.n].map(q).join("\t"));
   bkCopyTo(b,[[tr("thDate"),tr("phVendor"),tr("phAmount"),tr("phAccount"),tr("thCat"),tr("notes")].join("\t"),...rows].join("\n"))});
 $("bk-show").onclick=()=>{$("bk").value=JSON.stringify(S);$("bk").select()};
-$("bk-load").onclick=()=>{try{const o=JSON.parse($("bk").value);
-  if(o&&o._part&&BKP[o._part]){const k=o._part;if(!BKP[k].some(f=>o[f]&&typeof o[f]=="object"))throw 0;if(!confirm(tr("bkPartQ",{p:tr(BKL[k])})))return;
-    BKP[k].forEach(f=>{if(o[f]&&typeof o[f]=="object")S[f]=o[f]});if(k=="tx")Object.values(S.tx).flat().forEach(t=>{if(t&&t.cat&&t.cat!=="Goals"&&!S.cats.includes(t.cat))S.cats.push(t.cat)});
-    if(k=="ex")delete S.board.retro;ensureUI();tdData();save();fillSelects();renderMonth();try{renderPJ()}catch(x){}try{renderBoard();renderTodo()}catch(x){}$("bk").value="";alert(tr("bkPartOk",{p:tr(BKL[k])}));return}
-  if(!o.acc||!o.tx)throw 0;S=o;ensureUI();S.goal=S.goal||{t:"",g:0,b:0};S.goal.b=+S.goal.b||0;S.notes=S.notes||[];S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");S.month=today().slice(0,7);save();$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(gSaved(S.goal));renderAcc();renderMonth();renderNotes();try{tdData();renderPJ();renderBoard();renderTodo()}catch(x){}}catch(e){alert(tr("badBackup"))}};
+/* restore: forgive text that got changed on the way (line breaks, curly quotes, extra words around it) */
+function bkParse(raw){const t=String(raw||"").replace(/^﻿/,"").replace(/[​-‍⁠­]/g,"").trim();if(!t)throw new Error("empty");
+  const nl=t.replace(/[\r\n\t]+/g,""),cq=nl.replace(/[“”„‟″«»]/g,'"'),cut=x=>{const a=x.indexOf("{"),b=x.lastIndexOf("}");return a>-1&&b>a?x.slice(a,b+1):x};
+  for(const x of [t,nl,cq,cut(t),cut(nl),cut(cq)]){try{const o=JSON.parse(x);if(o&&typeof o=="object"&&!Array.isArray(o))return o}catch(e){}}
+  throw new Error(/^\{/.test(cut(nl))&&/\}$/.test(nl)?"bad":"cut")}
+function bkAfter(){try{$("month").value=S.month;$("goal-t").value=S.goal.t;$("goal-g").value=fmtIn(S.goal.g);$("goal-b").value=fmtIn(gSaved(S.goal));fillSelects();renderAcc();renderMonth();renderNotes();tdData();renderPJ();renderBoard();renderTodo();applyLang()}catch(x){location.reload()}}
+$("bk-load").onclick=()=>{let o;try{o=bkParse($("bk").value)}catch(e){alert(e.message=="empty"?tr("bkEmpty"):e.message=="cut"?tr("bkCut"):tr("badBackup")+" "+tr("bkBadTip"));return}
+  const old=JSON.stringify(S);
+  if(o._part&&BKP[o._part]){const k=o._part;if(!BKP[k].some(f=>o[f]&&typeof o[f]=="object")){alert(tr("badBackup"));return}if(!confirm(tr("bkPartQ",{p:tr(BKL[k])})))return;
+    try{BKP[k].forEach(f=>{if(o[f]&&typeof o[f]=="object")S[f]=o[f]});if(k=="tx")Object.values(S.tx).flat().forEach(t=>{if(t&&t.cat&&t.cat!=="Goals"&&!S.cats.includes(t.cat))S.cats.push(t.cat)});
+      if(k=="ex"&&S.board)delete S.board.retro;ensureUI();tdData()}catch(x){S=JSON.parse(old);ensureUI();alert(tr("badBackup"));return}
+    save();$("bk").value="";bkAfter();alert(tr("bkPartOk",{p:tr(BKL[k])}));return}
+  if(!o.acc||!o.tx){alert(tr("badBackup")+" "+tr("bkBadTip"));return}
+  try{S=o;ensureUI();S.goal=S.goal||{t:"",g:0,b:0};S.notes=Array.isArray(S.notes)?S.notes:[];S.cats=Array.isArray(S.cats)&&S.cats.length?S.cats:CATS.slice();if(!S.cats.includes("Income"))S.cats.unshift("Income");S.month=today().slice(0,7)}
+  catch(x){S=JSON.parse(old);ensureUI();alert(tr("badBackup"));return}
+  save();$("bk").value="";bkAfter();alert(tr("bkOk"))};
 $("reset").onclick=()=>{if(confirm(tr("eraseConfirm"))){S=fresh();ensureUI();save();$("month").value=S.month;$("goal-t").value="";$("goal-g").value="";$("goal-b").value="";F.bc={acct:"(All)",ex:[]};F.lg=LGDEF();renderAcc();renderMonth();renderNotes()}};
 /* ---------- animation helpers ---------- */
 const SMA=(a,v,d,x)=>`<animate attributeName="${a}" values="${v}" dur="${d}" repeatCount="indefinite" ${x||""}/>`;
