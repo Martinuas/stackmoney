@@ -592,6 +592,12 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 .bdsub.open .bdsubt.has{border-color:var(--ac,#6366f1)}
 .bdsl{list-style:none;margin:6px 0 0;padding:0 0 0 4px;border-inline-start:2px solid var(--bd);display:flex;flex-direction:column;gap:2px}
 .bdsl>li{display:flex;align-items:flex-start;gap:8px;padding:4px 0 4px 8px}
+.bdsh{flex:none;width:40px;height:34px;margin:-5px -6px -5px 2px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3.2px;color:var(--mu);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:8px}
+.bdsh i{display:block;width:16px;height:2px;border-radius:2px;background:currentColor}
+.bdsh:hover,.bdsh:focus-visible{background:var(--inp);color:var(--tx)}
+.bdsl>li.drag{position:relative;z-index:5;background:var(--card);border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.35);transition:none}
+.bdsl>li.drag .bdsh{cursor:grabbing;color:var(--tx)}
+.bdsl.dragging{user-select:none;-webkit-user-select:none}
 .bdsl>li input[type=checkbox]{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:#16a34a}
 .bdst{flex:1;min-width:0;background:transparent;border:0;padding:0;height:auto;text-align:start;color:var(--tx);font:inherit;font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:2px;cursor:pointer}
 .bdst span{overflow-wrap:anywhere}
@@ -1110,6 +1116,7 @@ bdStepNPh:["Details (optional): phone number, who to ask…", "Detalles (opciona
 bdNext:["next: {t}", "siguiente: {t}", "ensuite : {t}", "próximo: {t}", "下一步：{t}", "tiếp: {t}", "التالي: {t}"],
 bdStepsH:["Steps", "Pasos", "Étapes", "Etapas", "步骤", "Các bước", "الخطوات"],
 bdStepSave:["✓ Add step", "✓ Añadir paso", "✓ Ajouter l'étape", "✓ Adicionar etapa", "✓ 添加步骤", "✓ Thêm bước", "✓ إضافة الخطوة"],
+bdDrag:["Drag to reorder", "Arrastra para reordenar", "Glisser pour réordonner", "Arraste para reordenar", "拖动以调整顺序", "Kéo để sắp xếp lại", "اسحب لإعادة الترتيب"],
 bdPvOpen:["Open the sprint on Doing", "Abrir el sprint en Haciendo", "Ouvrir le sprint sur En cours", "Abrir o sprint em Fazendo", "打开冲刺的“进行中”", "Mở sprint ở Đang làm", "افتح السباق على قيد التنفيذ"],
 fwH:["👋 Welcome, first-time user!", "👋 ¡Bienvenido, usuario nuevo!", "👋 Bienvenue, nouvel utilisateur !", "👋 Boas-vindas, novo usuário!", "👋 欢迎首次使用！", "👋 Chào mừng người dùng mới!", "👋 أهلًا بك أيها المستخدم الجديد!"],
 fwSub:["Here's a quick look at what this app can do for you.", "Un vistazo rápido a lo que esta app puede hacer por ti.", "Voici un aperçu de ce que cette appli peut faire pour vous.", "Uma visão rápida do que este app pode fazer por você.", "快速了解这个应用能帮你做什么。", "Xem nhanh ứng dụng này có thể giúp bạn những gì.", "نظرة سريعة على ما يمكن لهذا التطبيق أن يقدّمه لك."],
@@ -1959,7 +1966,7 @@ function bdSubHtml(x){const L=x.sub||[],dn=L.filter(s=>s.d).length,live=x.st!="d
   if(L.length)h+=`<button type="button" class="bdsubt has" data-bdso="${x.id}" aria-expanded="${open}">☑️ ${esc(tr("bdSteps",{a:dn,b:L.length}))} <span aria-hidden="true">${open?"▾":"▸"}</span></button>${!open&&nx&&live?`<small class="bdsnx">${esc(tr("bdNext",{t:nx}))}</small>`:""}`;
   if(open){h+=`<ul class="bdsl" aria-label="${esc(tr("bdStepsH"))}">`+L.map(s=>{const k=x.id+":"+s.id;
       if(SBE==k)return `<li><form class="bdsef" data-bdsef="${esc(k)}"><input data-bdsi="t" maxlength="120" value="${esc(s.t)}" aria-label="${esc(tr("bdStepsH"))}"><textarea data-bdsi="n" rows="2" maxlength="400" placeholder="${esc(tr("bdStepNPh"))}">${esc(s.n)}</textarea><div class="bdsfr"><button type="button" class="ghost" data-bdsecx="1">${esc(tr("cancelL"))}</button><button type="submit">${esc(tr("saveL"))}</button></div></form></li>`;
-      return `<li class="${s.d?"dn":""}"><input type="checkbox" data-bdsck="${esc(k)}" ${s.d?"checked":""} ${live?"":"disabled"} aria-label="${esc(s.t)}"><button type="button" class="bdst" data-bdse="${esc(k)}"><span>${esc(s.t||tr("plName"))}</span>${s.n?`<small>${esc(s.n)}</small>`:""}</button>${live?`<button type="button" class="x" data-bdsdel="${esc(k)}" aria-label="${esc(tr("del"))}">✕</button>`:""}</li>`}).join("")+`</ul>`;
+      return `<li class="${s.d?"dn":""}" data-bdsk="${esc(k)}"><input type="checkbox" data-bdsck="${esc(k)}" ${s.d?"checked":""} ${live?"":"disabled"} aria-label="${esc(s.t)}"><button type="button" class="bdst" data-bdse="${esc(k)}"><span>${esc(s.t||tr("plName"))}</span>${s.n?`<small>${esc(s.n)}</small>`:""}</button>${live?`<button type="button" class="x" data-bdsdel="${esc(k)}" aria-label="${esc(tr("del"))}">✕</button>`:""}${live&&L.length>1&&!SBE?`<span class="bdsh" data-bdsdrag="${esc(k)}" role="button" tabindex="0" aria-label="${esc(tr("bdDrag"))}: ${esc(s.t)}" title="${esc(tr("bdDrag"))}"><i></i><i></i><i></i></span>`:""}</li>`}).join("")+`</ul>`;
     if(live){h+=`<div class="bdsar">${adding?`<button type="submit" form="bdsf-${x.id}" class="bdsaok">${esc(tr("bdStepSave"))}</button><button type="button" class="ghost" data-bdsacx="${x.id}">${esc(tr("cancelL"))}</button>`:`<button type="button" class="bdsubt" data-bdsa="${x.id}">${esc(tr("bdStepAdd"))}</button>`}</div>`;
       if(adding)h+=`<form class="bdsf" id="bdsf-${x.id}" data-bdsf="${x.id}"><input data-bdsi="t" maxlength="120" autocomplete="off" enterkeyhint="done" placeholder="${esc(tr(x.blk?"bdStepBlkPh":"bdStepPh"))}" aria-label="${esc(tr("bdStepPh"))}"><textarea data-bdsi="n" rows="1" maxlength="400" placeholder="${esc(tr("bdStepNPh"))}"></textarea></form>`}}
   return h+"</div>"}
@@ -2031,6 +2038,25 @@ $("bdc").addEventListener("submit",e=>{const f=e.target,k=f.dataset.bdsf||f.data
   const t=f.querySelector("[data-bdsi=t]").value.trim(),n=f.querySelector("[data-bdsi=n]").value.trim();
   if(f.dataset.bdsf){const x=bdFind(k);if(!x)return;if(!t){f.querySelector("[data-bdsi=t]").focus();return}(x.sub=x.sub||[]).push({id:gid(),t,n,d:false});SBO.add(x.id);SBA=null;save();renderBoard();return}
   const[i,s]=k.split(":"),x=bdFind(i),st=x&&(x.sub||[]).find(z=>z.id==s);if(!st)return;if(t)st.t=t;st.n=n;SBE=null;save();renderBoard()});
+/* steps: drag the ⠿ handle to change the order. Live reorder while dragging; saved on release. */
+function bdStepMove(x,ids){const m=new Map((x.sub||[]).map(z=>[z.id,z]));const nx=ids.map(i=>m.get(i)).filter(Boolean);if(nx.length==x.sub.length){x.sub=nx;save()}}
+$("bdc").addEventListener("pointerdown",e=>{const h=e.target.closest("[data-bdsdrag]");if(!h||e.button>0)return;e.preventDefault();
+  const li=h.closest("li"),ul=li.parentElement,[iid]=h.dataset.bdsdrag.split(":"),x=bdFind(iid);if(!x)return;
+  let off=0;const y0=e.clientY,grab=y0-li.getBoundingClientRect().top,z=li.getBoundingClientRect().height/(li.offsetHeight||1)||1,
+    tb=$("tabs"),bot=tb&&tb.offsetParent?tb.getBoundingClientRect().top-30:innerHeight-40,edge=Math.min(60,innerHeight*.12);li.classList.add("drag");ul.classList.add("dragging");try{h.setPointerCapture(e.pointerId)}catch(_){}
+  const mv=ev=>{const y=ev.clientY;
+    for(const sib of ul.children){if(sib===li||!sib.dataset.bdsk)continue;const r=sib.getBoundingClientRect(),mid=r.top+r.height/2,before=li.compareDocumentPosition(sib)&Node.DOCUMENT_POSITION_PRECEDING;
+      if(before&&y<mid){ul.insertBefore(li,sib);break}if(!before&&y>mid){sib.after(li)}}
+    const nat=li.getBoundingClientRect().top-off;off=y-grab-nat;li.style.transform=`translateY(${off/z}px)`;
+    if(Math.abs(y-y0)>12){if(y<edge)scrollBy(0,-8);else if(y>bot)scrollBy(0,8)}};
+  const up=()=>{h.removeEventListener("pointermove",mv);h.removeEventListener("pointerup",up);h.removeEventListener("pointercancel",up);
+    li.style.transform="";li.classList.remove("drag");ul.classList.remove("dragging");
+    bdStepMove(x,[...ul.querySelectorAll("li[data-bdsk]")].map(n=>n.dataset.bdsk.split(":")[1]));renderBoard();
+    const n=document.querySelector(`[data-bdsdrag="${li.dataset.bdsk}"]`);if(n)n.focus({preventScroll:true})};
+  h.addEventListener("pointermove",mv);h.addEventListener("pointerup",up);h.addEventListener("pointercancel",up)});
+$("bdc").addEventListener("keydown",e=>{const h=e.target.closest("[data-bdsdrag]");if(!h||!(e.key=="ArrowUp"||e.key=="ArrowDown"))return;e.preventDefault();
+  const[iid,sid]=h.dataset.bdsdrag.split(":"),x=bdFind(iid);if(!x)return;const ids=x.sub.map(z=>z.id),i=ids.indexOf(sid),j=i+(e.key=="ArrowUp"?-1:1);if(j<0||j>=ids.length)return;
+  [ids[i],ids[j]]=[ids[j],ids[i]];bdStepMove(x,ids);renderBoard();const n=document.querySelector(`[data-bdsdrag="${h.dataset.bdsdrag}"]`);if(n)n.focus()});
 $("bdc").addEventListener("change",e=>{const k=e.target.dataset.bdsck;if(!k)return;const[i,s]=k.split(":"),x=bdFind(i),st=x&&(x.sub||[]).find(z=>z.id==s);if(!st)return;
   st.d=e.target.checked;delete st.ad;
   /* last open step checked off on a blocked task = the blocker is cleared */
