@@ -425,6 +425,94 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 @media (max-width:820px) and (orientation:portrait), (max-width:820px) and (min-height:501px){
  html body .bar-top>.row{flex-wrap:nowrap!important;gap:6px;align-items:center}html body .bar-top>.row>button{flex:none}
  #today-d{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+#dpc{margin:12px 0}
+#dpc>h2{margin:-14px -14px 10px;padding:8px 36px;border-radius:12px 12px 0 0;color:#fff;text-align:center;justify-content:center;background:#be123c}
+#dpc>h2::after{top:8px;inset-inline-end:14px}
+#dpc .chs{color:rgba(255,255,255,.88)}
+#dpc.shut>h2{margin-bottom:-14px;border-radius:12px}
+#dpc>.clb{margin-top:0}
+#dpc .dphint{margin:0 0 8px}
+.dpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin:8px 0}
+.dpd{border:1px solid var(--bd);border-radius:10px;padding:10px;background:color-mix(in srgb,var(--tx) 3%,transparent);min-width:0}
+.dph{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin-bottom:8px}
+.dph b{font-size:15px;overflow-wrap:anywhere}
+.dph .muted{font-size:13px}
+.dpo{background:#be123c;color:#fff;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700}
+.dpo[hidden]{display:none}
+.dptag{margin-inline-start:auto;font-size:11px;color:var(--mu)}
+.dph .x{padding:0 4px}
+.dpf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.dpf+.dpf{margin-top:6px}
+.dpf label{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:var(--mu);min-width:0}
+.dpf input{width:100%;min-width:0}
+.dpcu{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dpcu .dpnm{grid-column:1/-1}
+.dpres{margin-top:8px;font-size:13px;font-weight:600}
+.dpres:empty{display:none}
+.dpres.bad{color:var(--rd);font-weight:500}
+.dpadd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 0 6px}
+.dpadd small{font-size:12px}
+.dp3{font-size:14px;margin:14px 0 6px}
+.dpst{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dpst button{background:var(--inp);color:var(--tx);border:2px solid var(--bd);border-radius:10px;padding:8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.dpst button small{color:var(--mu);font-size:12px}
+.dpst button.on{border-color:#be123c;background:color-mix(in srgb,#be123c 14%,var(--inp))}
+.dpx{margin:12px 0 4px}
+.dpx b{display:block;font-size:14px;margin-bottom:2px}
+#dpc input[type=range]{width:100%;padding:0;border:0;background:transparent;accent-color:#be123c;height:30px}
+.dpsm{font-size:12px;margin:2px 0 0}
+.dpmsg{font-size:13px;margin:6px 0 0;font-weight:600}
+.dpmsg:empty{display:none}
+.dpcmp{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);border:1px solid var(--bd);border-radius:10px;overflow:hidden;font-size:13px}
+.dpcmp>div{padding:6px 8px;border-top:1px solid var(--bd)}
+.dpcmp .hd{color:var(--mu);font-weight:600}
+.dpcmp .on{background:color-mix(in srgb,#be123c 13%,transparent);font-weight:700}
+.dpnote{font-size:12px;margin:12px 0 0}
+#pltl .qd{--qc:#be123c}
+@media (max-width:820px) and (orientation:portrait), (max-width:820px) and (min-height:501px){.dpl{grid-template-columns:1fr}.dpcmp{font-size:12px}.dpcmp>div{padding:6px 5px}}
+.pjg{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;min-width:0}
+.pjg>h2.clh{background:#4338ca;color:#fff;border-radius:12px 12px 0 0;padding:8px 36px;justify-content:center;text-align:center;margin:-14px -14px 0}
+.pjg>h2.clh::after{top:8px;inset-inline-end:14px}
+.pjg>h2 .chs{color:rgba(255,255,255,.88)}
+.pjg.shut>h2.clh{margin-bottom:-14px;border-radius:12px}
+.pjg>.clb{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.dpimp{font-weight:600}
+.dpviz{margin:14px 0 4px}
+.dptry{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px;font-size:13px;font-weight:600;color:var(--mu)}
+.dptry button{padding:4px 12px;border-radius:999px;font-weight:600}
+.dptry button.on{background:#16a34a;border-color:#16a34a;color:#fff}
+.dpvr{border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px;border-inline-start:5px solid #be123c}
+.dpv-b{border-inline-start-color:#16a34a;animation:dpfade .5s ease-out .55s both}
+.dpvh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 10px;margin-bottom:6px}
+.dpvh b{font-size:15px}.dpvh span{font-size:13px;font-weight:700;color:var(--mu)}
+.dpvl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;align-items:baseline;margin-top:6px;font-size:13px}
+.dpvk{color:var(--mu);font-weight:600}.dpvv{font-weight:700;text-align:end}
+.dpvt{grid-column:1/-1;display:flex;height:14px;border-radius:7px;background:var(--inp);overflow:hidden}
+.dpvt i{display:block;height:100%;flex:none;transition:width .45s ease;animation:dpgrow .7s ease-out both;transform-origin:left center}
+[dir=rtl] .dpvt i{transform-origin:right center}
+.dpv-b .dpvt i{animation-delay:.75s}
+.dpvt i.tm{background:#be123c}.dpv-b .dpvt i.tm{background:#16a34a}
+.dpvt i.pr{background:#64748b}.dpvt i.in{background:#ef4444}
+.dpvs{margin:4px 0 0;font-size:12px;color:var(--mu)}.dpvs:empty{display:none}
+.dpleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mu);margin:2px 0 10px}
+.dpleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:5px;vertical-align:-1px}
+.dpleg i.pr{background:#64748b}.dpleg i.in{background:#ef4444}
+.dpopp{border-radius:10px;padding:10px 12px;background:color-mix(in srgb,#ef4444 12%,transparent);border:1px solid color-mix(in srgb,#ef4444 40%,transparent)}
+.dpopp[hidden]{display:none}
+.dpopp b{font-size:14px}
+.dpopp ul{margin:6px 0 0;padding-inline-start:18px}.dpopp li{font-size:13px;margin:4px 0}
+@keyframes dpgrow{from{transform:scaleX(0)}}
+@keyframes dpfade{from{opacity:0;transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){.dpvt i,.dpv-b{animation:none;transition:none}}
+.dpend{margin-inline-start:auto;display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
+.dpend .dptag{margin:0}
+#dpc{margin:0}
+.dpx .dptl{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--mu);max-width:340px}
+.dpx #dp-t{font-size:22px!important;font-weight:700;height:48px}
+.dpsub{font-weight:500}
+#dp-try{margin-top:8px}
+.dpcmp{grid-template-columns:auto repeat(3,minmax(0,1fr))}
+.dpcmp>div:nth-child(-n+4){border-top:0;font-weight:700}
 </style></head>
 <body data-tab="home">
 <div id="bgl" class="pfr" aria-hidden="true"><i class="bl1"></i><i class="bl2"></i><i class="bl3"></i></div>
@@ -555,10 +643,13 @@ body[data-tab=home] #tabs [data-tab=home] .ti,body[data-tab=todo] #tabs [data-ta
 <div class="pg">
  <div class="pcc">
   <div class="card gpslot" id="gpsc"><div class="gpsf" id="gpsf"></div></div>
+  <div class="colc pjg" data-ck="pjgCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="pjGrpH">📐 Project plan</span><span class="chs" id="pjg-sum"></span></h2><div class="clb">
   <div class="card" id="pjsumc"><h2 data-t="pjSummary">Summary</h2><div class="psum"><label class="gfl"><span data-t="pjBudgeted">Budgeted amount</span><input id="pj-b" class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$0.00"></label><div class="pstat" id="pj-stat"></div><div class="pjfig" aria-live="polite"><div class="mbub ok" id="pj-mbub"></div><div id="pj-scene" aria-hidden="true"></div></div></div><div class="hb pb" id="pj-bar" hidden><i></i></div><div class="pbt muted" id="pj-bt" hidden></div></div>
   <div class="card colc" id="pjcc" data-ck="pjcCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="pjBudH">🧾 Project budget</span><span class="chs" id="pjc-sum"></span></h2><div class="clb"><div id="pj-brk"></div><button type="button" class="pfedt" id="pj-ttg" aria-expanded="true"><span id="pj-ttl"></span></button><div id="pj-tbl"><div class="tw"><table class="ptb"><thead><tr><th data-t="pjItem">Item</th><th data-t="pjProjected">Projected</th><th data-t="pjActual">Actual</th><th></th></tr></thead><tbody id="pj-rows"></tbody><tfoot id="pj-foot"></tfoot></table></div><button class="ghost" id="pj-additem" style="margin-top:8px" data-t="pjAddItem">+ Add item</button></div></div></div>
   <div class="card"><h2 data-t="pjAddTx">Add transaction</h2><div class="add"><input id="pj-v" data-ph="phVendor" placeholder="Vendor"><input id="pj-a" class="money" type="text" inputmode="decimal" autocomplete="off" data-ph="phAmount" placeholder="Amount"><select id="pj-ac" data-aria="phAccount" aria-label="Account"></select><select id="pj-it" data-aria="pjItem" aria-label="Category"></select><input id="pj-d" type="date"><input id="pj-n" data-ph="notes" placeholder="Notes"></div><button id="pj-add" data-t="addBtn">Add</button><p id="pjm" class="pjm" role="status"></p><p id="pj-err" role="alert"></p></div>
   <div class="card" id="pjhc"><h2 data-t="pjHist" role="button" tabindex="0" aria-expanded="true" aria-controls="pjhb">Transaction history</h2><div id="pjhb"><div class="tw"><table class="ptb"><thead><tr><th data-t="thDate">Date</th><th data-t="phVendor">Vendor</th><th data-t="phAmount">Amount</th><th data-t="phAccount">Account</th><th data-t="pjItem">Category</th><th data-t="notes">Notes</th><th></th></tr></thead><tbody id="pj-h"></tbody></table></div></div></div>
+  </div></div>
+  <div class="card colc" id="dpc" data-ck="dpCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="dpH">💳 Debt payoff planner</span><span class="chs" id="dp-sum"></span></h2><div class="clb" id="dpb"></div></div>
   <div class="card colc" id="pltl" data-ck="tlCl"><h2 class="clh" role="button" tabindex="0" aria-expanded="true"><span data-t="tlH">Timeline</span><span class="chs" id="tl-sum"></span></h2><div class="clb" id="tlb"></div></div>
  </div>
 </div>
@@ -724,7 +815,7 @@ tgBudgetD:["Start with income and your planned amount for each category.|Add eac
 tgAdd:["Type the vendor and the amount as a positive number.|Pick the account and category. “Income” adds money, everything else is spending.|Tap Add. It is saved on this device only.", "Escribe el comercio y el monto como número positivo.|Elige la cuenta y la categoría. «Ingresos» suma dinero, lo demás es gasto.|Toca Agregar. Se guarda solo en este dispositivo.", "Saisissez le commerçant et le montant (nombre positif).|Choisissez le compte et la catégorie. « Revenus » ajoute de l'argent, le reste est une dépense.|Touchez Ajouter. C'est enregistré uniquement sur cet appareil.", "Digite o estabelecimento e o valor como número positivo.|Escolha a conta e a categoria. “Renda” soma dinheiro, o resto é gasto.|Toque em Adicionar. Fica salvo só neste aparelho.", "输入商家和金额（正数）。|选择账户和类别。「收入」增加金额，其余都算支出。|点击添加。数据只保存在此设备上。", "Nhập nơi chi tiêu và số tiền (số dương).|Chọn tài khoản và danh mục. “Thu nhập” cộng tiền, còn lại là chi tiêu.|Chạm Thêm. Dữ liệu chỉ lưu trên thiết bị này.", "اكتب اسم المتجر والمبلغ كرقم موجب.|اختر الحساب والفئة. «الدخل» يضيف مالًا وما عداه إنفاق.|المس إضافة. تُحفظ البيانات على هذا الجهاز فقط."],
 tgAcc:["List your accounts, like checking, savings and cards.|Keep the balances up to date to see your net worth.|Everything stays on your device.", "Anota tus cuentas, como corriente, ahorros y tarjetas.|Mantén los saldos al día para ver tu patrimonio neto.|Todo se queda en tu dispositivo.", "Listez vos comptes : courant, épargne, cartes.|Gardez les soldes à jour pour voir votre patrimoine net.|Tout reste sur votre appareil.", "Liste suas contas, como corrente, poupança e cartões.|Mantenha os saldos em dia para ver seu patrimônio líquido.|Tudo fica no seu aparelho.", "列出你的账户，如活期、储蓄和信用卡。|及时更新余额，查看你的净资产。|所有数据都留在你的设备上。", "Liệt kê các tài khoản như thanh toán, tiết kiệm và thẻ.|Cập nhật số dư để xem tài sản ròng.|Mọi thứ đều ở trên thiết bị của bạn.", "اذكر حساباتك مثل الجاري والادخار والبطاقات.|حدّث الأرصدة لترى صافي ثروتك.|يبقى كل شيء على جهازك."],
 tgNotes:["Write reminders for the month, one note at a time.|Tap + Add note to make a new one.|Notes are included when you copy a backup.", "Escribe recordatorios del mes, una nota a la vez.|Toca + Agregar nota para crear una nueva.|Las notas se incluyen al copiar una copia de seguridad.", "Écrivez des rappels pour le mois, une note à la fois.|Touchez + Ajouter une note pour en créer une.|Les notes sont incluses quand vous copiez une sauvegarde.", "Escreva lembretes do mês, uma nota por vez.|Toque em + Adicionar nota para criar uma nova.|As notas entram quando você copia um backup.", "为本月写下提醒，每次一条笔记。|点击「+ 添加笔记」新建一条。|复制备份时会包含笔记。", "Ghi nhắc việc cho tháng, mỗi lần một ghi chú.|Chạm + Thêm ghi chú để tạo mới.|Ghi chú được đưa vào khi bạn sao chép bản sao lưu.", "اكتب تذكيرات الشهر، ملاحظة بعد أخرى.|المس + إضافة ملاحظة لإنشاء ملاحظة جديدة.|تُضمَّن الملاحظات عند نسخ نسخة احتياطية."],
-tgGame4:["Set a budget for one specific project and log what you spend on it.|The progress bar shows how much of that budget you have used. Stay under it to stay on track.", "Fija un presupuesto para un proyecto específico y registra lo que gastas en él.|La barra de progreso muestra cuánto de ese presupuesto has usado. Mantente por debajo para ir bien.", "Fixez un budget pour un projet précis et notez ce que vous y dépensez.|La barre de progression montre la part de ce budget utilisée. Restez en dessous pour rester sur la bonne voie.", "Defina um orçamento para um projeto específico e registre o que gastar nele.|A barra de progresso mostra quanto desse orçamento você já usou. Fique abaixo dela para seguir no caminho.", "为某个具体项目设定预算，并记录在上面的花费。|进度条显示你已用掉多少预算。保持在进度条以内就不会偏离计划。", "Đặt ngân sách cho một dự án cụ thể và ghi lại số tiền chi cho nó.|Thanh tiến độ cho biết bạn đã dùng bao nhiêu ngân sách đó. Giữ dưới thanh là đi đúng hướng.", "حدّد ميزانية لمشروع معيّن وسجّل ما تنفقه عليه.|يوضح شريط التقدم كم استخدمت من تلك الميزانية. ابقَ تحته لتبقى على المسار."],
+tgGame4:["Set a budget for one specific project and log what you spend on it.|The progress bar shows how much of that budget you have used. Stay under it to stay on track.|Plan your debt payoff below: try paying only the minimums or more, and the payoff dates land on the timeline.", "Fija un presupuesto para un proyecto específico y registra lo que gastas en él.|La barra de progreso muestra cuánto de ese presupuesto has usado. Mantente por debajo para ir bien.|Planea cómo pagar tus deudas más abajo: prueba pagar solo los mínimos o más, y las fechas aparecen en la línea de tiempo.", "Fixez un budget pour un projet précis et notez ce que vous y dépensez.|La barre de progression montre la part de ce budget utilisée. Restez en dessous pour rester sur la bonne voie.|Planifiez le remboursement de vos dettes plus bas : essayez les minimums ou plus, et les dates s'affichent dans la chronologie.", "Defina um orçamento para um projeto específico e registre o que gastar nele.|A barra de progresso mostra quanto desse orçamento você já usou. Fique abaixo dela para seguir no caminho.|Planeje como quitar suas dívidas mais abaixo: teste pagar só o mínimo ou mais, e as datas aparecem na linha do tempo.", "为某个具体项目设定预算，并记录在上面的花费。|进度条显示你已用掉多少预算。保持在进度条以内就不会偏离计划。|在下方规划还债：试试只还最低或多还一些，还清日期会显示在时间线上。", "Đặt ngân sách cho một dự án cụ thể và ghi lại số tiền chi cho nó.|Thanh tiến độ cho biết bạn đã dùng bao nhiêu ngân sách đó. Giữ dưới thanh là đi đúng hướng.|Lên kế hoạch trả nợ ở bên dưới: thử chỉ trả tối thiểu hoặc trả nhiều hơn, ngày trả xong sẽ hiện trên dòng thời gian.", "حدّد ميزانية لمشروع معيّن وسجّل ما تنفقه عليه.|يوضح شريط التقدم كم استخدمت من تلك الميزانية. ابقَ تحته لتبقى على المسار.|خطّط لسداد ديونك في الأسفل: جرّب دفع الحد الأدنى فقط أو أكثر، وستظهر مواعيد السداد على الجدول الزمني."],
 typTip:["Can't type in the Home Screen app? Delete the icon, open the site in Safari, tap Share > Add to Home Screen and turn off “Open as Web App”. It then opens in Safari, where typing works. Use Copy backup and Restore to move your data over.", "¿No puedes escribir en la app de la pantalla de inicio? Borra el ícono, abre el sitio en Safari, toca Compartir > Añadir a pantalla de inicio y desactiva «Abrir como app web». Se abrirá en Safari, donde sí se puede escribir. Usa Copiar copia y Restaurar para pasar tus datos.", "Impossible d'écrire dans l'app de l'écran d'accueil ? Supprimez l'icône, ouvrez le site dans Safari, touchez Partager > Sur l'écran d'accueil et désactivez « Ouvrir comme app web ». Elle s'ouvrira dans Safari, où la saisie fonctionne. Utilisez Copier la sauvegarde et Restaurer pour transférer vos données.", "Não consegue digitar no app da tela de início? Apague o ícone, abra o site no Safari, toque em Compartilhar > Adicionar à Tela de Início e desative “Abrir como App Web”. Ele abrirá no Safari, onde dá para digitar. Use Copiar backup e Restaurar para passar seus dados.", "在主屏幕 App 中无法输入？删除图标，在 Safari 中打开网站，点击 分享 > 添加到主屏幕，并关闭「作为网页 App 打开」。之后它会在 Safari 中打开，可以正常输入。用复制备份和恢复来转移数据。", "Không gõ được trong ứng dụng ở Màn hình chính? Xóa biểu tượng, mở trang trong Safari, chạm Chia sẻ > Thêm vào Màn hình chính và tắt “Mở như ứng dụng web”. Khi đó nó mở trong Safari và gõ được. Dùng Sao chép bản sao lưu và Khôi phục để chuyển dữ liệu.", "لا تستطيع الكتابة في تطبيق الشاشة الرئيسية؟ احذف الأيقونة وافتح الموقع في Safari ثم المس مشاركة > إضافة إلى الشاشة الرئيسية وأوقف «فتح كتطبيق ويب». سيُفتح في Safari حيث تعمل الكتابة. استخدم نسخ النسخة الاحتياطية والاستعادة لنقل بياناتك."],
 scOpen:["Show scenario","Mostrar escenario","Afficher le scénario","Mostrar cenário","展开情景","Hiện kịch bản","إظهار السيناريو"],
 scClose:["Hide scenario","Ocultar escenario","Masquer le scénario","Ocultar cenário","收起情景","Ẩn kịch bản","إخفاء السيناريو"],
@@ -782,6 +873,79 @@ plYes:["Yes, plan it", "Sí, planearlo", "Oui, le planifier", "Sim, planejar", "
 plNo:["No, skip it", "No, lo salto", "Non, je passe", "Não, deixo pra lá", "不要了", "Không, bỏ qua", "لا، تخطَّه"],
 plKept:["You've kept {a} so far by skipping.", "Llevas {a} ahorrados por saltarte cosas.", "Vous avez gardé {a} jusqu'ici en renonçant.", "Você já guardou {a} deixando coisas de lado.", "你已经因为跳过省下 {a}。", "Bạn đã giữ lại {a} nhờ bỏ qua.", "احتفظت حتى الآن بـ {a} بفضل التخطي."],
 plToGoal:["Add {a} to my goal", "Sumar {a} a mi meta", "Ajouter {a} à mon objectif", "Somar {a} à minha meta", "把 {a} 加到我的目标", "Thêm {a} vào mục tiêu", "أضف {a} إلى هدفي"],
+dpH:["💳 Debt payoff planner", "💳 Plan para pagar deudas", "💳 Plan de remboursement", "💳 Plano para quitar dívidas", "💳 还债计划", "💳 Kế hoạch trả nợ", "💳 خطة سداد الديون"],
+dpHint:["Tap “Add from Debt accounts” to bring in your debts, or add a custom one. Then add each debt's APR (yearly interest rate) to see when it's paid off and what it costs.", "Toca “Añadir de cuentas de deuda” para traer tus deudas, o agrega una personalizada. Luego agrega la tasa de interés anual de cada una para ver cuándo terminas de pagarla y cuánto te cuesta.", "Touchez « Ajouter depuis les comptes de dettes » pour importer vos dettes, ou ajoutez-en une personnalisée. Ajoutez ensuite le taux annuel de chacune pour voir quand elle sera remboursée et ce qu'elle coûte.", "Toque em “Adicionar das contas de dívida” para trazer suas dívidas, ou adicione uma personalizada. Depois adicione a taxa de juros anual de cada uma para ver quando será quitada e quanto custa.", "点“从债务账户添加”导入你的债务，或添加自定义债务。然后为每笔债务填写年利率（APR），即可看到何时还清以及要付多少利息。", "Chạm “Thêm từ tài khoản nợ” để đưa các khoản nợ vào, hoặc thêm khoản tùy chỉnh. Sau đó nhập lãi suất năm (APR) của từng khoản để xem khi nào trả xong và tốn bao nhiêu.", "اضغط «إضافة من حسابات الديون» لإحضار ديونك، أو أضف دينًا مخصصًا. ثم أضف معدل الفائدة السنوي لكل دين لترى متى يُسدَّد وكم يكلّفك."],
+dpEmpty:["Add your Debt accounts or a custom debt to see your plan.", "Agrega tus cuentas de deuda o una deuda personalizada para ver tu plan.", "Ajoutez vos comptes de dettes ou une dette personnalisée pour voir votre plan.", "Adicione suas contas de dívida ou uma dívida personalizada para ver seu plano.", "添加债务账户或自定义债务，即可查看你的计划。", "Thêm tài khoản nợ hoặc khoản nợ tùy chỉnh để xem kế hoạch.", "أضف حسابات ديونك أو دينًا مخصصًا لترى خطتك."],
+dpFromAcc:["From Debt accounts", "De cuentas de deuda", "Des comptes de dettes", "Das contas de dívida", "来自债务账户", "Từ tài khoản nợ", "من حسابات الديون"],
+dpCustom:["Custom debt", "Deuda personalizada", "Dette personnalisée", "Dívida personalizada", "自定义债务", "Khoản nợ tùy chỉnh", "دين مخصص"],
+dpCustNote:["Custom debts are only used in this plan. They don't change your net worth.", "Las deudas personalizadas solo se usan en este plan. No cambian tu patrimonio neto.", "Les dettes personnalisées servent seulement à ce plan. Elles ne changent pas votre valeur nette.", "As dívidas personalizadas só são usadas neste plano. Elas não mudam seu patrimônio líquido.", "自定义债务只用于这个计划，不会改变你的净资产。", "Khoản nợ tùy chỉnh chỉ dùng trong kế hoạch này, không làm thay đổi tài sản ròng.", "الديون المخصصة تُستخدم في هذه الخطة فقط ولا تغيّر صافي ثروتك."],
+dpAdd:["+ Add custom debt", "+ Añadir deuda personalizada", "+ Ajouter une dette personnalisée", "+ Adicionar dívida personalizada", "+ 添加自定义债务", "+ Thêm khoản nợ tùy chỉnh", "+ إضافة دين مخصص"],
+dpNamePh:["Car loan, student loan…", "Préstamo del auto, préstamo estudiantil…", "Prêt auto, prêt étudiant…", "Financiamento do carro, crédito estudantil…", "车贷、学生贷款……", "Vay mua xe, vay sinh viên…", "قرض السيارة، قرض الدراسة…"],
+dpApr:["APR %", "Tasa anual %", "Taux annuel %", "Juros ao ano %", "年利率 %", "Lãi suất năm %", "الفائدة السنوية %"],
+dpDay:["Due day", "Día de pago", "Jour d'échéance", "Dia do vencimento", "还款日", "Ngày đến hạn", "يوم الاستحقاق"],
+dpExtra:["Extra / month", "Extra al mes", "En plus / mois", "Extra por mês", "每月额外", "Thêm mỗi tháng", "إضافي شهريًا"],
+dpPaid:["Paid off {d}", "Pagada en {d}", "Remboursée en {d}", "Quitada em {d}", "{d} 还清", "Trả xong {d}", "تُسدَّد في {d}"],
+dpInt:["{x} interest", "{x} de intereses", "{x} d'intérêts", "{x} de juros", "利息 {x}", "{x} tiền lãi", "فائدة {x}"],
+dpNever:["This payment doesn't cover the interest, so the balance won't go down. Raise the payment or the extra.", "Este pago no cubre los intereses, así que el saldo no baja. Sube el pago o el extra.", "Ce paiement ne couvre pas les intérêts, donc le solde ne baisse pas. Augmentez le paiement ou le montant en plus.", "Este pagamento não cobre os juros, então o saldo não diminui. Aumente o pagamento ou o extra.", "这笔还款不够支付利息，余额不会减少。请提高还款额或额外还款。", "Khoản trả này không đủ trả tiền lãi nên số dư sẽ không giảm. Hãy tăng khoản trả hoặc khoản thêm.", "هذه الدفعة لا تغطي الفائدة، لذا لن ينخفض الرصيد. ارفع الدفعة أو المبلغ الإضافي."],
+dpLong:["Not within 50 years", "No en 50 años", "Pas avant 50 ans", "Não em 50 anos", "50 年内还不清", "Không xong trong 50 năm", "ليس خلال 50 عامًا"],
+dpStrat:["Payoff order", "Orden de pago", "Ordre de remboursement", "Ordem de pagamento", "还款顺序", "Thứ tự trả nợ", "ترتيب السداد"],
+dpAv:["🏔️ Avalanche", "🏔️ Avalancha", "🏔️ Avalanche", "🏔️ Avalanche", "🏔️ 雪崩法", "🏔️ Tuyết lở", "🏔️ الانهيار"],
+dpAvS:["Highest APR first", "Primero la tasa más alta", "Le taux le plus élevé d'abord", "Maior taxa primeiro", "先还利率最高的", "Lãi suất cao nhất trước", "الأعلى فائدة أولًا"],
+dpSb:["⛄ Snowball", "⛄ Bola de nieve", "⛄ Boule de neige", "⛄ Bola de neve", "⛄ 雪球法", "⛄ Quả cầu tuyết", "⛄ كرة الثلج"],
+dpSbS:["Smallest balance first", "Primero el saldo más pequeño", "Le plus petit solde d'abord", "Menor saldo primeiro", "先还余额最小的", "Số dư nhỏ nhất trước", "الأصغر رصيدًا أولًا"],
+dpSliderP:["Anything above the minimums goes to #1 in the order. When a debt is paid off, its payment rolls to the next one.", "Lo que pase de los mínimos va a la #1 del orden. Cuando terminas una deuda, su pago pasa a la siguiente.", "Ce qui dépasse les minimums va à la n° 1 de l'ordre. Quand une dette est remboursée, son paiement passe à la suivante.", "O que passar dos mínimos vai para a nº 1 da ordem. Quando uma dívida é quitada, o pagamento dela passa para a próxima.", "超出最低还款的部分先还顺序中的第 1 笔。一笔债还清后，它的还款额会转到下一笔。", "Phần trả vượt mức tối thiểu dành cho khoản #1 trong thứ tự. Khi trả xong một khoản, tiền trả của nó chuyển sang khoản tiếp theo.", "ما يزيد على الحد الأدنى يذهب إلى الدين رقم 1 في الترتيب. عند سداد دين، تنتقل دفعته إلى الدين التالي."],
+dpGain:["That's {m} sooner and {x} less interest than paying only the minimums.", "Eso es {m} antes y {x} menos de intereses que pagando solo los mínimos.", "C'est {m} plus tôt et {x} d'intérêts en moins qu'en payant seulement les minimums.", "São {m} antes e {x} a menos de juros do que pagando só o mínimo.", "比只还最低提前 {m}，少付利息 {x}。", "Sớm hơn {m} và ít hơn {x} tiền lãi so với chỉ trả tối thiểu.", "أي أسرع بـ {m} وبفائدة أقل بمقدار {x} مقارنةً بدفع الحد الأدنى فقط."],
+dpCmpH:["Compare your options", "Compara tus opciones", "Comparez vos options", "Compare suas opções", "比较你的选择", "So sánh các lựa chọn", "قارن خياراتك"],
+dpFree:["Debt-free", "Sin deudas", "Sans dettes", "Sem dívidas", "全部还清", "Hết nợ", "بلا ديون"],
+dpMos:["Months left", "Meses restantes", "Mois restants", "Meses restantes", "剩余月数", "Số tháng còn lại", "الأشهر المتبقية"],
+dpTotInt:["Total interest", "Intereses totales", "Intérêts totaux", "Juros totais", "总利息", "Tổng tiền lãi", "إجمالي الفائدة"],
+dpFirst:["First debt gone", "Primera deuda saldada", "Première dette réglée", "Primeira dívida quitada", "第一笔还清", "Khoản đầu tiên xong", "أول دين يُسدَّد"],
+dpAvWin:["Avalanche saves {x} in interest. Snowball gives you quicker wins.", "La avalancha ahorra {x} en intereses. La bola de nieve te da logros más rápidos.", "L'avalanche économise {x} d'intérêts. La boule de neige donne des victoires plus rapides.", "A avalanche economiza {x} em juros. A bola de neve traz vitórias mais rápidas.", "雪崩法可省下 {x} 利息。雪球法能更快看到成果。", "Tuyết lở tiết kiệm {x} tiền lãi. Quả cầu tuyết cho bạn thấy kết quả sớm hơn.", "طريقة الانهيار توفّر {x} من الفائدة، وكرة الثلج تمنحك إنجازات أسرع."],
+dpSbWin:["Snowball saves {x} in interest here.", "Aquí la bola de nieve ahorra {x} en intereses.", "Ici, la boule de neige économise {x} d'intérêts.", "Aqui a bola de neve economiza {x} em juros.", "这里雪球法可省下 {x} 利息。", "Ở đây quả cầu tuyết tiết kiệm {x} tiền lãi.", "هنا توفّر كرة الثلج {x} من الفائدة."],
+dpTie:["Both orders cost about the same here, so pick the one that keeps you going.", "Ambos órdenes cuestan casi lo mismo aquí; elige el que te mantenga motivado.", "Les deux ordres coûtent à peu près pareil ici : choisissez celui qui vous motive.", "As duas ordens custam quase o mesmo aqui; escolha a que mantém você motivado.", "这里两种顺序花费差不多，选能让你坚持下去的那种。", "Ở đây hai cách tốn gần như nhau, hãy chọn cách giúp bạn duy trì.", "الترتيبان يكلّفان تقريبًا المبلغ نفسه هنا، فاختر ما يحفّزك على الاستمرار."],
+dpSum:["Debt-free {d}", "Sin deudas en {d}", "Sans dettes en {d}", "Sem dívidas em {d}", "{d} 全部还清", "Hết nợ {d}", "بلا ديون في {d}"],
+dpNote:["Estimates only, not financial advice. They assume your rates and payments stay the same and no new charges are added.", "Solo son estimaciones, no asesoría financiera. Suponen que tus tasas y pagos no cambian y que no agregas cargos nuevos.", "Ce ne sont que des estimations, pas des conseils financiers. Elles supposent que vos taux et paiements restent les mêmes, sans nouvelles dépenses.", "São apenas estimativas, não aconselhamento financeiro. Elas supõem que suas taxas e pagamentos não mudam e que não há novas compras.", "以上仅为估算，不构成理财建议。假设利率和还款额不变，也没有新增消费。", "Đây chỉ là ước tính, không phải tư vấn tài chính. Giả định lãi suất và khoản trả không đổi và không phát sinh khoản chi mới.", "هذه تقديرات فقط وليست نصيحة مالية. تفترض أن الفوائد والدفعات تبقى كما هي دون رسوم جديدة."],
+tlDebt:["Debt paid off: {t}", "Deuda saldada: {t}", "Dette remboursée : {t}", "Dívida quitada: {t}", "还清债务：{t}", "Trả xong nợ: {t}", "سُدِّد الدين: {t}"],
+tlDebtFree:["🎉 Debt-free!", "🎉 ¡Sin deudas!", "🎉 Sans dettes !", "🎉 Sem dívidas!", "🎉 无债一身轻！", "🎉 Hết nợ!", "🎉 بلا ديون!"],
+dpName:["Debt name", "Nombre de la deuda", "Nom de la dette", "Nome da dívida", "债务名称", "Tên khoản nợ", "اسم الدين"],
+dpGain2:["Paying only the minimums would never clear everything. This plan does.", "Pagando solo los mínimos nunca lo saldarías todo. Este plan sí.", "En payant seulement les minimums, vous ne rembourseriez jamais tout. Ce plan, oui.", "Pagando só o mínimo você nunca quitaria tudo. Este plano quita.", "只还最低永远还不清全部，这个计划可以。", "Chỉ trả tối thiểu thì sẽ không bao giờ trả hết. Kế hoạch này thì được.", "دفع الحد الأدنى فقط لن يسدّد كل شيء أبدًا، أما هذه الخطة فتفعل."],
+dpPlanH:["How will you pay?", "¿Cómo vas a pagar?", "Comment allez-vous payer ?", "Como você vai pagar?", "你打算怎么还？", "Bạn sẽ trả thế nào?", "كيف ستدفع؟"],
+dpModeMin:["📌 Minimums only", "📌 Solo los mínimos", "📌 Minimums seulement", "📌 Só o mínimo", "📌 只还最低", "📌 Chỉ trả tối thiểu", "📌 الحد الأدنى فقط"],
+dpModeMinS:["Keep paying what's due", "Seguir pagando lo mínimo", "Continuer à payer le minimum", "Continuar pagando o mínimo", "继续只还最低还款额", "Tiếp tục trả mức tối thiểu", "الاستمرار في دفع المستحق فقط"],
+dpModeMore:["💪 Pay more", "💪 Pagar más", "💪 Payer plus", "💪 Pagar mais", "💪 多还一些", "💪 Trả nhiều hơn", "💪 ادفع أكثر"],
+dpModeMoreS:["Choose what you can pay each month", "Elige cuánto puedes pagar al mes", "Choisissez ce que vous pouvez payer par mois", "Escolha quanto pode pagar por mês", "选择你每月能还多少", "Chọn số tiền bạn trả được mỗi tháng", "اختر ما يمكنك دفعه كل شهر"],
+dpTotL:["I can pay each month (all debts)", "Puedo pagar al mes (todas las deudas)", "Je peux payer par mois (toutes les dettes)", "Posso pagar por mês (todas as dívidas)", "我每月能还（所有债务）", "Mỗi tháng tôi trả được (tất cả khoản nợ)", "يمكنني دفع شهريًا (كل الديون)"],
+dpAbove:["That's {x} more than your minimums ({m}).", "Son {x} más que tus mínimos ({m}).", "C'est {x} de plus que vos minimums ({m}).", "São {x} a mais que seus mínimos ({m}).", "比最低还款额（{m}）多 {x}。", "Nhiều hơn mức tối thiểu ({m}) {x}.", "أي {x} أكثر من الحد الأدنى ({m})."],
+dpBelow:["That's less than your payments ({m}), so the plan uses {m}.", "Es menos que tus pagos ({m}), así que el plan usa {m}.", "C'est moins que vos paiements ({m}) : le plan utilise donc {m}.", "É menos que seus pagamentos ({m}), então o plano usa {m}.", "低于你的还款额（{m}），所以计划按 {m} 计算。", "Ít hơn các khoản trả của bạn ({m}) nên kế hoạch dùng {m}.", "هذا أقل من دفعاتك ({m})، لذا تستخدم الخطة {m}."],
+dpMinRes:["Paying only the minimums, you'd be debt-free {d} and pay {x} in interest.", "Pagando solo los mínimos, quedarías sin deudas en {d} y pagarías {x} de intereses.", "En payant seulement les minimums, vous seriez sans dettes en {d} et paieriez {x} d'intérêts.", "Pagando só o mínimo, você ficaria sem dívidas em {d} e pagaria {x} de juros.", "只还最低的话，你会在 {d} 还清全部，共付利息 {x}。", "Nếu chỉ trả tối thiểu, bạn sẽ hết nợ vào {d} và trả {x} tiền lãi.", "إذا دفعت الحد الأدنى فقط، ستصبح بلا ديون في {d} وتدفع {x} فائدة."],
+dpMinNever:["Paying only the minimums, at least one debt never gets paid off.", "Pagando solo los mínimos, al menos una deuda nunca se termina de pagar.", "En payant seulement les minimums, au moins une dette ne sera jamais remboursée.", "Pagando só o mínimo, pelo menos uma dívida nunca é quitada.", "只还最低的话，至少有一笔债永远还不清。", "Nếu chỉ trả tối thiểu, ít nhất một khoản nợ sẽ không bao giờ trả xong.", "إذا دفعت الحد الأدنى فقط، فلن يُسدَّد دين واحد على الأقل أبدًا."],
+dpNudge:["Paying {a} more a month would get you there {m} sooner and save {x} in interest.", "Pagar {a} más al mes te llevaría ahí {m} antes y ahorrarías {x} en intereses.", "Payer {a} de plus par mois vous y amènerait {m} plus tôt et économiserait {x} d'intérêts.", "Pagar {a} a mais por mês levaria você lá {m} antes e economizaria {x} em juros.", "每月多还 {a}，就能提前 {m} 还清，并少付 {x} 利息。", "Trả thêm {a} mỗi tháng sẽ giúp bạn xong sớm hơn {m} và tiết kiệm {x} tiền lãi.", "دفع {a} إضافية شهريًا يوصلك أسرع بـ {m} ويوفّر {x} من الفائدة."],
+dpNudge2:["Paying {a} more a month would clear everything by {d}.", "Pagar {a} más al mes lo saldaría todo para {d}.", "Payer {a} de plus par mois réglerait tout d'ici {d}.", "Pagar {a} a mais por mês quitaria tudo até {d}.", "每月多还 {a}，可在 {d} 前全部还清。", "Trả thêm {a} mỗi tháng sẽ trả hết vào {d}.", "دفع {a} إضافية شهريًا يسدّد كل شيء بحلول {d}."],
+dpTry:["Try paying more", "Prueba pagar más", "Essayer de payer plus", "Experimente pagar mais", "试试多还一些", "Thử trả nhiều hơn", "جرّب الدفع أكثر"],
+dpMinCol:["Minimums only", "Solo mínimos", "Minimums seulement", "Só o mínimo", "只还最低", "Chỉ tối thiểu", "الحد الأدنى فقط"],
+pjGrpH:["📐 Project plan", "📐 Plan del proyecto", "📐 Plan du projet", "📐 Plano do projeto", "📐 项目计划", "📐 Kế hoạch dự án", "📐 خطة المشروع"],
+dpNudgeM:["Paying {a} more a month would get you there {m} sooner.", "Pagar {a} más al mes te llevaría ahí {m} antes.", "Payer {a} de plus par mois vous y amènerait {m} plus tôt.", "Pagar {a} a mais por mês levaria você lá {m} antes.", "每月多还 {a}，就能提前 {m} 还清。", "Trả thêm {a} mỗi tháng sẽ giúp bạn xong sớm hơn {m}.", "دفع {a} إضافية شهريًا يوصلك أسرع بـ {m}."],
+dpGainM:["That's {m} sooner than paying only the minimums.", "Eso es {m} antes que pagando solo los mínimos.", "C'est {m} plus tôt qu'en payant seulement les minimums.", "São {m} antes do que pagando só o mínimo.", "比只还最低提前 {m}。", "Sớm hơn {m} so với chỉ trả tối thiểu.", "أي أسرع بـ {m} مقارنةً بدفع الحد الأدنى فقط."],
+dpImport:["⬇️ Add from Debt accounts ({n})", "⬇️ Añadir de cuentas de deuda ({n})", "⬇️ Ajouter depuis les comptes de dettes ({n})", "⬇️ Adicionar das contas de dívida ({n})", "⬇️ 从债务账户添加（{n}）", "⬇️ Thêm từ tài khoản nợ ({n})", "⬇️ إضافة من حسابات الديون ({n})"],
+dpAllIn:["All your Debt accounts with a balance are in this plan.", "Todas tus cuentas de deuda con saldo ya están en este plan.", "Tous vos comptes de dettes avec un solde sont dans ce plan.", "Todas as suas contas de dívida com saldo já estão neste plano.", "所有有余额的债务账户都已在这个计划中。", "Tất cả tài khoản nợ còn số dư đã có trong kế hoạch này.", "كل حسابات ديونك التي لها رصيد موجودة في هذه الخطة."],
+dpNoAcc:["No Debt accounts with a balance yet. Add them on the Budget tab.", "Aún no hay cuentas de deuda con saldo. Agrégalas en la pestaña Presupuesto.", "Aucun compte de dette avec un solde pour l'instant. Ajoutez-les dans l'onglet Budget.", "Ainda não há contas de dívida com saldo. Adicione-as na aba Orçamento.", "还没有有余额的债务账户。请在“预算”页添加。", "Chưa có tài khoản nợ nào còn số dư. Hãy thêm ở thẻ Ngân sách.", "لا توجد حسابات ديون برصيد بعد. أضفها في تبويب الميزانية."],
+dpOut:["Remove from plan", "Quitar del plan", "Retirer du plan", "Remover do plano", "从计划中移除", "Bỏ khỏi kế hoạch", "إزالة من الخطة"],
+dpVizH:["📊 See the difference", "📊 Mira la diferencia", "📊 Voyez la différence", "📊 Veja a diferença", "📊 看看差别", "📊 Xem sự khác biệt", "📊 شاهد الفرق"],
+dpVTime:["⏱️ Time", "⏱️ Tiempo", "⏱️ Temps", "⏱️ Tempo", "⏱️ 时间", "⏱️ Thời gian", "⏱️ الوقت"],
+dpVPaid:["💵 Total paid", "💵 Total pagado", "💵 Total payé", "💵 Total pago", "💵 总还款", "💵 Tổng đã trả", "💵 إجمالي المدفوع"],
+dpVOwed:["What you owe", "Lo que debes", "Ce que vous devez", "O que você deve", "欠款本金", "Số tiền nợ", "ما تدين به"],
+dpVInt:["Interest", "Intereses", "Intérêts", "Juros", "利息", "Tiền lãi", "الفائدة"],
+dpVSplit:["{a} owed + {b} interest", "{a} de deuda + {b} de intereses", "{a} dû + {b} d'intérêts", "{a} devido + {b} de juros", "本金 {a} + 利息 {b}", "{a} tiền nợ + {b} tiền lãi", "{a} دين + {b} فائدة"],
+dpVMore:["💪 Pay {x} more a month", "💪 Paga {x} más al mes", "💪 Payez {x} de plus par mois", "💪 Pague {x} a mais por mês", "💪 每月多还 {x}", "💪 Trả thêm {x} mỗi tháng", "💪 ادفع {x} إضافية شهريًا"],
+dpTryL:["Try paying more:", "Prueba pagar más:", "Essayez de payer plus :", "Experimente pagar mais:", "试试多还：", "Thử trả thêm:", "جرّب دفع المزيد:"],
+dpGrow:["Keeps growing", "Sigue creciendo", "Continue de grimper", "Continua crescendo", "持续增加", "Cứ tăng mãi", "يستمر في الازدياد"],
+dpOppH:["💸 What paying only the minimums costs you", "💸 Lo que te cuesta pagar solo los mínimos", "💸 Ce que vous coûte le paiement des seuls minimums", "💸 O que pagar só o mínimo custa para você", "💸 只还最低的代价", "💸 Cái giá của việc chỉ trả tối thiểu", "💸 تكلفة دفع الحد الأدنى فقط"],
+dpOppInt:["{x} more in interest, money that buys you nothing.", "{x} más en intereses, dinero que no te compra nada.", "{x} d'intérêts en plus, de l'argent qui ne vous achète rien.", "{x} a mais em juros, dinheiro que não compra nada.", "多付 {x} 利息，这些钱什么也买不到。", "Thêm {x} tiền lãi, khoản tiền không mua được gì.", "{x} فائدة إضافية، مال لا يشتري لك شيئًا."],
+dpOppTime:["{m} longer in debt: debt-free {a} instead of {b}.", "{m} más endeudado: sin deudas en {a} en vez de {b}.", "{m} de plus endetté : sans dettes en {a} au lieu de {b}.", "{m} a mais endividado: sem dívidas em {a} em vez de {b}.", "多负债 {m}：{a} 才还清，而不是 {b}。", "Mắc nợ lâu hơn {m}: hết nợ vào {a} thay vì {b}.", "{m} أطول في الدين: بلا ديون في {a} بدلًا من {b}."],
+dpOppGoal:["Finishing sooner frees your {p} a month for “{g}” {m} earlier.", "Terminar antes libera tus {p} al mes para “{g}” {m} antes.", "Finir plus tôt libère vos {p} par mois pour « {g} » {m} plus tôt.", "Terminar antes libera seus {p} por mês para “{g}” {m} antes.", "早点还清，每月 {p} 就能提前 {m} 用在“{g}”上。", "Trả xong sớm hơn giúp {p} mỗi tháng dành cho “{g}” sớm hơn {m}.", "الانتهاء أبكر يحرّر {p} شهريًا لهدف «{g}» قبل {m}."],
+dpOppFree:["Finishing sooner frees your {p} a month for your goals {m} earlier.", "Terminar antes libera tus {p} al mes para tus metas {m} antes.", "Finir plus tôt libère vos {p} par mois pour vos objectifs {m} plus tôt.", "Terminar antes libera seus {p} por mês para suas metas {m} antes.", "早点还清，每月 {p} 就能提前 {m} 用在你的目标上。", "Trả xong sớm hơn giúp {p} mỗi tháng dành cho mục tiêu của bạn sớm hơn {m}.", "الانتهاء أبكر يحرّر {p} شهريًا لأهدافك قبل {m}."],
+dpPer:["Paying only the minimums, every $100 you owe ends up costing about {x} in interest.", "Pagando solo los mínimos, cada $100 que debes te cuesta unos {x} en intereses.", "En payant seulement les minimums, chaque tranche de $100 due vous coûte environ {x} d'intérêts.", "Pagando só o mínimo, cada $100 que você deve custa cerca de {x} em juros.", "只还最低的话，每欠 $100 大约要多付 {x} 利息。", "Nếu chỉ trả tối thiểu, mỗi $100 bạn nợ sẽ tốn khoảng {x} tiền lãi.", "إذا دفعت الحد الأدنى فقط، فكل $100 تدين بها تكلّفك نحو {x} فائدة."],
+dpOppNever:["Paying only the minimums never pays it all off, so the interest keeps piling up. Paying more is the way out.", "Pagando solo los mínimos nunca terminas de pagar, así que los intereses se siguen acumulando. Pagar más es la salida.", "En payant seulement les minimums, vous ne remboursez jamais tout et les intérêts s'accumulent. Payer plus est la solution.", "Pagando só o mínimo você nunca quita tudo, e os juros continuam se acumulando. Pagar mais é a saída.", "只还最低永远还不清，利息会不断累积。多还一些才是出路。", "Chỉ trả tối thiểu thì không bao giờ trả hết, tiền lãi cứ chồng chất. Trả nhiều hơn là lối thoát.", "دفع الحد الأدنى فقط لا يسدّد كل شيء أبدًا، فتتراكم الفائدة. الدفع أكثر هو المخرج."],
 tlH:["🗓️ Timeline", "🗓️ Línea de tiempo", "🗓️ Chronologie", "🗓️ Linha do tempo", "🗓️ 时间线", "🗓️ Dòng thời gian", "🗓️ الجدول الزمني"],
 tlP:["Every date from your to-do plan, in order.", "Todas las fechas de tu plan de pendientes, en orden.", "Toutes les dates de votre plan de tâches, dans l'ordre.", "Todas as datas do seu plano de tarefas, em ordem.", "待办计划里的所有日期，按顺序排列。", "Mọi ngày trong kế hoạch việc cần làm, theo thứ tự.", "كل تواريخ خطة مهامك بالترتيب."],
 tlPlan:["Plan: {t}", "Planear: {t}", "Planifier : {t}", "Planejar: {t}", "规划：{t}", "Lên kế hoạch: {t}", "خطّط: {t}"],
@@ -1258,10 +1422,10 @@ function gSaved(x){return Math.round(((+x.b||0)+gContrib(x.id))*100)/100}
 function gName(x,i){return (x.t||"").trim()||(S.goals.length>1?tr("goalN",{n:(i??S.goals.indexOf(x))+1}):tr("goalDef"))}
 function gOpts(sel){return `<optgroup label="🎯 ${esc(cn("Goals"))}">`+S.goals.map((x,i)=>`<option value="goal:${esc(x.id)}" ${"goal:"+x.id==sel?"selected":""}>${esc(gName(x,i))}</option>`).join("")+`</optgroup>`}
 function txCatL(t){const x=t.goal&&S.goals.find(g=>g.id===t.goal);return x?"🎯 "+gName(x):cn(t.cat)}
-function ensureUI(){S.ui=S.ui||{};S.plan=S.plan&&typeof S.plan=="object"?S.plan:{};["u","i","n","x"].forEach(k=>{if(!Array.isArray(S.plan[k]))S.plan[k]=[]});S.plan.kept=+S.plan.kept||0;if(!S.fut||!Array.isArray(S.fut.sc))S.fut={n:12,u:"m",sc:[]};S.ui.created=S.ui.created||Date.now();if(!S.caps||typeof S.caps!="object")S.caps={};if(!S.proj||!Array.isArray(S.proj.items))S.proj={b:0,items:[],tx:[]};S.proj.tx=S.proj.tx||[];goalsNorm();try{bdNorm()}catch(e){}}
+function ensureUI(){S.ui=S.ui||{};S.plan=S.plan&&typeof S.plan=="object"?S.plan:{};["u","i","n","x"].forEach(k=>{if(!Array.isArray(S.plan[k]))S.plan[k]=[]});S.plan.kept=+S.plan.kept||0;if(!S.fut||!Array.isArray(S.fut.sc))S.fut={n:12,u:"m",sc:[]};S.ui.created=S.ui.created||Date.now();if(!S.caps||typeof S.caps!="object")S.caps={};if(!S.proj||!Array.isArray(S.proj.items))S.proj={b:0,items:[],tx:[]};S.proj.tx=S.proj.tx||[];goalsNorm();try{dpNorm()}catch(e){}try{bdNorm()}catch(e){}}
 ensureUI();S.month=today().slice(0,7);tdData();if(S.ui.projPhCl===undefined)S.ui.projPhCl=true;
 /* first visit: start with every section folded except Net Worth (Budget) and Timeline (Game Plan) */
-if(!HAD)Object.assign(S.ui,{accCl:true,bankCl:true,capCl:true,acctCl:true,goalCl:true,nwCl:false,nwLgCl:false,logCl:true,pjcCl:true,pjhCl:true,plCl:true,tlCl:false,fcCl:true});
+if(!HAD)Object.assign(S.ui,{accCl:true,bankCl:true,capCl:true,acctCl:true,goalCl:true,nwCl:false,nwLgCl:false,logCl:true,pjcCl:true,pjhCl:true,plCl:true,tlCl:false,fcCl:true,dpCl:true,pjgCl:false});
 let RETURNING=false;
 try{let r=sessionStorage.getItem("sm.ret");if(r===null){S.ui.sess=(S.ui.sess||(HAD?1:0))+1;r=S.ui.sess>1?"1":"0";sessionStorage.setItem("sm.ret",r);localStorage.setItem(KEY,JSON.stringify(S))}RETURNING=r==="1"}catch(e){RETURNING=HAD}
 S.goal=S.goal||{t:"",g:0,b:0};S.goal.b=+S.goal.b||0;S.notes=S.notes||[newNote(0,tr("defNote"))];
@@ -1279,7 +1443,7 @@ function renderAcc(){
 }
 function totals(){
   $("t-bank").textContent=fmt(sum(S.acc.bank));$("t-debt").textContent=fmt(-sum(S.acc.debt));$("t-save").textContent=fmt(sum(S.acc.save));$("bank-sum").textContent=tr("acctN",{n:S.acc.bank.length})+" · "+fmt(sum(S.acc.bank));$("ds-sum").textContent=tr("dsSum",{d:fmt(-sum(S.acc.debt)),s:fmt(sum(S.acc.save))});
-  renderNW();renderFlow();renderGoal();renderHelp();
+  renderNW();renderFlow();renderGoal();renderHelp();try{renderDP()}catch(e){}
 }
 const fmt0=n=>{const s="$"+Math.round(n).toLocaleString("en-US");return LANG==="ar"?"\u2066"+s+"\u2069":s};
 let RX={s:null};
@@ -1324,7 +1488,7 @@ function loadSample(){
   const snap=JSON.parse(JSON.stringify(S));delete snap.sampBak;
   const m=today().slice(0,7),d=n=>m+"-"+String(n).padStart(2,"0"),mk=(v,a,cat,day,acct)=>({v,a,acct,cat,d:d(day),n:""}),ch=tr("defChk");
   S.sampBak=JSON.stringify(snap);
-  S.acc={bank:[{n:ch,a:2450,x:""}],debt:[{n:tr("defCC"),a:640,m:35,x:""}],save:[{n:tr("defEF"),a:1200,x:""},{n:"Roth IRA",a:3500,x:""}]};
+  S.acc={bank:[{n:ch,a:2450,x:""}],debt:[{n:tr("defCC"),a:640,m:35,x:"",apr:22.99,dd:15,dpIn:true}],save:[{n:tr("defEF"),a:1200,x:""},{n:"Roth IRA",a:3500,x:""}]};
   S.tx={[m]:[mk("Paycheck",1800,"Income",1,ch),mk("Landlord",950,"Bills",2,ch),mk("Shell",42.5,"Gas",3,ch),mk("Netflix",15.49,"Subscription",4,ch),mk("Gym",30,"Self Care",5,ch),mk("Card payment",120,"Credit Card Payment",6,ch)]};
   {const td=+today().slice(8,10),dd=n=>d(Math.min(n,td)),it=(id,k,p)=>({id,n:tr(k),p}),tx=(id,item,v,a,day,acct)=>({id,item,v,a,acct,d:dd(day),n:""}),cc=tr("defCC");
    S.proj={b:1400,items:[it("cl1","clS1",450),it("cl2","clS2",80),it("cl3","clS3",220),it("cl4","clS4",300),it("cl5","clS5",60),it("cl6","clS6",120),it("cl7","clS7",0)],
@@ -2037,6 +2201,7 @@ function renderTL(){const P=bdPlan(),t=plToday(),ev=[],b=plBest();
   P.n.filter(x=>!x.d&&x.w).forEach(x=>ev.push({d:plIso(x.w),q:"q3",l:tr("tlDecide",{t:x.t||tr("plName")}),tm:x.w>Date.now()?(()=>{try{return new Date(x.w).toLocaleTimeString(LANGS[LANG].h,{hour:"numeric",minute:"2-digit"})}catch(e){return ""}})():""}));
   P.x.filter(x=>x.r).forEach(x=>ev.push({d:x.r,q:"q4",l:tr("tlCheck",{t:x.t||tr("plName")})}));
   if(b){let cum=0;P.u.filter(x=>!x.d&&+x.c>0).forEach(x=>{cum+=+x.c;const m=Math.max(1,Math.ceil(cum/b.m)),d=new Date();d.setMonth(d.getMonth()+m);ev.push({d:plIso(d.getTime()),q:"q1",l:tr("tlPaid",{t:x.t||tr("plName")}),est:1})})}
+  try{dpEvents().forEach(x=>ev.push(x))}catch(e){}
   ev.sort((a,b)=>a.d.localeCompare(b.d));
   const mon=iso=>{const[y,m]=iso.split("-").map(Number);try{return new Date(y,m-1,1).toLocaleDateString(LANGS[LANG].h,{month:"long",year:"numeric"})}catch(e){return iso.slice(0,7)}};
   const col=(e,m,cls)=>`<div class="tle ${cls||""}${e.q?" "+e.q:""}${e.d&&e.d<t?" late":""}"><div class="m">${m?esc(m):"&nbsp;"}</div><i></i><div class="d">${esc(e.dl||plDay(e.d))}${e.tm?" · "+esc(e.tm):""}</div><div class="l">${esc(e.l||"")}${e.est?` <em>${esc(tr("tlEst"))}</em>`:""}</div></div>`;
@@ -2121,7 +2286,7 @@ function pjTotals(){
   {const has=b>0,u=has?at/b:0,ft=!has?"good":u>1?"over":u>=.9?"tight":u>=.75?"near":u>=.5?"ok":"good",st=ft=="over"?"over":ft=="tight"||ft=="near"?"near":"ok",bb=$("pj-mbub");
    bb.textContent=!has?ln("pjNoB"):ft=="over"?ln("mOhOver",{x:fmt(-left)}):st=="near"?ln("mOh",{x:fmt(left)}):ft=="ok"?ln("mGood"):ln("mChill");bb.className="mbub "+st;
    if(pjFig!==ft){pjFig=ft;$("pj-scene").innerHTML=mascot(ft).replace(/mfire/g,"pjfire");still($("pj-scene"))}}
-  $("pjc-sum").textContent=tr("pjSumS",{n:P.items.length,p:fmt(pt),a:fmt(at)});
+  $("pjc-sum").textContent=$("pjg-sum").textContent=tr("pjSumS",{n:P.items.length,p:fmt(pt),a:fmt(at)});
   $("pj-foot").innerHTML=`<tr><th>${tr("total")}</th><th>${fmt(pt)}</th><th>${fmt(at)}</th><th></th></tr>`;
   P.items.forEach(it=>{const c=document.querySelector(`[data-pja="${it.id}"]`);if(c){c.textContent=fmt(pjAct(it.id));c.className=+it.p>0&&pjAct(it.id)>it.p?"neg":""}});
 }
@@ -2219,6 +2384,158 @@ const cliffer=(hang)=>{
   return `<g>${SMT("translate","0 0;1.5 -1;0 0;-1.5 -1;0 0",hang?"1.1s":"1.6s")}<g>${sw}<g ${SK.replace("5.5","6")}><path d="M0,0 L3,-24"/>${arms}${legs}</g><g transform="translate(6 -37)">${hd(10.5,3.4)}<g transform="translate(-.5 0) scale(1.15)"><ellipse cx="3.6" cy="-0.5" rx="2.2" ry="1.1" fill="${INK}"/><g fill="none" stroke="${INK}" stroke-width="1.5" stroke-linecap="round"><path d="M0.2,-4.6 L6.2,-2.6"/><path d="M2.6,4 H6.4"/></g></g></g></g></g>`;
 };
 /* ---------- view switch (desktop) ---------- */
+/* ---------- debt payoff planner (Game Plan) ---------- */
+/* account debts keep their planner fields on the row itself (apr, dd, ex); custom debts live in S.dpl.c
+   S.dpl: {c:[custom debts], s:"av"|"sb" order, x: extra above minimums + per-debt extras, md:"min"|"more"} */
+function dpNorm(){const D=S.dpl&&typeof S.dpl=="object"&&!Array.isArray(S.dpl)?S.dpl:{};S.dpl=D;
+  D.c=Array.isArray(D.c)?D.c.filter(x=>x&&typeof x=="object"):[];
+  D.c.forEach(x=>{x.id=x.id||gid();x.n=String(x.n??"");x.a=+x.a||0;x.m=+x.m||0});
+  D.s=D.s=="sb"?"sb":"av";D.x=Math.max(0,Math.round(+D.x||0));
+  const fix=r=>{if("apr" in r){const v=parseFloat(r.apr);if(isNaN(v))delete r.apr;else r.apr=Math.min(100,Math.max(0,v))}
+    if("dd" in r){const v=parseInt(r.dd,10);if(v>=1&&v<=31)r.dd=v;else delete r.dd}
+    if("ex" in r){r.ex=Math.max(0,+r.ex||0);if(!r.ex)delete r.ex}
+    if("dpIn" in r){if(r.dpIn)r.dpIn=true;else delete r.dpIn}};
+  const AD=((S.acc&&Array.isArray(S.acc.debt))?S.acc.debt:[]).filter(r=>r&&typeof r=="object");AD.forEach(fix);D.c.forEach(fix);
+  /* v140: account debts join the plan with a button; keep the ones already being planned (APR entered) */
+  if(D.v!==2){AD.forEach(r=>{if(r.apr!=null)r.dpIn=true});D.v=2}
+  D.tr=[50,100,250,500].includes(+D.tr)?+D.tr:100;
+  if(D.md!=="min"&&D.md!=="more")D.md=D.x>0||AD.concat(D.c).some(r=>r.ex>0)?"more":"min"}
+const DPTR=[50,100,250,500];
+/* two scenarios stacked (minimums only, then paying more) + what the minimums cost you */
+function dpVizHtml(more){const D=S.dpl;
+  return `<div class="dpviz" id="dp-viz"><h3 class="dp3">${esc(tr("dpVizH"))}</h3>`+
+    (more?"":`<div class="dptry"><span>${esc(tr("dpTryL"))}</span>${DPTR.map(a=>`<button type="button" class="ghost${D.tr==a?" on":""}" data-dptr="${a}" aria-pressed="${D.tr==a}">+${esc(fmt0(a))}</button>`).join("")}</div>`)+
+    ["a","b"].map(r=>`<div class="dpvr dpv-${r}"><div class="dpvh"><b data-v="${r}h"></b><span data-v="${r}d"></span></div>
+      <div class="dpvl"><span class="dpvk">${esc(tr("dpVTime"))}</span><span class="dpvv" data-v="${r}tv"></span><div class="dpvt"><i class="tm" data-v="${r}tw"></i></div></div>
+      <div class="dpvl"><span class="dpvk">${esc(tr("dpVPaid"))}</span><span class="dpvv" data-v="${r}pv"></span><div class="dpvt"><i class="pr" data-v="${r}pw"></i><i class="in" data-v="${r}iw"></i></div></div>
+      <p class="dpvs" data-v="${r}s"></p></div>`).join("")+
+    `<div class="dpleg"><span><i class="pr"></i>${esc(tr("dpVOwed"))}</span><span><i class="in"></i>${esc(tr("dpVInt"))}</span></div>
+    <div class="dpopp" id="dp-opp"><b>${esc(tr("dpOppH"))}</b><ul id="dp-oppl"></ul></div></div>`}
+function dpViz(L,mn,B,xAmt,P){const b=$("dpb"),v=k=>b.querySelector(`[data-v="${k}"]`),set=(k,t)=>{const e=v(k);if(e)e.textContent=t},w=(k,p)=>{const e=v(k);if(e)e.style.width=Math.max(0,Math.min(100,p)).toFixed(2)+"%"};
+  if(!v("ah"))return;const prin=L.filter(d=>d.a>0).reduce((n,d)=>n+d.a,0);
+  const SC=[["a",mn,tr("dpModeMin")],["b",B,tr("dpVMore",{x:fmt0(xAmt)})]];
+  const maxM=Math.max(...SC.map(([,r])=>r.done?r.months:0))||1,maxP=Math.max(prin,...SC.map(([,r])=>r.done?prin+r.int:0))||1,anyNever=SC.some(([,r])=>!r.done);
+  const mScale=anyNever?maxM*1.25:maxM,pScale=anyNever?maxP*1.25:maxP;
+  SC.forEach(([k,r,h])=>{set(k+"h",h);set(k+"d",r.done?tr("dpSum",{d:dpFree(r)}):tr("dpLong"));
+    w(k+"tw",r.done?r.months/mScale*100:100);set(k+"tv",r.done?dpMo(r.months):"∞");
+    if(r.done){w(k+"pw",prin/pScale*100);w(k+"iw",r.int/pScale*100);set(k+"pv",fmt(prin+r.int));set(k+"s",tr("dpVSplit",{a:fmt(prin),b:fmt(r.int)}))}
+    else{const pp=prin/pScale*100;w(k+"pw",pp);w(k+"iw",100-pp);set(k+"pv",tr("dpGrow"));set(k+"s","")}});
+  const it=[];
+  if(!mn.done)it.push(tr("dpOppNever"));
+  else if(B.done){const dm=mn.months-B.months,di=mn.int-B.int,g=(S.goals||[]).find(x=>(x.t||"").trim());
+    if(di>=1)it.push(tr("dpOppInt",{x:fmt(di)}));
+    if(dm>0){it.push(tr("dpOppTime",{m:dpMo(dm),a:dpFree(mn),b:dpFree(B)}));it.push(g?tr("dpOppGoal",{p:fmt0(P),g:g.t.trim(),m:dpMo(dm)}):tr("dpOppFree",{p:fmt0(P),m:dpMo(dm)}))}}
+  if(mn.done&&prin>0&&mn.int>=1)it.push(tr("dpPer",{x:fmt(mn.int/prin*100)}));
+  $("dp-opp").hidden=!it.length;$("dp-oppl").innerHTML=it.map(t=>`<li>${esc(t)}</li>`).join("")}
+function dpDue(r){if(r.dd>=1&&r.dd<=31)return r.dd;const m=String(r.x||"").match(/^\D*?(\d{1,2})(?:st|nd|rd|th)?\D*$/i);const v=m?+m[1]:0;return v>=1&&v<=31?v:0}
+function dpList(){const L=[];(S.acc.debt||[]).forEach((r,i)=>{if((+r.a||0)>0&&r.dpIn)L.push({k:"a:"+i,r,n:(r.n||"").trim()||tr("unnamed"),a:+r.a||0,m:Math.max(0,+r.m||0),c:0})});
+  S.dpl.c.forEach(x=>L.push({k:"c:"+x.id,r:x,n:(x.n||"").trim()||tr("dpCustom"),a:+x.a||0,m:Math.max(0,+x.m||0),c:1}));return L}
+const dpWaiting=()=>(S.acc.debt||[]).filter(r=>r&&(+r.a||0)>0&&!r.dpIn);
+function dpRow(k){const i=k.indexOf(":"),t=k.slice(0,i),id=k.slice(i+1);return t=="a"?S.acc.debt[+id]:S.dpl.c.find(x=>x.id==id)}
+const dpMinSum=L=>L.filter(d=>d.a>0).reduce((n,d)=>n+d.m,0);
+const dpBase=L=>L.filter(d=>d.a>0).reduce((n,d)=>n+d.m+Math.max(0,+d.r.ex||0),0);
+/* month by month: add interest, pay each minimum (+ its own extra), then the pool (extra + freed payments) goes down the order.
+   minOnly: just the minimums, nothing rolls over (what happens if you keep paying only what's due) */
+function dpSim(L,st,X,minOnly){const D=L.filter(d=>d.a>0).map(d=>({k:d.k,b:d.a,apr:Math.max(0,+d.r.apr||0),p:d.m+(minOnly?0:Math.max(0,+d.r.ex||0)),dd:dpDue(d.r),i:0,m:null}));
+  const o=D.slice().sort(st=="sb"?(x,y)=>x.b-y.b||y.apr-x.apr:(x,y)=>y.apr-x.apr||x.b-y.b);
+  let free=0,k=0;X=minOnly?0:X;
+  while(k<600&&o.some(d=>d.m===null)){k++;let pool=X+free;
+    o.forEach(d=>{if(d.m!==null)return;const i=d.b*d.apr/1200;d.b+=i;d.i+=i});
+    o.forEach(d=>{if(d.m!==null)return;const p=Math.min(d.b,d.p);d.b-=p;if(!minOnly)pool+=d.p-p});
+    o.forEach(d=>{if(d.m!==null||pool<=0)return;const p=Math.min(d.b,pool);d.b-=p;pool-=p});
+    o.forEach(d=>{if(d.m===null&&d.b<0.005){d.m=k;if(!minOnly)free+=d.p}})}
+  const by={};o.forEach((d,j)=>{d.n=j+1;by[d.k]=d});
+  const done=o.length&&o.every(d=>d.m!==null),last=done?o.reduce((a,d)=>d.m>a.m||(d.m==a.m&&dpDate(d.m,d.dd)>dpDate(a.m,a.dd))?d:a,o[0]):null;
+  return {o,by,done,months:done?last.m:null,last,int:o.reduce((n,d)=>n+d.i,0),first:o.filter(d=>d.m!==null).reduce((a,d)=>!a||d.m<a.m?d:a,null)}}
+function dpDate(k,dd){const n=new Date(),base=dd&&dd>n.getDate()?0:1,d=new Date(n.getFullYear(),n.getMonth()+base+k-1,1);if(dd)d.setDate(Math.min(dd,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return d}
+function dpDMY(d){try{return d.toLocaleDateString(LANGS[LANG].h,{month:"short",day:"numeric",year:"numeric"})}catch(e){return plIso(d.getTime())}}
+function dpMY(d){try{return d.toLocaleDateString(LANGS[LANG].h,{month:"short",year:"numeric"})}catch(e){return plIso(d.getTime()).slice(0,7)}}
+const dpMo=n=>n==1?"1 "+tr("unitM1"):tr("futMo",{n});
+const dpAprIn=v=>{const n=parseFloat(nd(v).replace(/[^0-9.]/g,""));return isNaN(n)?null:Math.min(100,Math.max(0,n))};
+const dpFree=r=>r.done?dpMY(dpDate(r.last.m,r.last.dd)):tr("dpLong");
+function dpRange(L){const base=dpBase(L),tb=L.reduce((n,d)=>n+d.a,0);let M=Math.min(5000,Math.max(500,Math.ceil(tb/24/50)*50));M=Math.max(M,Math.ceil((S.dpl.x||0)/50)*50);return {lo:Math.round(base),hi:Math.round(base)+M}}
+function renderDP(){const b=$("dpb");if(!b||!S.dpl)return;const L=dpList(),D=S.dpl,more=D.md=="more";
+  const fld=(k,f,lab,val,ex)=>`<label${f=="ex"?' class="dpexf"':""}><span>${esc(tr(lab))}</span><input data-dp="${esc(k)}" data-df="${f}" ${ex||""} value="${esc(val)}"></label>`;
+  const money='class="money" type="text" inputmode="decimal" autocomplete="off" placeholder="$0.00"';
+  const rows=L.map(d=>{const r=d.r,dd=dpDue(r);
+    return `<div class="dpd" data-dpk="${esc(d.k)}"><div class="dph"><span class="dpo" data-dpn="${esc(d.k)}"></span>${d.c?`<span class="dpend"><small class="dptag">${esc(tr("dpCustom"))}</small><button type="button" class="x" data-dpdel="${esc(d.k)}" aria-label="${esc(tr("remove"))}">✕</button></span>`:`<b>${esc(d.n)}</b><span class="muted">${esc(fmt(d.a))} · ${esc(tr("phMin"))} ${esc(fmt(d.m))}</span><span class="dpend"><small class="dptag">${esc(tr("dpFromAcc"))}</small><button type="button" class="x" data-dpdel="${esc(d.k)}" aria-label="${esc(tr("dpOut"))}" title="${esc(tr("dpOut"))}">✕</button></span>`}</div>
+      ${d.c?`<div class="dpf dpcu"><label class="dpnm"><span>${esc(tr("dpName"))}</span><input data-dp="${esc(d.k)}" data-df="n" maxlength="40" placeholder="${esc(tr("dpNamePh"))}" value="${esc(r.n||"")}"></label>${fld(d.k,"a","phOwed",fmtIn(+r.a||0),money)}${fld(d.k,"m","phMin",fmtIn(+r.m||0),money)}</div>`:""}
+      <div class="dpf">${fld(d.k,"apr","dpApr",r.apr==null?"":String(r.apr),'type="text" inputmode="decimal" autocomplete="off" placeholder="0%"')}${fld(d.k,"dd","dpDay",dd||"",'type="text" inputmode="numeric" autocomplete="off" maxlength="2" dir="ltr" placeholder="1–31"')}${more?fld(d.k,"ex","dpExtra",fmtIn(+r.ex||0),money):""}</div>
+      <div class="dpres" data-dpo="${esc(d.k)}"></div></div>`}).join("");
+  const has=L.some(d=>d.a>0),R=dpRange(L);
+  const seg=(attr,cur,opts)=>`<div class="dpst" role="radiogroup">${opts.map(([v,t,s])=>`<button type="button" role="radio" ${attr}="${v}" aria-checked="${cur==v}" class="${cur==v?"on":""}"><b>${esc(tr(t))}</b><small>${esc(tr(s))}</small></button>`).join("")}</div>`;
+  b.innerHTML=`<p class="muted dphint" id="dp-hint">${esc(tr("dpHint"))}</p>`+
+    (L.length?`<div class="dpl">${rows}</div>`:`<p class="muted">${esc(tr("dpEmpty"))}</p>`)+
+    (()=>{const w=dpWaiting().length,any=(S.acc.debt||[]).some(r=>(+r.a||0)>0);return `<div class="dpadd">${w?`<button type="button" class="dpimp" data-dpimp="1">${esc(tr("dpImport",{n:w}))}</button>`:`<small class="muted">${esc(tr(any?"dpAllIn":"dpNoAcc"))}</small>`}</div>`})()+
+    `<div class="dpadd"><button type="button" class="ghost" data-dpadd="1">${esc(tr("dpAdd"))}</button><small class="muted">${esc(tr("dpCustNote"))}</small></div>`+
+    (has?`<h3 class="dp3">${esc(tr("dpPlanH"))}</h3>${seg("data-dpmd",D.md,[["min","dpModeMin","dpModeMinS"],["more","dpModeMore","dpModeMoreS"]])}`+
+      (more?`<div class="dpx"><label class="dptl"><span>${esc(tr("dpTotL"))}</span><input id="dp-t" class="money" type="text" inputmode="decimal" autocomplete="off" value="${esc(fmtIn(dpBase(L)+D.x))}"></label>
+        <input type="range" id="dp-x" min="${R.lo}" max="${R.hi}" step="10" value="${Math.round(dpBase(L)+D.x)}" aria-label="${esc(tr("dpTotL"))}"><p class="dpmsg dpsub" id="dp-above"></p><p class="muted dpsm">${esc(tr("dpSliderP"))}</p></div>
+        <h3 class="dp3">${esc(tr("dpStrat"))}</h3>${seg("data-dpst",D.s,[["av","dpAv","dpAvS"],["sb","dpSb","dpSbS"]])}
+        <p class="dpmsg" id="dp-gain"></p>${dpVizHtml(true)}<h3 class="dp3">${esc(tr("dpCmpH"))}</h3><div class="dpcmp" id="dp-cmp"></div><p class="dpmsg" id="dp-win"></p>`
+      :`<p class="dpmsg" id="dp-minres"></p>${dpVizHtml(false)}<button type="button" class="ghost" data-dptry="1" id="dp-try">${esc(tr("dpTry"))}</button>`):"")+
+    `<p class="muted dpnote">${esc(tr("dpNote"))}</p>`;
+  dpCalc()}
+let DPR=null;
+function dpCalc(){const L=dpList(),D=S.dpl,b=$("dpb");if(!b)return;const more=D.md=="more",has=L.some(d=>d.a>0);
+  $("dp-hint").hidden=L.some(d=>d.r.apr!=null);
+  const mn=dpSim(L,"av",0,true),av=dpSim(L,"av",D.x),sb=dpSim(L,"sb",D.x),cur=more?(D.s=="sb"?sb:av):mn;DPR=cur;
+  b.querySelectorAll("[data-dpn]").forEach(e=>{const d=cur.by[e.dataset.dpn];e.textContent=d?"#"+d.n:"";e.hidden=!d||!more});
+  b.querySelectorAll("[data-dpo]").forEach(e=>{const d=cur.by[e.dataset.dpo];e.classList.remove("bad");
+    if(!d){e.textContent="";return}
+    if(d.m===null){e.classList.add("bad");e.textContent=tr("dpNever");return}
+    e.textContent=[tr("dpPaid",{d:d.dd?dpDMY(dpDate(d.m,d.dd)):dpMY(dpDate(d.m,0))}),dpMo(d.m),tr("dpInt",{x:fmt(d.i)})].join(" · ")});
+  const set=(id,t)=>{const e=$(id);if(e)e.textContent=t};
+  if(has&&more){const ms=dpMinSum(L),base=dpBase(L),t=$("dp-t"),tot=t?parseMoney(t.value):base+D.x;
+    set("dp-above",tot+0.005<base?tr("dpBelow",{m:fmt(base)}):tot-ms>=0.01?tr("dpAbove",{x:fmt(tot-ms),m:fmt(ms)}):"");
+    const dm=mn.done&&cur.done?mn.months-cur.months:0,di=mn.int-cur.int;
+    set("dp-gain",cur.done&&mn.done&&(dm>0||di>=1)?(di>=1?tr("dpGain",{m:dpMo(Math.max(0,dm)),x:fmt(di)}):tr("dpGainM",{m:dpMo(dm)})):cur.done&&!mn.done?tr("dpGain2"):"");
+    const cm=$("dp-cmp");if(cm){const c=(s,v)=>`<div class="${s&&D.s==s?"on":""}">${esc(v)}</div>`,mo=r=>r.done?dpMo(r.months):"–",it=r=>r.done?fmt(r.int):"–",fs=r=>r.first?dpMY(dpDate(r.first.m,r.first.dd)):"–";
+      cm.innerHTML=`<div class="hd"></div>${c("",tr("dpMinCol"))}${c("av",tr("dpAv"))}${c("sb",tr("dpSb"))}`+
+        [["dpFree",dpFree(mn),dpFree(av),dpFree(sb)],["dpMos",mo(mn),mo(av),mo(sb)],["dpTotInt",it(mn),it(av),it(sb)],["dpFirst",fs(mn),fs(av),fs(sb)]]
+        .map(([k,m,a,s])=>`<div class="hd">${esc(tr(k))}</div>${c("",m)}${c("av",a)}${c("sb",s)}`).join("")}
+    dpViz(L,mn,cur,Math.max(0,tot-ms),Math.max(base,tot));
+    const dif=sb.int-av.int;set("dp-win",!(av.done&&sb.done)?"":dif>=1?tr("dpAvWin",{x:fmt(dif)}):dif<=-1?tr("dpSbWin",{x:fmt(-dif)}):tr("dpTie"))}
+  if(has&&!more){set("dp-minres",mn.done?tr("dpMinRes",{d:dpFree(mn),x:fmt(mn.int)}):tr("dpMinNever"));
+    const A=D.tr||100;dpViz(L,mn,dpSim(L,D.s,A),A,dpMinSum(L)+A)}
+  $("dp-sum").textContent=has?(cur.done?tr("dpSum",{d:dpFree(cur)})+" · "+tr("dpInt",{x:fmt(cur.int)}):tr("dpLong")):"";
+  try{renderTL()}catch(e){}}
+/* payoff dates for the Game Plan timeline (debts with an APR entered, plus custom debts) */
+function dpEvents(){if(!S.dpl)return [];const L=dpList();if(!L.some(d=>d.a>0))return [];const r=DPR||dpSim(L,S.dpl.s,S.dpl.x,S.dpl.md!="more"),ev=[];
+  L.forEach(d=>{const x=r.by[d.k];if(!x||x.m===null||!(d.c||d.r.apr!=null))return;const dt=dpDate(x.m,x.dd);ev.push({d:plIso(dt.getTime()),dl:x.dd?"":dpMY(dt),q:"qd",l:tr("tlDebt",{t:d.n}),est:1})});
+  if(ev.length>1&&r.done){const dt=dpDate(r.last.m,r.last.dd);ev.push({d:plIso(dt.getTime())+"~",dl:r.last.dd?plDay(plIso(dt.getTime())):dpMY(dt),q:"qd",l:tr("tlDebtFree"),est:1})}
+  return ev}
+function dpSetTotal(tot,from){const L=dpList(),base=dpBase(L);S.dpl.x=Math.max(0,Math.round(tot-base));save();
+  const t=$("dp-t"),s=$("dp-x");if(t&&from!="t")t.value=fmtIn(Math.max(tot,0));
+  if(s&&from!="s"){const R=dpRange(L);s.min=R.lo;s.max=Math.max(R.hi,Math.round(tot));s.value=Math.round(Math.max(base,tot))}dpCalc()}
+document.addEventListener("input",e=>{const t=e.target;if(!t.dataset)return;
+  if(t.id=="dp-x"){dpSetTotal(+t.value||0,"s");return}
+  if(t.id=="dp-t"){dpSetTotal(parseMoney(t.value),"t");return}
+  if(!t.dataset.dp)return;const r=dpRow(t.dataset.dp),f=t.dataset.df;if(!r)return;
+  const L0=dpList(),tot0=dpBase(L0)+S.dpl.x;
+  if(f=="apr"){const v=dpAprIn(t.value);if(v===null)delete r.apr;else r.apr=v}
+  else if(f=="dd"){const v=parseInt(nd(t.value).replace(/\D/g,""),10);if(v>=1&&v<=31)r.dd=v;else delete r.dd}
+  else if(f=="ex"){const v=Math.max(0,parseMoney(t.value));if(v)r.ex=v;else delete r.ex}
+  else if(f=="a"||f=="m")r[f]=Math.max(0,parseMoney(t.value));
+  else if(f=="n")r.n=t.value;
+  save();
+  /* the monthly total you said you can pay stays put; a per-debt extra or minimum just takes part of it */
+  if((f=="ex"||f=="m")&&S.dpl.md=="more"){const base=dpBase(dpList());S.dpl.x=Math.max(0,Math.round(tot0-base));const s=$("dp-x"),tt=$("dp-t"),R=dpRange(dpList());if(s){s.min=R.lo;s.max=R.hi;s.value=Math.round(base+S.dpl.x)}if(tt)tt.value=fmtIn(base+S.dpl.x)}
+  dpCalc()});
+document.addEventListener("change",e=>{const t=e.target;if(!t.dataset)return;
+  if(t.id=="dp-t"){const base=dpBase(dpList());t.value=fmtIn(Math.max(base,parseMoney(t.value)));return}
+  if(!t.dataset.dp)return;const r=dpRow(t.dataset.dp),f=t.dataset.df;if(!r)return;
+  if(f=="apr")t.value=r.apr==null?"":String(r.apr);if(f=="dd")t.value=r.dd||"";if(f=="a"||f=="m")t.value=fmtIn(+r[f]||0)});
+$("dpb").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.dpst){S.dpl.s=b.dataset.dpst=="sb"?"sb":"av";save();$("dpb").querySelectorAll("[data-dpst]").forEach(x=>{const on=x.dataset.dpst==S.dpl.s;x.classList.toggle("on",on);x.setAttribute("aria-checked",String(on))});dpCalc()}
+  else if(b.dataset.dpmd){S.dpl.md=b.dataset.dpmd=="more"?"more":"min";save();renderDP()}
+  else if(b.dataset.dptr){S.dpl.tr=+b.dataset.dptr;save();$("dpb").querySelectorAll("[data-dptr]").forEach(x=>{const on=+x.dataset.dptr==S.dpl.tr;x.classList.toggle("on",on);x.setAttribute("aria-pressed",String(on))});dpCalc()}
+  else if(b.dataset.dptry){S.dpl.md="more";S.dpl.x=S.dpl.tr||100;save();renderDP();const t=$("dp-t");if(t)t.scrollIntoView({block:"center",behavior:"smooth"})}
+  else if(b.dataset.dpadd){const id=gid();S.dpl.c.push({id,n:"",a:0,m:0});save();renderDP();const i=$("dpb").querySelector(`[data-dp="c:${id}"][data-df="n"]`);if(i)i.focus()}
+  else if(b.dataset.dpimp){dpWaiting().forEach(r=>r.dpIn=true);save();renderDP()}
+  else if(b.dataset.dpdel&&b.dataset.dpdel.startsWith("a:")){const r=dpRow(b.dataset.dpdel);if(r){delete r.dpIn;save();renderDP()}}
+  else if(b.dataset.dpdel){const k=b.dataset.dpdel,r=dpRow(k);if(!r)return;if((+r.a||0)>0||(r.n||"").trim()){if(!confirm(tr("plDelQ",{t:(r.n||"").trim()||tr("dpCustom")})))return}
+    S.dpl.c=S.dpl.c.filter(x=>x!==r);save();renderDP()}});
 function sbSync(){const m=document.documentElement.classList.contains("sbmin"),b=$("sb-tg");b.title=tr(m?"sbOpen":"sbTg");b.setAttribute("aria-label",b.title);document.querySelectorAll("#viewsw button,#set-b,#pers-b,#help-b,#add-note").forEach(x=>{if(m)x.title=(x.textContent||x.getAttribute("aria-label")||"").replace(/^[^\p{L}+]+/u,"").trim();else x.removeAttribute("title")})}
 document.addEventListener("click",e=>{if(!e.target.closest("#sb-tg"))return;const m=document.documentElement.classList.toggle("sbmin");S.ui.sbMin=m;save();sbSync()});
 function setView(v){S.ui.view=v;if(v=="future")renderFut(true);document.body.dataset.view=v;document.querySelectorAll("#viewsw button").forEach(b=>b.classList.toggle("on",b.dataset.view==v))}
