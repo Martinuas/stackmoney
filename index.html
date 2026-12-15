@@ -798,6 +798,7 @@ dialog#aboutd{max-width:1040px;width:calc(100% - 48px);height:92vh;max-height:92
 .abfoot p{margin:0}
 #tabs .tpic{display:block;width:24px;height:24px;border-radius:50%;background-size:cover;background-repeat:no-repeat;box-shadow:0 0 0 1.5px currentColor}
 #tabs .tpic[hidden],#tabs .ti.haspic .thome{display:none}
+@media (max-width:820px) and (orientation:portrait), (max-width:820px) and (min-height:501px){.bar-top #wl-hd .wlwave{display:none}}
 @media (max-width:820px) and (orientation:portrait), (max-width:820px) and (min-height:501px){.bar-top>.row{flex-wrap:nowrap!important;min-width:0;max-width:100%}.bar-top .todayd{display:inline-flex;align-items:center;align-self:stretch;padding:0 10px;flex:none!important;border-radius:12px;background:var(--inp);color:var(--tx);border:1px solid var(--bd)}.bar-top #wl-hd{min-width:0;flex-shrink:1;overflow:hidden;white-space:nowrap}.bar-top #wl-hd>span{min-width:0;overflow:hidden;text-overflow:ellipsis}}
 </style></head>
 <!-- ===== §2 SCREENS. body[data-tab] = current phone tab, body[data-view] = current computer view ===== -->
@@ -811,7 +812,7 @@ dialog#aboutd{max-width:1040px;width:calc(100% - 48px);height:92vh;max-height:92
 <div class="bar-top">
   <div class="sbb"><h1><span class="sbi">💰</span><span class="sbl"> Budgeting Tool</span></h1><button type="button" id="sb-tg" class="ghost" data-aria="sbTg" aria-label="Collapse sidebar" title=""><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button><div class="muted sbt" data-t="tagline">Your numbers stay in this browser. Nothing is uploaded.</div></div>
   <div class="seg" id="viewsw"><button data-view="welcome" id="wl-sw"></button><button data-view="todo" data-t="tabTodo">Execute</button><button data-view="add" data-t="tabAdd">Add</button><button data-view="budget" data-t="tabBudget">Budget</button><button data-view="future" data-t="tabFuture">Projection</button><button data-view="project" data-t="pjSwProject">Project</button></div>
-  <div class="row" style="margin:0;flex-wrap:wrap"><input type="month" id="month" hidden><span id="today-d" class="todayd"></span><button id="wl-hd" class="ghost" type="button">👋 <span id="wl-tab"></span></button><button id="set-b" class="ghost" data-aria="setAria" aria-label="Settings"><span class="sbi">⚙️</span><span class="sbl" data-t="setH">Settings</span></button><button id="pers-b" class="ghost" data-pers="1" data-aria="setPersH" aria-label="Personalization"><span class="sbi">🎨</span><span class="sbl" data-t="persL">Personalization</span></button><button id="help-b" class="ghost" data-aria="helpAria" aria-label="Help"><span class="sbi">?</span><span class="sbl" data-t="helpAria">Help</span></button><button id="add-note" class="ghost" data-aria="sticky" aria-label="Sticky note"><span class="sbi">📝</span><span class="sbl" data-t="sticky">+ Sticky note</span></button></div>
+  <div class="row" style="margin:0;flex-wrap:wrap"><input type="month" id="month" hidden><span id="today-d" class="todayd"></span><button id="wl-hd" class="ghost" type="button"><span class="wlwave" aria-hidden="true">👋 </span><span id="wl-tab"></span></button><button id="set-b" class="ghost" data-aria="setAria" aria-label="Settings"><span class="sbi">⚙️</span><span class="sbl" data-t="setH">Settings</span></button><button id="pers-b" class="ghost" data-pers="1" data-aria="setPersH" aria-label="Personalization"><span class="sbi">🎨</span><span class="sbl" data-t="persL">Personalization</span></button><button id="help-b" class="ghost" data-aria="helpAria" aria-label="Help"><span class="sbi">?</span><span class="sbl" data-t="helpAria">Help</span></button><button id="add-note" class="ghost" data-aria="sticky" aria-label="Sticky note"><span class="sbi">📝</span><span class="sbl" data-t="sticky">+ Sticky note</span></button></div>
 </div>
 
 <!-- 💡 Quick guide card shown at the top of each tab until dismissed -->
@@ -3262,7 +3263,7 @@ $("qtk-f").addEventListener("submit",e=>{e.preventDefault();const i=$("qtk-i"),t
 /* ===== ABOUT PAGE LINKS =====
    Paste the repository address between the quotes to show the "View the code on GitHub" button. Leave it empty to hide it. */
 const ABOUT_LINKS={gh:"https://github.com/Martinuas/stackmoney",site:"https://moneymartin.com"};
-const APPV="v165";
+const APPV="v166";
 function aboutFill(){const g=$("ab-gh"),s=$("ab-site");g.hidden=!ABOUT_LINKS.gh;if(ABOUT_LINKS.gh)g.href=ABOUT_LINKS.gh;
   s.hidden=!ABOUT_LINKS.site;if(ABOUT_LINKS.site){s.href=ABOUT_LINKS.site;s.textContent=ABOUT_LINKS.site.replace(/^https?:\/\//,"")+" ↗"}
   $("ab-ver").textContent=tr("abVer",{v:APPV.replace(/^v/,"")})}
